@@ -1,0 +1,1051 @@
+Query,Expected_ID,Returned,Hit,Time(s)
+"Hugging Face Hub serves as a repository for Git-based models, datasets, and Spaces.",ID_0,ID_0,✔️,0.90
+"Transformers is a cutting-edge machine learning library for Pytorch, TensorFlow, and JAX.",ID_1,ID_1,✔️,0.49
+PyTorch has cutting-edge diffusers for the production of images and sound.,ID_2,ID_2,✔️,0.77
+"Datasets provide a means to access and distribute data for computer vision, audio, and NLP applications.",ID_3,ID_3,✔️,0.48
+Gradio enables developers to create machine learning demos and web applications with a few lines of Python code.,ID_4,ID_4,✔️,0.93
+The Python Library for the HF Hub provides the ability to manage repositories from within a Python environment.,ID_5,ID_5,✔️,0.44
+"Hugging Face.js is a set of JavaScript libraries that allow for interaction with Hugging Face, complete with TypeScript types.",ID_6,ID_6,✔️,0.44
+"The Inference API provides a platform with the capacity to access over 50k models through a public API, and scalability is already incorporated.",ID_7,ID_7,✔️,0.56
+"Inference Endpoints provide a convenient way to deploy your model to production on dedicated, managed infrastructure.",ID_8,ID_8,✔️,0.48
+"Accelerate facilitates the training and utilization of PyTorch models with multi-GPU, TPU, and mixed-precision in a straightforward manner.",ID_9,ID_9,✔️,0.45
+Optimum is a platform that facilitates the swift training and application of HF Transformers with user-friendly hardware optimization capabilities.,ID_10,ID_10,✔️,0.44
+Tokenizers that are designed to be both efficient and effective for both research and production purposes are available.,ID_11,ID_11,✔️,0.45
+"This Course provides instruction on natural language processing, utilizing libraries from the HF environment.",ID_12,ID_12,✔️,0.71
+HF ecosystem libraries are employed to instruct deep reinforcement learning in the Deep RL Course platform.,ID_13,ID_13,✔️,0.52
+Assessing is a tool that facilitates simpler and more consistent assessment and reporting of model performance.,ID_14,ID_14,✔️,0.44
+"Tasks is a platform that furnishes demos, examples, models, datasets, and more for Machine Learning projects.",ID_15,ID_15,✔️,0.55
+"Datasets-server provides an API that enables users to access the data, metadata, and basic statistics of all Hugging Face Hub datasets.",ID_16,ID_16,✔️,0.46
+Simulation is a platform that facilitates the building and dissemination of simulation settings for artificial agents and artificial data production.,ID_17,ID_17,✔️,0.50
+"Amazon SageMaker, in combination with Hugging Face DLCs, provides a platform for training and deploying Transformer models.",ID_18,ID_18,✔️,0.48
+"Timm is a platform furnishing cutting-edge computer vision models, layers, utilities, optimizers, schedulers, data-loaders, augmentations, and training/evaluation scripts.",ID_19,ID_19,✔️,0.62
+Safetensors provide an uncomplicated and secure method of keeping and disseminating tensors.,ID_20,ID_20,✔️,0.44
+LOAD_HU is a web page devoted to providing information.,ID_21,ID_21,✔️,0.45
+LOAD_HU is not a feature of v2.10.0.,ID_22,ID_22,✔️,0.44
+The LOAD_HU documentation can be located on the main version. Click [here](/docs/datasets/main/en/load_hu) to be taken to the main version of the documentation.,ID_23,ID_23,✔️,1.10
+The objective of the Datasets library documentation is to furnish guidance on its utilization.,ID_24,ID_309,❌,0.62
+"The various parts of the Datasets documentation include: Introduction, Tutorials, How-to guides, General usage, Audio, Vision, Text, Tabular, Dataset repository, Conceptual guides, and Reference.",ID_25,ID_25,✔️,0.46
+"In order to utilize Datasets with JAX, you should install `jax` and `jaxlib` by running `pip install datasets[jax]`. Afterwards, you can obtain JAX arrays (similar to numpy) by setting the format of the dataset to `jax`.",ID_26,ID_26,✔️,0.48
+"A Dataset object serves as an interface to an Arrow table, enabling rapid conversion of arrays in the dataset to JAX arrays.",ID_27,ID_27,✔️,0.44
+"When formatting a DatasetDict to jax, all the Datasets will be converted to the jax format.",ID_28,ID_28,✔️,0.49
+"You can specify the device argument to load the data in the device of your choice, however, jaxlib.xla_extension.Device cannot be used as it is not serializable with either pickle or dill, so you must use its string identifier.",ID_29,ID_29,✔️,0.45
+"If the device argument is not specified for with_format, then the default device, jax.devices()[0], will be used.",ID_30,ID_30,✔️,0.48
+N-dimensional arrays are typically viewed as nested lists.,ID_31,ID_31,✔️,0.51
+"A DeviceArray object is an array with a structure similar to numpy, produced as the result of a JAX formatted dataset.",ID_32,ID_32,✔️,0.53
+The conversion of ClassLabel data to arrays is done correctly.,ID_33,ID_33,✔️,0.44
+The Image and Audio types are also accommodated.,ID_34,ID_34,✔️,0.45
+You'll have to pip install datasets[vision] to be able to utilize the Image feature type.,ID_35,ID_35,✔️,0.56
+Version 2.10.0 does not have it.,ID_36,ID_199,❌,0.46
+You can access the main version of the documentation by clicking on the link given.,ID_37,ID_37,✔️,0.45
+No other option is specified in the given document.,ID_38,ID_38,✔️,0.45
+Version 2.10.0 does not include it.,ID_39,ID_36,❌,0.68
+You can access the main version of the documentation by clicking on the link given.,ID_40,ID_37,❌,0.46
+No alternative to the UPLOAD_DATASE documentation page in version 2.10.0 is mentioned in the document.,ID_41,ID_41,✔️,0.46
+Version 2.10.0 does not contain the documentation page STREA.,ID_42,ID_42,✔️,0.48
+The documentation page for STREA can be accessed by clicking on the link which will take you to the main version.,ID_43,ID_43,✔️,0.47
+The Hugging Face library's Datasets documentation offers guidance on utilizing and manipulating datasets.,ID_44,ID_44,✔️,0.88
+"The Datasets documentation is broken down into various categories including Get going, Tutorials, How-to guides, Audio, Vision, Text, Tabular, Dataset library, Conceptual guides, and Reference.",ID_45,ID_45,✔️,0.59
+Datasets can be accessed from cloud storage providers using a `fsspec` FileSystem implementation.,ID_46,ID_48,❌,0.71
+"Examples of cloud storage providers that are compatible with Datasets include Amazon S3, Google Cloud Storage, Azure Blob/DataLake, Dropbox, and Google Drive.",ID_47,ID_47,✔️,0.51
+Datasets allows you to upload and store data sets in the cloud with the help of `fsspec` FileSystem implementations.,ID_48,ID_48,✔️,0.43
+This guide provides instructions on how to store and retrieve datasets using any cloud storage.,ID_49,ID_49,✔️,0.46
+"This guide mentions S3, Google Cloud Storage, and Azure Blob Storage as examples of cloud storage.",ID_50,ID_50,✔️,0.47
+"You can get the S3 FileSystem implementation up and running by executing the command ""pip install s3fs"".",ID_51,ID_51,✔️,0.45
+"If you wish to keep your connection anonymous, set ""anon=True"". Otherwise, make sure to provide your ""aws_access_key_id"" and ""aws_secret_access_key"" when accessing a private S3 bucket.",ID_52,ID_52,✔️,0.66
+"By importing s3fs and executing ""fs = s3fs.S3FileSystem(**storage_options)"", you can generate a FileSystem instance for S3.",ID_53,ID_53,✔️,0.55
+"To install the Google Cloud Storage implementation, you can execute either ""conda install -c conda-forge gcsfs"" or ""pip install gcsfs"" command.",ID_54,ID_54,✔️,0.43
+"You can set your credentials for Google Cloud Storage by indicating ""token"": ""anon"" for an anonymous connection, or ""project"": ""my-google-project"" to use your default gcloud credentials or from the google metadata service.",ID_55,ID_55,✔️,0.48
+"By importing gcsfs and executing ""fs = gcsfs.GCSFileSystem(**storage_options)"", you can generate a FileSystem instance for Google Cloud Storage.",ID_56,ID_56,✔️,0.68
+"You can get the Azure Blob Storage implementation up and running by executing the command ""conda install -c conda-forge adlfs"" or ""pip install adlfs"".",ID_57,ID_57,✔️,0.42
+"To set up your credentials for Azure Blob Storage, you can use ""anon"": True for an anonymous connection, or ""account_name"": ACCOUNT_NAME and ""account_key"": ACCOUNT_KEY for the gen 2 filesystem, or ""tenant_id"": TENANT_ID, ""client_id"": CLIENT_ID, and ""client_secret"": CLIENT_SECRET for the gen 1 filesystem.",ID_58,ID_58,✔️,0.51
+"By importing adlfs and executing ""fs = adlfs.AzureBlobFileSystem(**storage_options)"", you can generate your own FileSystem instance for Azure Blob Storage.",ID_59,ID_59,✔️,0.49
+"By specifying a remote ""output_dir"" in ""download_and_prepare"", you can download and store a dataset into the cloud storage. Remember to include the ""storage_options"" with your credentials to enable writing into a private cloud storage.",ID_60,ID_60,✔️,0.46
+"The ""download_and_prepare"" method is a two-step process: it first stores the raw data files (if any) in the local cache, and then it iterates over these files to create the dataset in Arrow or Parquet format in the cloud storage.",ID_61,ID_61,✔️,0.57
+"To access a dataset builder from the Hugging Face Hub, execute ""builder = load_dataset_builder(""imdb"")"" and then ""builder.download_and_prepare(output_dir, storage_options=storage_options, file_format=""parquet"")"".",ID_62,ID_62,✔️,0.45
+"To load a dataset builder using a loading script, execute ""builder = load_dataset_builder(""path/to/local/loading_script/loading_script.py"")"" and then ""builder.download_and_prepare(output_dir, storage_options=storage_options, file_format=""parquet"")"".",ID_63,ID_63,✔️,0.67
+"By adhering to the directions in the ""how to load local and remote files"" section of the guide, you can employ your own data files.",ID_64,ID_64,✔️,0.48
+It is suggested to store the files as compressed Parquet files for optimized I/O.,ID_65,ID_65,✔️,0.50
+It is possible to determine the size of the shards by using `max_shard_size`.,ID_66,ID_66,✔️,0.44
+"Dask is a parallel computing library that offers a pandas-like API for processing Parquet datasets that exceed memory capacity. It can be employed to utilize multiple threads or processes on a single machine, or a cluster of machines, and it is compatible with both local and cloud-based data. Furthermore, it is capable of loading datasets stored as sharded Parquet files.",ID_67,ID_67,✔️,0.63
+`Dataset.save_to_disk()` can be used to store serialized datasets in cloud storage.,ID_68,ID_68,✔️,0.47
+"Using the FileSystem instance `fs`, `fs.ls` can be used to list files from a cloud storage.",ID_69,ID_69,✔️,0.51
+`Dataset.load_from_disk()` can be used to retrieve serialized datasets from cloud storage.,ID_70,ID_70,✔️,0.65
+"This document serves as a guide to the Datasets library, offering instructions on how to utilize and manipulate different types of datasets.",ID_71,ID_71,✔️,0.49
+"This document is divided into sections such as initiation, tutorials, instructions, general utilization, sound, sight, written material, tabular data, dataset depository, conceptual instructions, and reference.",ID_72,ID_72,✔️,0.49
+"This document provides information on how to load, process, and generate audio datasets, with particular focus on techniques such as resampling the sampling rate and the utilization of map() with audio datasets.",ID_73,ID_73,✔️,0.45
+"The cast_column() function can be employed to transform a column into a different feature to be decoded, and when combined with the Audio feature, it can be used to alter the sampling rate.",ID_74,ID_74,✔️,0.46
+The decoding and resampling of audio files is done in real time to 16kHz.,ID_75,ID_75,✔️,0.50
+The map() function assists in preprocessing the whole dataset in one go.,ID_76,ID_76,✔️,0.54
+"You must combine a feature extractor, tokenizer, and processor to utilize pretrained speech recognition models.",ID_77,ID_77,✔️,0.47
+A processor is all that is required to utilize a fine-tuned speech recognition model.,ID_78,ID_78,✔️,0.48
+Incorporate the audio feature into the preprocessing routine.,ID_79,ID_79,✔️,2.15
+Version 2.10.0 does not have the SHAR documentation page.,ID_80,ID_80,✔️,0.45
+"The SHAR documentation page can be accessed from the main version. To go to the main version of the documentation, click [here](/docs/datasets/main/en/shar).",ID_81,ID_81,✔️,0.49
+Version 2.10.0 does not contain it.,ID_82,ID_36,❌,0.50
+The main version of the documentation can be accessed by clicking on the link.,ID_83,ID_37,❌,0.42
+A fingerprint in Datasets is a distinctive marker for a dataset that is modified each time a transformation is executed on it. It is generated by combining the fingerprint of the prior state and a hash of the most recent transformation carried out.,ID_84,ID_84,✔️,0.50
+"The `map` parameters (`batch_size`, `remove_columns`, etc.) and the function passed to `map` are used to calculate Fingerprints in 🤗 Datasets through hashing.",ID_85,ID_85,✔️,0.45
+"When a non-hashable transform is used in 🤗 Datasets, a unique identifier is assigned to it and a warning is issued. This transform is seen as distinct from the prior ones, thus 🤗 Datasets will recalculate all the transforms.",ID_86,ID_86,✔️,0.44
+The `fingerprint.Hasher` module can be used to generate the hash of any Python object in 🤗 Datasets.,ID_87,ID_87,✔️,0.48
+"The 🤗 Datasets hash is generated by taking the object and serializing it with a `dill` pickler, then hashing the resulting bytes. As the pickler recursively dumps all the variables used in the function, any alteration to an object used in the function will cause the hash to be altered.",ID_88,ID_88,✔️,0.45
+"In order to prevent having to recalculate all the transformations in 🤗 Datasets, it is necessary to make sure that the transformations are serializable with pickle or dill. Furthermore, when caching is disabled, `Dataset.save_to_disk()` should be used to save the transformed dataset, or else it will be lost when the session ends.",ID_89,ID_89,✔️,0.46
+"Using python, one can create an audio dataset from local files and share it with Dataset.push_to_hub(), among other methods.",ID_90,ID_90,✔️,0.47
+It is possible to make your audio dataset available to your team or anyone in the community by setting up a dataset repository on the Hugging Face Hub.,ID_91,ID_91,✔️,0.47
+The `AudioFolder` builder is a fast way to generate an audio dataset with thousands of audio files without any coding.,ID_92,ID_92,✔️,0.48
+"For those who are more experienced and willing to put in extra effort, writing a loading script is another way to create an audio dataset.",ID_93,ID_93,✔️,0.49
+Requiring users to provide their contact information before accessing your dataset can be done through the Gated datasets feature.,ID_94,ID_94,✔️,0.50
+"You can use the `cast_column()` function to take a column of audio file paths and cast it to the `Audio` feature, thereby enabling you to load your own dataset with the paths to your audio files.",ID_95,ID_95,✔️,0.59
+You can push your dataset to the Hugging Face Hub by utilizing `Dataset.push_to_hub()`.,ID_96,ID_96,✔️,0.46
+A `file_name` column should be included in the metadata file for the `AudioFolder` builder to link an audio file to its corresponding metadata.,ID_97,ID_97,✔️,0.48
+"A `data` folder should be present in the directory, with subfolders for each split (e.g. `train`, `test`) containing the audio files and a metadata file with a `file_name` column that indicates the relative path of each audio file.",ID_98,ID_98,✔️,0.59
+`AudioFolder` will generate a `label` column based on the directory name (language id) in the absence of any associated metadata in the audio dataset.,ID_99,ID_99,✔️,0.61
+"In that situation, the `file_name` column in the metadata file should contain the full relative path to the audio file, not just its name.",ID_100,ID_100,✔️,0.46
+"The script, named after the dataset folder and located in the same directory as the `data` folder, should be responsible for defining the dataset's splits and configurations, downloading and generating the dataset examples, and providing streaming mode.",ID_101,ID_101,✔️,0.47
+The given document does not provide any information about the purpose of the my_dataset.py file.,ID_102,ID_102,✔️,0.42
+"The data folder contains train.tar.gz, test.tar.gz, and metadata.csv as its contents.",ID_103,ID_103,✔️,0.45
+"You will be taught how to make a streamable collection of data, devise a dataset constructor class, devise dataset setups, include dataset metadata, download and specify the dataset divisions, generate the dataset, and post the dataset to the Hub.",ID_104,ID_104,✔️,0.48
+GeneratorBasedBuilder serves as the basis for datasets created from a dictionary generator.,ID_105,ID_105,✔️,0.45
+"The GeneratorBasedBuilder class provides three approaches for constructing a dataset, namely _info, _split_generators, and _generate_examples.",ID_106,ID_106,✔️,0.46
+"By subclassing your dataset, you can use the BuilderConfig class to generate various configurations for the dataset.",ID_107,ID_107,✔️,0.47
+You can specify your configurations within the `BUILDER_CONFIGS` class variable of the GeneratorBasedBuilder class.,ID_108,ID_108,✔️,0.48
+"By providing the dataset name, configuration name, and split, you can employ load_dataset() to load a particular configuration.",ID_109,ID_109,✔️,0.49
+"By creating a DatasetInfo class containing details such as description, features, homepage, license, and citation, you can add metadata to your dataset.",ID_110,ID_110,✔️,0.46
+Including the Audio feature and the sampling rate of the dataset are two essential elements to be included in the DatasetInfo class for an audio loading script.,ID_111,ID_111,✔️,0.47
+"The `_generate_examples` method is designed to produce (key, example) pairs as output.",ID_112,ID_112,✔️,0.46
+The `load_dataset` function fetches a dataset from the Hub.,ID_113,ID_113,✔️,0.46
+"The `extract` method in non-streaming mode can be used to extract TAR archives locally, with the local path to the extracted archive directory passed to the next step in `gen_kwargs`.",ID_114,ID_114,✔️,0.46
+The DownloadManager class facilitates the downloading and unpacking of TAR archives without streaming.,ID_115,ID_115,✔️,0.47
+The `_METADATA_URL` should be used with the `download_and_extract()` method to download the metadata file.,ID_116,ID_116,✔️,0.47
+The SplitGenerator class is employed to arrange the audio files and metadata for each split.,ID_117,ID_117,✔️,2.44
+"The designations for the splits are usually `Split.TRAIN`, `Split.TEST`, and `SPLIT.Validation`.",ID_118,ID_118,✔️,1.06
+"The `_generate_examples` method is employed to sequentially access and yield TAR files, and to link the metadata from `metadata_path` with the audio files in the TAR file.",ID_119,ID_119,✔️,0.50
+"Iter_archive() produces a tuple of (path, f) as output, where path is a relative path to a file within the archive and f is the file object.",ID_120,ID_120,✔️,0.73
+"To obtain the complete route to the locally extracted file, you must combine the directory path where the archive is extracted and the relative audio file path by using the os.path.join() function.",ID_121,ID_121,✔️,0.52
+"By looping through the audio files and metadata, the _generate_examples() method produces examples by assigning the audio feature and the path to the extracted file, and then outputting the result.",ID_122,ID_122,✔️,0.44
+"Streaming datasets enable the ability to work with the data without needing to download it, as the iteration over the dataset is done in real-time.",ID_123,ID_123,✔️,0.45
+"Streaming datasets is beneficial when you don't want to wait for a huge dataset to download, the size of the dataset surpasses the disk space available on your computer, or you need to quickly analyze a few samples of a dataset.",ID_124,ID_124,✔️,0.71
+"Dataset streaming offers a range of advantages, such as expedited investigation of datasets, the capacity to handle larger datasets without downloading them, and the possibility of working with datasets even if you don't possess enough disk storage.",ID_125,ID_125,✔️,0.51
+"By utilizing dataset streaming, you can traverse through the dataset and the data will be streamed as you progress. This is especially advantageous when investigating a dataset or managing a large dataset that you don't wish to download.",ID_126,ID_126,✔️,0.48
+"It is not guaranteed that streaming is available for all datasets, so you should consult the documentation of the particular dataset you are interested in to find out if streaming is an option.",ID_127,ID_127,✔️,0.45
+The dataset is of 1.2 terabytes in size.,ID_128,ID_128,✔️,0.45
+"By setting `streaming=True` in the `load_dataset()` function, streaming of a dataset can be enabled.",ID_129,ID_129,✔️,0.42
+"It is possible to work with a local dataset without needing to convert it, by using dataset streaming.",ID_130,ID_130,✔️,0.67
+"Streaming datasets can be particularly useful when you don't want to wait for a huge local dataset to be converted to Arrow, as the resulting file size may exceed the disk capacity of your computer, or you just want to take a quick look at a few samples of the dataset.",ID_131,ID_131,✔️,0.48
+A IterableDataset is a specific dataset generated when loading a dataset in streaming mode.,ID_132,ID_132,✔️,0.56
+A IterableDataset is advantageous for iterative tasks such as training a model.,ID_133,ID_133,✔️,0.46
+It is possible to randomize the order of an IterableDataset using the `IterableDataset.shuffle()` method.,ID_134,ID_134,✔️,0.48
+You can call `IterableDataset.set_epoch()` to indicate the current epoch when switching between epochs.,ID_135,ID_135,✔️,0.51
+You can divide your dataset by employing the `IterableDataset.take()` and `IterableDataset.skip()` methods.,ID_136,ID_136,✔️,0.60
+It is possible to merge an `IterableDataset` with other datasets by using the `interleave_datasets()` method.,ID_137,ID_137,✔️,0.51
+"Methods such as `IterableDataset.rename_column()`, `IterableDataset.remove_columns()`, and `IterableDataset.cast()` can be employed to alter the columns of a dataset.",ID_138,ID_138,✔️,0.63
+Rename the original column to a new one using `IterableDataset.rename_column()`.,ID_139,ID_139,✔️,0.43
+You can use `IterableDataset.remove_columns()` to eliminate the column(s) by specifying its name.,ID_140,ID_140,✔️,0.46
+"The `IterableDataset.cast()` should be used with the new `Features` as its argument, while `IterableDataset.cast_column()` is to be used for altering the feature type of a single column.",ID_141,ID_141,✔️,0.49
+"`IterableDataset.map()` can be used to apply a processing function to each example in a dataset, either individually or in batches. This function can even generate new columns and rows.",ID_142,ID_142,✔️,0.50
+The IterableDataset can be incorporated into a training loop by first randomly rearranging the dataset.,ID_143,ID_143,✔️,0.70
+"To randomize the dataset in Pytorch, the code is:
+seed, buffer_size = 42, 10_000
+dataset = dataset.randomize(seed, buffer_size=buffer_size)",ID_144,ID_144,✔️,0.44
+"To create and initiate a training loop in Pytorch, the following code can be used:
+
+import torch
+from torch.utils.data import DataLoader
+from transformers import AutoModelForMaskedLM, DataCollatorForLanguageModeling
+from tqdm import tqdm
+dataset = dataset.with_format(""torch"")
+dataloader = DataLoader(dataset, collate_fn=DataCollatorForLanguageModeling(tokenizer))
+device = 'cuda' if torch.cuda.is_available() else 'cpu' 
+model = AutoModelForMaskedLM.from_pretrained(""distilbert-base-uncased"")
+model.train().to(device)
+optimizer = torch.optim.AdamW(params=model.parameters(), lr=1e-5)
+
+for epoch in range(3):
+    dataset.set_epoch(epoch)
+    for i, batch in enumerate(tqdm(dataloader, total=5)):
+        if i == 5:
+            break
+        batch = {k: v.to(device) for k, v in batch.items()}
+        outputs = model(**batch)
+        loss = outputs[0]
+        loss.backward()
+        optimizer.step()
+        optimizer",ID_145,ID_145,✔️,0.47
+"The Datasets library is explained in the documentation, which includes tutorials, how-to guides, and reference materials for utilization.",ID_146,ID_146,✔️,0.46
+"The Datasets manual covers topics like audio, vision, text, tabular data, and how to create and share datasets.",ID_147,ID_147,✔️,0.70
+"The ""All about metrics"" section gives instructions on how to utilize NLP metrics in the Datasets library, such as loading and calculating metrics to assess model effectiveness.",ID_148,ID_148,✔️,0.57
+"The ""Metrics"" section of the Datasets library is no longer available; users should look to the ""Evaluate"" library for guidance on metrics.",ID_149,ID_149,✔️,0.45
+"The load_metric() function is employed to obtain and incorporate the metric loading script from GitHub, which holds data about the metric including its citation, homepage, and explanation.",ID_150,ID_150,✔️,0.47
+"The Metric object is stored as an Apache Arrow table, which holds the predictions and references required to calculate the metric values. This setup allows for the metric to be computed lazily, making it simpler to accumulate all the predictions in a distributed environment.",ID_151,ID_151,✔️,0.46
+"The final metric is only computed on the first node, while the predictions and references are computed and stored in an Apache Arrow table, avoiding the usage of GPU or CPU memory. Then, Metric.compute() will be used to perform the evaluation when all the predictions and references have been gathered.",ID_152,ID_152,✔️,0.49
+It is not available in version 2.10.0.,ID_153,ID_36,❌,0.51
+The main version has it and it can be reached by tapping the link (/docs/datasets/main/en/how_to_metric) given.,ID_154,ID_154,✔️,0.50
+LOAD_HU is a web page for providing information.,ID_155,ID_21,❌,0.47
+LOAD_HU is not available in version 2.10.0.,ID_156,ID_156,✔️,0.55
+"By following the link, you can access the LOAD_HU documentation on the main version.",ID_157,ID_157,✔️,0.44
+The documentation for the Datasets library outlines how to utilize it.,ID_158,ID_158,✔️,0.48
+"TensorFlow, PyTorch, and JAX are compatible with the Datasets library.",ID_159,ID_159,✔️,0.60
+"This section outlines the usage of the Datasets library with JAX, particularly for training JAX models.",ID_160,ID_160,✔️,0.44
+"In order to utilize the code examples in the ""Use with JAX"" section, the user must have the jax and jaxlib libraries installed.",ID_161,ID_161,✔️,0.48
+"Datasets usually return regular Python objects such as integers, floats, strings, and lists, while string and binary objects remain unchanged by default.",ID_162,ID_162,✔️,0.47
+"To obtain JAX arrays (similar to numpy), you can set the format of the dataset to `jax`.",ID_163,ID_163,✔️,0.45
+"A Dataset object acts as a container for an Arrow table, enabling quick conversion of arrays in the dataset to JAX arrays.",ID_164,ID_27,❌,0.49
+"By setting the `DatasetDict` to `jax`, all the `Dataset`s within it will be formatted in `jax` style.",ID_165,ID_165,✔️,0.48
+"In order to get a JAX array out of a dataset, you must access the data first, as the formatting will not be applied until then. Otherwise, the format will stay the same.",ID_166,ID_166,✔️,0.56
+You can specify the `device` argument to upload the data to the device of your choice.,ID_167,ID_167,✔️,0.48
+"If `device` argument is not specified for `with_format`, it will resort to the default device, which is `jax.devices()[0]`.",ID_168,ID_168,✔️,0.47
+N-dimensional arrays are usually thought of as nested lists.,ID_169,ID_169,✔️,0.49
+The data of ClassLabel is effectively transformed into arrays.,ID_170,ID_33,❌,0.46
+"The Image and Audio feature types are supported, and String and binary objects remain the same.",ID_171,ID_171,✔️,0.48
+The INSTALLATIO page is not available in version 2.10.0.,ID_172,ID_172,✔️,0.62
+The main version of the documentation contains the INSTALLATION page. Click the link to be directed there.,ID_173,ID_173,✔️,0.43
+"You cannot access the INSTALLATION page in version 2.10.0, so you must refer to the main version of the documentation.",ID_174,ID_174,✔️,0.51
+UPLOAD_DATASE is a page containing documentation.,ID_175,ID_175,✔️,0.48
+UPLOAD_DATASE is not available in version 2.10.0.,ID_176,ID_176,✔️,0.65
+The UPLOAD_DATASE documentation can be located on the main version. Click [here](/docs/datasets/main/en/upload_datase) to be taken to the main version of the documentation.,ID_177,ID_177,✔️,0.48
+Datasets provides access to cloud storage services via `fsspec` FileSystem implementations.,ID_178,ID_48,❌,0.45
+It is possible to store and retrieve datasets from any cloud storage using Python.,ID_179,ID_179,✔️,0.47
+Examples of cloud storage providers that are compatible with the documentation are shown in the table.,ID_180,ID_180,✔️,0.43
+"The `load_dataset_builder` function can be used with the `data_files` parameter to indicate the location of the data files. Subsequently, the `download_and_prepare` method can be called on the returned builder object, with the output directory and storage options being specified.",ID_181,ID_181,✔️,0.47
+"It is suggested to save datasets in compressed Parquet format to maximize I/O. You can select this format by setting `file_format=""parquet""` when using the `download_and_prepare` method.",ID_182,ID_182,✔️,0.46
+"By calling the `download_and_prepare` method, you can set the `max_shard_size` parameter to specify the maximum shard size, which is 500MB by default.",ID_183,ID_183,✔️,0.50
+"Dask's `dask.dataframe.read_parquet` function allows you to load a dataset saved as sharded Parquet files, providing the path to the files and storage options as parameters.",ID_184,ID_184,✔️,0.84
+The `Dataset` object can be saved to cloud storage by utilizing the `save_to_disk` method. It requires the output directory path and storage options to be specified.,ID_185,ID_185,✔️,0.48
+"The `ls` method of a FileSystem instance can be employed to list files from a cloud storage, with the path to the directory needing to be specified as a parameter.",ID_186,ID_186,✔️,0.43
+"The `datasets` module provides the `load_from_disk` function, which can be used to retrieve a serialized dataset from cloud storage. All you need to do is to pass the directory path and storage options as parameters.",ID_187,ID_187,✔️,0.49
+This document is intended to supply information about the Datasets library.,ID_188,ID_188,✔️,0.43
+"This document contains sections such as Introduction, Tutorials, Step-by-step instructions, General information, Audio, Visual, Textual, Tabular, Dataset collection, Conceptual instructions, and Documentation.",ID_189,ID_189,✔️,0.49
+"By following the instructions in the guide, such as resampling the sampling rate and utilizing map() with audio datasets, you can manipulate audio data with this library.",ID_190,ID_190,✔️,0.47
+This guide provides instructions on how to handle any kind of dataset.,ID_191,ID_191,✔️,0.43
+This function is employed to transform a column into another feature type for decoding.,ID_192,ID_192,✔️,0.45
+"By utilizing the [Audio](/docs/datasets/v2.10.0/en/package_reference/main_classes#datasets.Audio) feature with this function, you can change the sampling rate.",ID_193,ID_193,✔️,0.47
+"The audio files are decoded and re-rendered in real-time, thus the next time you access an example, it will be resampled to 16kHz.",ID_194,ID_194,✔️,0.46
+The function assists in the preprocessing of the whole dataset in one go.,ID_195,ID_195,✔️,0.45
+It is essential to obtain a feature extractor and tokenizer and join them in a `processor`.,ID_196,ID_196,✔️,0.45
+It is only necessary to incorporate a `processor`.,ID_197,ID_197,✔️,0.80
+Ensure that the `audio` column is included in order to actually resample the audio data.,ID_198,ID_198,✔️,0.55
+Version 2.10.0 does not include it.,ID_199,ID_36,❌,0.44
+The main version of the documentation can be accessed by clicking on the link provided.,ID_200,ID_37,❌,0.51
+"Datasets' cache is a storage system that keeps previously obtained and processed datasets, thus making it possible to access the data quickly without having to download or process it again.",ID_201,ID_201,✔️,0.46
+"By keeping previously downloaded and processed datasets in the Datasets cache, it is possible to access the data quickly without having to download or process it again, thus saving time and resources when dealing with large datasets.",ID_202,ID_202,✔️,0.46
+"A fingerprint is assigned to the cache file of the dataset by Datasets, which monitors the current state of the dataset. The initial fingerprint is calculated through a hash of the Arrow table or a hash of the Arrow files if the dataset is stored on disk. Subsequent fingerprints are generated by combining the fingerprint of the prior state and a hash of the most recent transformation applied.",ID_203,ID_203,✔️,0.52
+"Any of the processing techniques from the How-to Process guides, such as Dataset.map() or Dataset.shuffle(), can be referred to as Transforms.",ID_204,ID_204,✔️,0.49
+"The hash of a dataset is recalculated by hashing the map function and its parameters (batch_size, remove_columns, etc.) with the help of a dill pickler which dumps the object into bytes.",ID_205,ID_205,✔️,0.46
+"If a non-hashable transform is applied, 🤗 Datasets will substitute it with a random fingerprint and give a warning. This transform is distinct from the ones used before, and 🤗 Datasets will recalculate all the transforms.",ID_206,ID_206,✔️,0.45
+The fingerprint.Hasher can be used to generate the hash of any Python object.,ID_207,ID_207,✔️,0.56
+Serializing the transforms with pickle or dill can help to prevent the need for recalculating all the transforms in 🤗 Datasets.,ID_208,ID_208,✔️,0.47
+"By adhering to the directions in the ""Create an audio dataset"" part of the documentation, you can assemble an audio dataset.",ID_209,ID_209,✔️,0.47
+You can make a dataset repository on the Hugging Face Hub to share your dataset with your team or anyone in the community.,ID_210,ID_447,❌,0.52
+The `datasets` module offers a `load_dataset` function which can be utilized to import a dataset.,ID_211,ID_211,✔️,0.46
+"1. Utilizing Dataset.push_to_hub() in python, one can generate an audio dataset from local files. 
+2. The AudioFolder builder can be used to construct an audio dataset repository. 
+3. A loading script can be written to produce an audio dataset.",ID_212,ID_212,✔️,0.48
+Requiring users to provide their contact information before they can access your dataset can be enabled on the Hub by following the Gated datasets guide.,ID_213,ID_213,✔️,0.66
+You can upload your own dataset to the Hugging Face Hub using the Dataset.push_to_hub() function by taking a column of audio file paths and casting it to the Audio feature with the cast_column() method.,ID_214,ID_214,✔️,0.44
+"AudioFolder is a dataset builder that eliminates the need for coding to quickly load a dataset with thousands of audio files. It will automatically incorporate any extra data such as transcription, accent, or intent, provided that it is included in a metadata file (metadata.csv/metadata.jsonl).",ID_215,ID_215,✔️,0.55
+Storing your metadata as a jsonl file may be beneficial if the data columns have a more intricate format (e.g. a list of floats) in order to prevent any parsing mistakes or misinterpreting complex values as strings. The metadata file should include a file_name column to associate an audio file with its metadata.,ID_216,ID_216,✔️,0.44
+`audiofolder` is a technique for loading audio datasets that involve multiple splits.,ID_217,ID_217,✔️,0.52
+"By providing the data directory in `data_dir` parameter when calling `load_dataset()`, you can load a dataset using `audiofolder`.",ID_218,ID_218,✔️,0.43
+"The directory structure for audio datasets with multiple splits should be as follows:
+data/train/first_train_audio_file.mp3
+data/train/second_train_audio_file.mp3
+data/test/first_test_audio_file.mp3
+data/test/second_test_audio_file.mp3",ID_219,ID_219,✔️,0.46
+"If the audio files are not situated in the same directory as the metadata file, the `file_name` column should contain the full relative path to the audio file, not just its name.",ID_220,ID_220,✔️,1.32
+`AudioFolder` can deduce the class labels of the dataset from the directory name automatically.,ID_221,ID_221,✔️,0.49
+"By providing the data directory in `data_dir` parameter when calling `load_dataset()`, you can load a dataset using `AudioFolder`.",ID_222,ID_222,✔️,0.52
+"If the audio files are not all located in the same directory or are not at the same level of the directory structure, the `label` column will not be added automatically. To include it, you must explicitly set `drop_labels=False`.",ID_223,ID_223,✔️,0.49
+It is possible to utilize `audiofolder` to load all the divisions of audio datasets from Kaggle competitions if the metadata features remain consistent for each split.,ID_224,ID_224,✔️,0.53
+"The directory for creating a dataset loading script should feature a `my_dataset.py` file, an optional `data` folder, and a `README.md` file.",ID_225,ID_225,✔️,0.47
+"Those with limited storage capacity can access the dataset without downloading it, and they can view a preview of the dataset in the dataset viewer.",ID_226,ID_226,✔️,0.48
+"Apart from understanding how to form a streamable dataset, you will be taught to construct a dataset builder class, arrange dataset configurations, attach dataset metadata, download and determine the dataset divisions, fabricate the dataset, and upload the dataset to the Hub.",ID_227,ID_227,✔️,0.53
+The GeneratorBasedBuilder serves as the foundation for datasets created by a dictionary generator.,ID_228,ID_105,❌,0.48
+"Three methods to build a dataset using the GeneratorBasedBuilder class are _info, _split_generators, and _generate_examples.",ID_229,ID_106,❌,1.19
+Subclass your dataset by using the BuilderConfig class to generate various configurations.,ID_230,ID_107,❌,0.56
+The dataset consists of a certain number of hours of transcribed speech recordings.,ID_231,ID_231,✔️,0.47
+`load_dataset()` allows users to select a configuration by specifying its name.,ID_232,ID_232,✔️,1.07
+"The DatasetInfo class can comprise a description of the dataset, features indicating the dataset column types, a link to the dataset homepage, the license type, and a BibTeX citation of the dataset.",ID_233,ID_233,✔️,0.45
+The next move is to acquire the dataset and delineate the divisions.,ID_234,ID_234,✔️,0.64
+Employ the download() technique.,ID_235,ID_235,✔️,0.75
+The download() method yields the location of the local file/archive.,ID_236,ID_236,✔️,0.43
+"The download() method can take a path to a file within a Hub dataset repository, a URL to a file located elsewhere, or a (nested) list or dictionary of filenames or URLs as argument.",ID_237,ID_237,✔️,0.47
+"Organize the audio files and sentence prompts in each split with the SplitGenerator, and label each split with a standard title such as Split.TRAIN, Split.TEST, and SPLIT.Validation.",ID_238,ID_238,✔️,0.44
+"In the gen_kwargs parameter, provide the file path for prompts_path and path_to_clips. To iterate over the audio files in the TAR archive, employ iter_archive() for audio_files.",ID_239,ID_239,✔️,0.50
+The method of generate_examples actually produces the samples in the dataset.,ID_240,ID_240,✔️,0.44
+"The generate_examples method takes in the prompts_path, path_to_clips, and audio_files from the preceding method as parameters.",ID_241,ID_241,✔️,0.43
+Iter_archive() is employed to sequentially access and yield files inside TAR archives.,ID_242,ID_242,✔️,0.63
+"The `_generate_examples` method yields (key, example) tuples with the intent of providing examples.",ID_243,ID_112,❌,0.44
+The `load_dataset` function retrieves a dataset from the Hub.,ID_244,ID_113,❌,0.78
+"The `extract()` method can be used to locally unpack TAR archives, however, it only works in non-streaming mode. Alternatively, `iter_archive()` can be used to iterate through the files within the archive.",ID_245,ID_245,✔️,0.49
+The `download_and_extract()` method is employed to acquire the metadata file indicated in `_METADATA_URL` and unpack it without streaming.,ID_246,ID_246,✔️,0.47
+"The `SplitGenerator` is employed to arrange the audio files and metadata of each split and label each split with a standard nomenclature such as: `Split.TRAIN`, `Split.TEST`, and `SPLIT.Validation`.",ID_247,ID_247,✔️,0.45
+The `iter_archive()` method allows for iteration over the audio files in the TAR archives and provides streaming capabilities for the dataset.,ID_248,ID_248,✔️,0.54
+"The `_generate_examples` method takes `local_extracted_archive`, `audio_files`, `metadata_path`, and `path_to_clips` as inputs and produces the metadata related to the audio files in the TAR file.",ID_249,ID_249,✔️,0.53
+"A tuple is yielded by the iter_archive() method which has the form (`path`, `f`), with `path` being a relative path to a file within the archive, and `f` representing the file object.",ID_250,ID_250,✔️,0.49
+"In order to obtain the complete route to the locally extracted file, we must combine the directory path where the archive is decompressed and the relative path of the audio file.",ID_251,ID_251,✔️,0.43
+"A dataset in tabular form is a generic representation of any data that is structured into rows and columns, with each row representing an instance and each column representing a feature (which can be either continuous or categorical).",ID_252,ID_252,✔️,0.49
+"For guidance on how to load tabular data, please refer to the Load tabular data section in the Datasets documentation.",ID_253,ID_253,✔️,0.48
+CSV files can be used to generate and load tabular datasets.,ID_254,ID_254,✔️,0.45
+Datasets can load multiple CSV files by providing them as a list to the `data_files` parameter.,ID_255,ID_255,✔️,0.48
+It is possible to assign particular CSV files to the training and testing divisions.,ID_256,ID_256,✔️,0.53
+Datasets can be used to load remote CSV files by providing the URLs.,ID_257,ID_257,✔️,0.47
+Datasets can be used to load zipped CSV files.,ID_258,ID_258,✔️,0.50
+The `from_pandas()` method facilitates loading datasets from Pandas DataFrames.,ID_259,ID_259,✔️,0.48
+The `splits` argument can be employed to indicate the name of the dataset division when obtaining datasets from Pandas DataFrames.,ID_260,ID_260,✔️,0.42
+"In case the dataset does not appear as anticipated when being imported from Pandas DataFrames, its attributes should be explicitly defined.",ID_261,ID_261,✔️,0.79
+Databases are usually the place where datasets are kept and can be accessed using SQL queries.,ID_262,ID_262,✔️,0.47
+"A dataset can be constructed by establishing a connection to a SQLite database, extracting the desired data, and forming it into a dataset.",ID_263,ID_263,✔️,0.51
+🤗 Datasets allows you to load a table from a SQL database by providing the table name and URI to the `from_sql()` method.,ID_264,ID_264,✔️,0.48
+You can use 🤗 Datasets to sift through data from a SQL table that has been loaded by employing the `filter()` method.,ID_265,ID_265,✔️,0.48
+It is feasible to load data from a SQL query rather than a complete table into 🤗 Datasets by providing the `from_sql()` method with your query and URI.,ID_266,ID_266,✔️,0.64
+You can link and import a dataset from a PostgreSQL database with 🤗 Datasets by configuring your PostgreSQL database and using the `from_sql()` method to bring in a dataset from a table or query.,ID_267,ID_267,✔️,0.49
+Developers who are eager to explore the code and gain insight into incorporating 🤗 Datasets into their model training process can take advantage of the quickstart.,ID_268,ID_268,✔️,0.44
+It is suggested that those just starting out begin with the tutorials to gain a more comprehensive understanding.,ID_269,ID_269,✔️,0.48
+"Once registered, users can work together on models, datasets and Spaces, get quicker results with accelerated inference, and alternate between different documentation themes.",ID_270,ID_270,✔️,0.47
+The audio preprocessing function utilizes a sampling rate of 16000.,ID_271,ID_271,✔️,0.43
+The audio array is preprocessed by the preprocess_function() function.,ID_272,ID_272,✔️,0.45
+The rename_column() function can be employed to alter the intent_class column to labels.,ID_273,ID_273,✔️,0.49
+The set_format() function can be employed to configure the dataset to torch format and indicate the columns desired to be formatted.,ID_274,ID_274,✔️,0.49
+A tool for extracting features is necessary for preprocessing image datasets in computer vision.,ID_275,ID_275,✔️,0.42
+"Data augmentation can be achieved by using Albumentations, imgaug, Kornia, and torchvision.",ID_276,ID_276,✔️,0.42
+The with_transform() function can be utilized to implement data augmentations in real-time.,ID_277,ID_277,✔️,0.61
+"Using torch.utils.data.DataLoader, you can package the dataset and craft a collate function to group the samples into batches.",ID_278,ID_278,✔️,0.48
+A model is trained using the Microsoft Research Paraphrase Corpus (MRPC) dataset to decide if two sentences have the same meaning.,ID_279,ID_279,✔️,0.43
+The MRPC dataset is trained with the BERT model and its tokenizer from the 🤗 Transformers library.,ID_280,ID_280,✔️,0.63
+"The tokenizer creates three additional columns in the dataset: input_ids, token_type_ids, and attention_mask.",ID_281,ID_281,✔️,0.49
+The encode function tokenizes batches of examples in a dataset to expedite processing.,ID_282,ID_282,✔️,0.42
+"The anticipated label name for BertForSequenceClassification is ""labels"".",ID_283,ID_283,✔️,0.48
+"To use PyTorch, the set_format() function should be employed to change the dataset format to ""torch"" and the columns to be formatted should be specified. For TensorFlow, the to_tf_dataset() function and a data collator should be used to make the dataset format compatible with TensorFlow.",ID_284,ID_284,✔️,0.45
+A comprehensive illustration of how to train a model on a text dataset can be found in the 🤗 Transformers text classification guide.,ID_285,ID_285,✔️,0.44
+You can gain a better understanding of 🤗 Datasets core concepts by reading our Conceptual Guides.,ID_286,ID_286,✔️,0.49
+"By accessing the link in the document, you can locate the Conceptual Guides for 🤗 Datasets.",ID_287,ID_287,✔️,0.44
+No information regarding the Quickstart for 🤗 Datasets is contained in the document.,ID_288,ID_288,✔️,0.99
+"As per the document, Audio, Vision, and NLP are all supported by Datasets.",ID_289,ID_289,✔️,0.47
+No instruction is given in the document on what action to take after going through the Conceptual Guides for 🤗 Datasets.,ID_290,ID_290,✔️,0.49
+"By accessing the link given in the document, you can get the installation guide for 🤗 Datasets.",ID_291,ID_291,✔️,0.53
+The goal of the Datasets documentation is to furnish guidance on how to employ and manipulate datasets.,ID_292,ID_561,❌,0.48
+"The Datasets documentation covers a range of topics, such as introductory information, tutorials, how-to guides, audio, vision, text, tabular data, and the dataset repository.",ID_293,ID_293,✔️,0.55
+"The documentation mentions two varieties of dataset objects, namely regular Dataset and IterableDataset.",ID_294,ID_294,✔️,0.46
+"A Dataset from Hugging Face offers quick random access to the rows and memory-mapping, thus allowing even large datasets to be loaded with only a limited amount of device memory.",ID_295,ID_295,✔️,0.43
+"Hugging Face's IterableDataset enables you to access and utilize the dataset without the need to wait for it to finish downloading, even for extremely large datasets that are too large to fit in memory or on disk.",ID_296,ID_296,✔️,0.44
+The `load_dataset()` function of Hugging Face can be used to load a Dataset by providing the name of the dataset and the split required.,ID_297,ID_297,✔️,0.46
+"You can interact with and manipulate the data stored in a Hugging Face Dataset object, which consists of columns of various data types. You can also retrieve examples from the dataset through indexing or slicing.",ID_298,ID_298,✔️,0.43
+"A IterableDataset is a type of dataset that iterates over the data one example at a time, allowing you to start using the dataset without having to wait for the entire download.",ID_299,ID_972,❌,0.51
+"The way an IterableDataset behaves is unlike that of a regular Dataset; you cannot access its examples randomly. To get the next item from the IterableDataset, you must iterate over its elements, for instance, by calling next(iter()) or using a for loop.",ID_300,ID_300,✔️,0.47
+IterableDataset.take() allows you to retrieve a subset of the dataset with a specified number of examples.,ID_301,ID_301,✔️,0.47
+This document serves as a tutorial on preprocessing a Dataset or IterableDataset.,ID_302,ID_302,✔️,0.47
+A Dataset class is employed to load and prepare data.,ID_303,ID_303,✔️,0.46
+A Dataset that is Iterable is a type of Dataset that enables cycling through the data.,ID_304,ID_304,✔️,0.47
+"By adhering to the Process guide, one can gain knowledge on how to preprocess a Dataset.",ID_305,ID_305,✔️,0.42
+"By following the Stream guide, one can acquire knowledge on how to preprocess an IterableDataset.",ID_306,ID_306,✔️,0.61
+"You can access a dataset from the Hub by clicking on the ""Load a dataset from the Hub"" link.",ID_307,ID_307,✔️,0.59
+The document does not provide any further instructions.,ID_308,ID_308,✔️,0.46
+The objective of the Datasets documentation is to furnish instructions and advice on the utilization of the Datasets library.,ID_309,ID_309,✔️,0.48
+"The Datasets documentation is divided into sections such as Introduction, Tutorials, How-to guides, Audio, Vision, Text, Tabular, Dataset repository, Conceptual guides, and Reference.",ID_310,ID_45,❌,0.48
+"The Dataset loading script is an alternative script that can be employed to load datasets that are not in the formats of CSV, JSON, JSON lines, text, or Parquet.",ID_311,ID_311,✔️,0.45
+"The function load_dataset() can be employed to automatically import datasets in CSV, JSON, JSON lines, text, or Parquet formats.",ID_312,ID_312,✔️,0.46
+"A Python script for loading datasets defines the different configurations, divisions, downloading and processing of the data.",ID_313,ID_313,✔️,0.50
+"A dataset loading script should incorporate details about the dataset, including a description, features, homepage, and citation. It should also specify the procedure for downloading and manipulating the data.",ID_314,ID_314,✔️,0.45
+The `load_dataset` function from the `datasets` library can be used to load a dataset loading script which should have the same name as the dataset repository or directory.,ID_315,ID_315,✔️,0.46
+"Datasets provide a BuilderConfig that enables the user to generate various configurations to choose from, such as with the SuperGLUE dataset.",ID_316,ID_316,✔️,0.45
+A script called SuperGLUE is available for setting up multiple configurations for your dataset.,ID_317,ID_317,✔️,0.45
+"A subclass of BuilderConfig holds information about your dataset, including the features, label classes, and the URL of the data files.",ID_318,ID_318,✔️,0.49
+"The SuperGlueConfig class has arguments such as features, data_url, citation, url, label_classes, and additional parameters in **kwargs.",ID_319,ID_319,✔️,0.47
+The SuperGLUE benchmark is embodied in the SuperGlue class.,ID_320,ID_320,✔️,0.47
+The load_dataset function allows users to specify a configuration name in order to load a particular configuration of the dataset.,ID_321,ID_515,❌,0.54
+The DEFAULT_CONFIG_NAME attribute is employed to establish a default dataset configuration in order to prevent a ValueError alert when loading a dataset with multiple configurations.,ID_322,ID_322,✔️,0.67
+The variable DEFAULT_CONFIG_NAME stores the name of the default configuration.,ID_323,ID_323,✔️,0.47
+"The user should not resort to a default configuration merely for convenience, but only when it is appropriate.",ID_324,ID_324,✔️,0.51
+"Once the characteristics of the dataset have been identified, the subsequent step is to acquire the data files and arrange them in accordance with their divisions.",ID_325,ID_325,✔️,0.50
+"A dictionary of URLs pointing to the original data files can be created in the loading script, and DownloadManager.download_and_extract() can be used to download the data files.",ID_326,ID_326,✔️,0.47
+SplitGenerator is a straightforward class that holds the name of each split and offers gen_kwargs which furnishes the paths of the data files to be loaded for each split.,ID_327,ID_327,✔️,0.43
+"The aim of DatasetBuilder._generate_examples is to scan and interpret the data files, and then produce a pair of an id and an example from the dataset.",ID_328,ID_328,✔️,0.46
+"The `README.md` in YAML of the dataset card contains the dataset metadata, which provides details such as the number of samples needed to ensure the dataset was generated correctly, and the `features` of the dataset.",ID_329,ID_993,❌,0.43
+You can create dataset metadata by executing the command `datasets-cli test path/to/<your-dataset-loading-script> --save_info --all_configs`.,ID_330,ID_330,✔️,0.48
+You can upload your dataset to the Hub by creating a dataset card and then submitting it.,ID_331,ID_331,✔️,0.57
+"The following code can be used to obtain your dataset from the Hub: `from datasets import load_dataset; load_dataset(""<username>/my_dataset"")`.",ID_332,ID_332,✔️,0.47
+Sharding can be used to speed up the dataset generation process by running the script in parallel. This is especially useful if you have a large number of TAR archives or JSONL files.,ID_333,ID_333,✔️,0.48
+"By using sharding in your dataset, you can specify lists of files in `gen_kwargs` to be shards. This will enable datasets to spawn multiple workers to execute `_generate_examples` in parallel, with each worker being allocated a subset of shards to process. Additionally, users can also specify the number of processes to be used as workers by setting `num_proc=` in `load_dataset()`.",ID_334,ID_334,✔️,0.50
+"The ArrowBasedBuilder class in datasets enables the generation of batches of data instead of individual examples, thus accelerating the dataset creation by outputting Arrow tables instead of examples.",ID_335,ID_335,✔️,0.44
+"The indexing feature in Datasets facilitates searching for samples within a dataset, which can be beneficial when attempting to obtain relevant examples from a dataset for your NLP project.",ID_336,ID_336,✔️,0.49
+FAISS and ElasticSearch are the tools employed for indexing in Datasets.,ID_337,ID_337,✔️,0.49
+The search index can be advantageous for NLP projects by permitting users to access particular samples from a dataset that are pertinent to their project.,ID_338,ID_338,✔️,0.44
+FAISS is a system that finds documents by comparing their vector representations.,ID_339,ID_339,✔️,0.45
+You can obtain vector representations through the DPR model by getting it from 🤗 Transformers and then utilizing it to calculate the vector representations of your data.,ID_340,ID_340,✔️,0.57
+You can decide which system you want to use to create an index for your dataset by using either [Dataset.add_faiss_index()](/docs/datasets/v2.10.0/en/package_reference/main_classes#datasets.Dataset.add_faiss_index) or [Dataset.add_elasticsearch_index()](/docs/datasets/v2.10.0/en/package_reference/main_classes#datasets.Dataset.add_elasticsearch_index).,ID_341,ID_341,✔️,0.46
+"You can use the DPR Question Encoder to query your dataset with the embeddings index, [Dataset.get_nearest_examples()](/docs/datasets/v2.10.0/en/package_reference/main_classes#datasets.Dataset.get_nearest_examples) to search for a question, and then access the examples that are retrieved.",ID_342,ID_342,✔️,0.50
+You can store the index on disk with [Dataset.save_faiss_index()](/docs/datasets/v2.10.0/en/package_reference/main_classes#datasets.Dataset.save_faiss_index) or [Dataset.save_elasticsearch_index()](/docs/datasets/v2.10.0/en/package_reference/main_classes#datasets.Dataset.save_elasticsearch_index) and retrieve it later with [Dataset.load_faiss_index()](/docs/datasets/v2.10.0/en/package_reference/main_classes#datasets.Dataset.load_faiss_index) or [Dataset.load_elasticsearch_index()](/docs/datasets/v2.10.0/en/package_reference/main_classes#datasets.Dataset.load_elasticsearch_index).,ID_343,ID_343,✔️,0.48
+You can use `Dataset.get_nearest_examples()` to query the `context` index.,ID_344,ID_344,✔️,0.47
+"When constructing the index, specify the `es_index_name` parameter to utilize the index again.",ID_345,ID_345,✔️,0.45
+You can call `Dataset.load_elasticsearch_index()` later with the index name to reload it.,ID_346,ID_346,✔️,0.94
+"For more sophisticated ElasticSearch utilization, you can configure your own setup with personalized parameters.",ID_347,ID_347,✔️,1.99
+Datasets provide a range of functions that enable users to manipulate and prepare data for training.,ID_348,ID_348,✔️,1.04
+You can begin working with Datasets by consulting the Quickstart and Installation guides in the documentation.,ID_349,ID_349,✔️,0.49
+"The tutorials available for Datasets encompass Loading a dataset from the Hub, Becoming familiar with your dataset, Preprocessing, Assessing predictions, Constructing a dataset, and Distributing a dataset to the Hub.",ID_350,ID_350,✔️,0.96
+"Datasets are able to handle audio, visual, textual, and tabular information.",ID_351,ID_351,✔️,0.55
+"The how-to guides for Datasets comprise of steps such as Loading, Processing, Streaming, Utilizing TensorFlow, Utilizing PyTorch, Caching, Cloud storage, Indexing, Measuring, and Beam Datasets.",ID_352,ID_352,✔️,0.95
+"In Datasets, the Dataset Repository provides you with the ability to share, generate a script for loading a dataset, make a dataset card, and organize your repository.",ID_353,ID_353,✔️,0.52
+"By joining the Hugging Face community and gaining access to the enhanced documentation experience, you can work together on models, datasets, and Spaces through Datasets.",ID_354,ID_354,✔️,0.57
+It is assumed that you have a good understanding and are comfortable with the fundamentals of 🤗 Datasets.,ID_355,ID_355,✔️,0.48
+It is suggested that new users should begin by viewing our tutorials.,ID_356,ID_356,✔️,0.46
+Those who are curious can examine Chapter 5 of the Hugging Face course.,ID_357,ID_357,✔️,0.46
+"Guides have been divided into six parts: General usage, Audio, Vision, Text, Tabular, and Dataset repository.",ID_358,ID_358,✔️,1.13
+"If you have queries regarding 🤗 Datasets, you can join the forum and seek answers from the community.",ID_359,ID_359,✔️,0.44
+The practice of caching in datasets is the act of storing already processed data and scripts on a user's computer to prevent the need for re-downloading or reprocessing the entire dataset each time it is accessed.,ID_360,ID_360,✔️,0.45
+Cache management is essential in datasets as it helps to conserve time and resources by preventing the requirement to re-download or re-process the entire dataset each time it is utilized.,ID_361,ID_361,✔️,0.47
+You can refer to the documentation to alter the cache directory in datasets.,ID_362,ID_362,✔️,0.90
+"By altering the shell environment variable `HF_DATASETS_CACHE` to a different directory, the default cache directory for datasets can be changed.",ID_363,ID_363,✔️,0.49
+You can specify the directory for caching a certain dataset or metric by setting the `cache_dir` parameter to the desired path when loading the dataset or metric.,ID_364,ID_364,✔️,0.45
+"By using the `load_from_cache_file` argument in the `Dataset.map()` method, you can determine whether a dataset is loaded from the cache or not. If you set it to `False`, the function will be executed over the entire dataset instead of loading it from its previous state.",ID_365,ID_365,✔️,0.45
+The `Dataset.cleanup_cache_files()` method can be used to clear out cache files in the directory.,ID_366,ID_366,✔️,0.96
+"You can control caching by adjusting the `load_from_cache_file` argument in the `Dataset.map()` method or by using the `disable_caching()` function. To keep the metric in CPU memory instead of caching it, set the `keep_in_memory` parameter to `True` when loading the metric.",ID_367,ID_367,✔️,0.44
+"By disabling the cache and copying the dataset in-memory, you can enhance the performance of the dataset. This can be achieved by setting `datasets.config.IN_MEMORY_MAX_SIZE` or the `HF_DATASETS_IN_MEMORY_MAX_SIZE` environment variable to a value that is compatible with your RAM memory.",ID_368,ID_368,✔️,0.59
+"Datasets that are too voluminous to be handled by one machine are processed using Apache Beam, a library for parallel data processing, which is known as Beam Datasets.",ID_369,ID_369,✔️,0.48
+Apache Beam provides a framework for parallel data processing.,ID_370,ID_370,✔️,0.44
+A distributed system is utilized to execute a processing pipeline for the processing of Beam Datasets.,ID_371,ID_371,✔️,0.63
+"Beam Datasets can be processed with backends like Apache Flink, Apache Spark, or Google Cloud Dataflow.",ID_372,ID_372,✔️,0.60
+"Beam pipelines can be used to process some of the larger datasets, such as Wikipedia and Wiki40b.",ID_373,ID_373,✔️,0.51
+It is possible to load pre-existing Beam pipelines using the load_dataset() function.,ID_374,ID_374,✔️,0.48
+"In order to execute a Beam pipeline with Dataflow in Beam Datasets, you must provide the dataset and configuration you wish to process, enter your Google Cloud Platform credentials, designate your Python requirements, and execute the pipeline.",ID_375,ID_375,✔️,0.44
+"It is possible to modify the settings to switch between Flink and Spark, the output destination between S3 bucket and HDFS, and the number of workers when executing your pipeline with Beam Datasets.",ID_376,ID_376,✔️,0.43
+Version 2.10.0 does not contain it.,ID_377,ID_36,❌,0.50
+The main version of the documentation can be accessed by clicking on the link.,ID_378,ID_37,❌,0.47
+"By consulting the ""Load text data"" section of the Hugging Face's Datasets documentation, one can load text data.",ID_379,ID_379,✔️,0.67
+"Tutorials on how to utilize Hugging Face's Datasets can be located in the ""Tutorials"" part of the documentation.",ID_380,ID_380,✔️,0.46
+"You can employ Hugging Face's Datasets with either TensorFlow or PyTorch. The ""General usage"" section of the documentation offers specific instructions for using the Datasets with these frameworks.",ID_381,ID_381,✔️,0.56
+"By referring to the ""Share a dataset to the Hub"" tutorial in the ""Tutorials"" section of the documentation, you can learn how to share a dataset to the Hub with Hugging Face's Datasets.",ID_382,ID_382,✔️,0.51
+"Using Hugging Face's Datasets, you can load a range of data types, such as text, audio, vision, and tabular data. The documentation provides specific instructions for loading each type of data.",ID_383,ID_383,✔️,0.57
+Python's library for manipulating datasets is called Datasets.,ID_384,ID_384,✔️,0.46
+The dataset is constructed by sampling a text file line by line.,ID_385,ID_385,✔️,0.43
+🤗 Datasets allows you to load a dataset from a directory by providing the path of the data directory.,ID_386,ID_386,✔️,0.90
+You can select the sampling of a text file either by paragraph or the whole document by setting the `sample_by` parameter in 🤗 Datasets.,ID_387,ID_387,✔️,0.46
+🤗 Datasets can be used to load specific files by utilizing grep patterns.,ID_388,ID_388,✔️,0.66
+It is possible to obtain remote text files via HTTP using 🤗 Datasets by providing the URLs instead of local file paths.,ID_389,ID_389,✔️,0.56
+Albumentations is a Python package providing data augmentation for computer vision.,ID_390,ID_564,❌,0.48
+"The NYU Depth V2 dataset is composed of video sequences from multiple indoor scenes, captured by RGB and depth cameras. It contains scenes from 3 cities and offers images with their corresponding depth maps as labels.",ID_391,ID_391,✔️,0.47
+"The following code can be used to get the train split of the NYU Depth V2 dataset: 
+```
+from datasets import load_dataset
+train_dataset = load_dataset(""sayakpaul/nyu_depth_v2"", split=""train"")
+```",ID_392,ID_392,✔️,0.48
+"The NYU Depth V2 dataset contains two fields, namely `image` and `depth_map`.",ID_393,ID_393,✔️,0.46
+"Using `.convert('RGB')`, we must first convert the data type of the depth map to `uint8` as PIL cannot display `float32` images. Afterwards, we can use `plt.cm` to create a colored depth map and display it with either `plt.imshow()` or the `show_depthmap()` function given in the guide.",ID_394,ID_394,✔️,0.54
+The guide furnishes directions on how to execute transformations to a depth estimation dataset through the Albumentations library.,ID_395,ID_395,✔️,0.63
+"The goal of the Datasets documentation is to offer tutorials, how-to instructions, and conceptual guidance for utilizing 🤗 Datasets.",ID_396,ID_396,✔️,0.48
+"The Datasets manual provides information on how to load and process data, integrate Datasets with TensorFlow and PyTorch, construct datasets, and handle audio, visual, textual, and tabular data.",ID_397,ID_397,✔️,0.52
+"To begin using 🤗 Datasets, refer to the Quickstart guide in the Datasets documentation for guidance.",ID_398,ID_398,✔️,0.45
+"By becoming a part of the Hugging Face community, you can work together on models, datasets, and Spaces, get quicker results with accelerated inference, and change between documentation themes.",ID_399,ID_399,✔️,0.48
+"You will be taught how to upload various dataset configurations and divisions, interact with the data, analyze its content, pre-process it, and upload it to the Hub.",ID_400,ID_400,✔️,0.44
+The tutorials presuppose a rudimentary understanding of Python and a machine learning library such as PyTorch or TensorFlow.,ID_401,ID_401,✔️,0.47
+Have a look at the quickstart to find out what 🤗 Datasets can offer.,ID_402,ID_402,✔️,0.48
+The tutorials provided here only provide an introduction to the fundamentals of working with Datasets. There are many other features and applications that have not been addressed.,ID_403,ID_403,✔️,0.45
+You may want to peruse Chapter 5 of the Hugging Face course.,ID_404,ID_404,✔️,0.54
+You can become a member of the forum and pose questions to the community.,ID_405,ID_405,✔️,0.58
+"Datasets is a repository which facilitates the access and exchange of datasets for Audio, Computer Vision, and Natural Language Processing (NLP) activities.",ID_406,ID_406,✔️,0.44
+"Datasets can be utilized for tasks related to Audio, Computer Vision, and Natural Language Processing (NLP).",ID_407,ID_407,✔️,0.47
+"The tutorials for Datasets include: An Overview, Loading a dataset from the Hub, Becoming familiar with the dataset, Preprocessing, Assessing predictions, Generating a dataset, and Uploading a dataset to the Hub.",ID_408,ID_408,✔️,0.80
+"Datasets are able to accommodate audio, image, textual, and tabular information.",ID_409,ID_440,❌,0.47
+"TensorFlow, PyTorch, and JAX are all compatible with Datasets.",ID_410,ID_159,❌,0.46
+"The objective of the Datasets repository is to provide a platform to share, generate a script for loading a dataset, generate a dataset card, and organize the repository.",ID_411,ID_411,✔️,0.71
+"The different types of guides for Datasets are: Tutorials, Explanations, and Documentation.",ID_412,ID_412,✔️,1.05
+It is possible to load a dataset in one line of code and then take advantage of powerful data manipulation techniques to quickly prepare the dataset for training.,ID_413,ID_413,✔️,0.49
+"It is possible to process large datasets with zero-copy reads, allowing for maximum speed and efficiency without any memory limitations.",ID_414,ID_414,✔️,0.45
+This tool is supported by the Apache Arrow format.,ID_415,ID_415,✔️,0.53
+"This tool has a strong connection with the Hugging Face Hub, making it easy to upload and share datasets with the machine learning community.",ID_416,ID_416,✔️,0.46
+"Tutorials are available to assist you in grasping the fundamentals and getting used to loading, accessing, and manipulating a dataset.",ID_417,ID_417,✔️,0.87
+"Yes, there are useful manuals available to assist you in reaching a particular objective and understand how to employ this tool to tackle real-world issues.",ID_418,ID_418,✔️,0.51
+"Conceptual guides are available to help build a better understanding of significant topics like the data format, the cache, and how datasets are created.",ID_419,ID_419,✔️,0.63
+Technical descriptions of the classes and methods of this tool can be found in the reference section.,ID_420,ID_420,✔️,0.96
+You can access the examples that are automatically decoded and resampled by the Audio feature to load an audio dataset.,ID_421,ID_421,✔️,0.91
+"When you access the examples, the Audio feature will automatically decode and resample the audio files.",ID_422,ID_422,✔️,0.53
+The Text section of the documentation has details on loading text data.,ID_423,ID_423,✔️,0.52
+"By registering for an account, you can join the Hugging Face community and work together on models, datasets, and Spaces.",ID_424,ID_424,✔️,0.51
+The `audio` libraries must be installed.,ID_425,ID_425,✔️,0.60
+The `cast_column()` function is to be employed to convert a column of audio file paths into an `Audio` feature.,ID_426,ID_426,✔️,0.48
+`AudioFolder` is a dataset builder that facilitates the rapid assembly and loading of audio datasets with thousands of audio files.,ID_427,ID_427,✔️,0.51
+Ensure that your dataset has a `metadata.csv` file which contains a `file_name` column that connects audio files to their respective metadata.,ID_428,ID_428,✔️,0.48
+It is possible to load remote datasets from their URLs by using the `data_files` parameter.,ID_429,ID_473,❌,0.51
+Include the option `drop_metadata=True` when calling `load_dataset()`.,ID_430,ID_430,✔️,0.58
+`AudioFolder` can deduce the label name from the directory name without any manual input.,ID_431,ID_431,✔️,0.50
+The audio dataset can be loaded by utilizing the `load_dataset` function.,ID_432,ID_432,✔️,0.52
+The path to the folder with the audio data is specified by the `data_dir` parameter.,ID_433,ID_433,✔️,0.84
+"You can create your own `AudioFolder` dataset, as outlined in the ""Create an audio dataset"" guide, for more details.",ID_434,ID_434,✔️,0.60
+"A guide on how to load datasets of any kind can be located in the ""general loading guide"".",ID_435,ID_435,✔️,0.61
+"This code can be used to load not only one type of audio dataset, but also others. For instance, an `AudioFolder` dataset with metadata can be loaded.",ID_436,ID_436,✔️,0.63
+"This code can be used to load audio data from local files and `AudioFolder` with metadata, as well as other available options.",ID_437,ID_437,✔️,0.81
+"Hugging Face has created a tool called Datasets, which enables people to make their datasets available to the Machine Learning world.",ID_438,ID_438,✔️,0.56
+"To begin working with Datasets, you can refer to the Quickstart and Installation sections of the documentation.",ID_439,ID_439,✔️,0.50
+"Datasets accommodate audio, visual, textual, and tabular information.",ID_440,ID_440,✔️,0.48
+"TensorFlow, PyTorch, and JAX are all compatible with Datasets.",ID_441,ID_159,❌,0.62
+You have the ability to generate your own dataset with the help of Datasets.,ID_442,ID_442,✔️,0.46
+"By adhering to the guidelines on the Share page of the documentation, you can submit a dataset to the Hugging Face Hub.",ID_443,ID_443,✔️,0.59
+"The Hugging Face collective is a collection of people who work together on models, datasets, and Spaces to make Machine Learning available to everyone.",ID_444,ID_444,✔️,0.56
+"At present, the Hugging Face Hub contains thousands of datasets in more than one hundred languages.",ID_445,ID_445,✔️,0.49
+"Dataset repositories provide amenities like free data hosting, version control, commit history and diffs, metadata to facilitate discovery, and dataset cards to document licensing, restrictions, and so on.",ID_446,ID_446,✔️,0.55
+"By creating a dataset repository on the Hugging Face Hub, you can make your dataset available to the public or keep it private, depending on your preference.",ID_447,ID_447,✔️,0.82
+"If your dataset is not in a supported format like CSV, JSON, JSON lines, text or Parquet, or if you want more control over how your dataset is loaded, you can write your own dataset script. Otherwise, the script also supports many kinds of compressed file types such as GZ, BZ2, LZ4, LZMA or ZSTD, and the dataset script is optional.",ID_448,ID_448,✔️,0.61
+"In the absence of a dataset script, all files in the supported formats will be loaded. However, if a dataset script is present, it will be downloaded and executed in order to download and prepare the dataset.",ID_449,ID_449,✔️,0.57
+You can either generate a new dataset repository from your Hugging Face Hub account or utilize the huggingface-cli repo create command to upload a dataset from the terminal.,ID_450,ID_450,✔️,0.55
+Git LFS and the git clone command can be used to clone the repository.,ID_451,ID_451,✔️,0.52
+"It is optional to upload the raw data files of the dataset, but if they are hosted elsewhere, the URLs should be specified in the dataset script. Additionally, it is also optional to include the dataset loading script if the data files are already in the supported formats such as csv/jsonl/json/parquet/txt.",ID_452,ID_452,✔️,0.53
+"A single line of code is all it takes to load your dataset, just use the command `dataset = load_dataset(""namespace/your_dataset_name"")`.",ID_453,ID_453,✔️,0.51
+"By creating a dataset card, you can make your dataset discoverable. To learn more about this process, please refer to the ""Create a dataset card"" guide.",ID_454,ID_454,✔️,0.94
+"By consulting the datasets forum, you may be able to find assistance with your dataset script. It is likely that someone has encountered similar problems and revealed how they were able to resolve them.",ID_455,ID_455,✔️,0.54
+"If you would like the Hugging Face team to evaluate your dataset script, you can start a conversation in the Community section of your dataset with the statement: ""# Dataset review request for <Dataset name>"". The Hugging Face team will be glad to review your dataset script and provide feedback.",ID_456,ID_456,✔️,0.64
+"If you believe a modification is necessary for an existing GitHub dataset, you can initiate a discussion or submit a Pull Request via the ""Community"" tab. The Hugging Face team will then inspect the code of the dataset.",ID_457,ID_457,✔️,0.57
+The aim of the Datasets documentation is to furnish knowledge and advice on how to utilize and manipulate datasets.,ID_458,ID_561,❌,0.64
+"In the Datasets documentation, tutorials are provided for tasks such as loading a dataset from the Hub, preprocessing, evaluating predictions, creating a dataset, and uploading a dataset to the Hub.",ID_459,ID_459,✔️,0.53
+"The Datasets documentation provides a range of tutorials, such as loading, processing, streaming, integration with TensorFlow and PyTorch, cache management, cloud storage, search index, metrics, and Beam Datasets.",ID_460,ID_460,✔️,0.52
+Using map() is one of the techniques for manipulating image datasets.,ID_461,ID_461,✔️,0.60
+The `set_transform()` is used to apply data augmentations to a dataset.,ID_462,ID_462,✔️,0.59
+The `map()` function can be used to apply transformations to all elements of a dataset.,ID_463,ID_463,✔️,0.80
+An illustration of a transformation that can be utilized on an image is `ColorJitter`.,ID_464,ID_464,✔️,0.53
+`map()` requires more disk space than `set_transform()`.,ID_465,ID_465,✔️,0.49
+"Besides `torchvision`, Albumentations, Kornia, and imgaug are other data augmentation libraries that can be employed.",ID_466,ID_466,✔️,0.56
+"The `image` column holds a PIL object, from which image datasets can be sourced.",ID_467,ID_467,✔️,0.51
+"In order to work with image datasets, it is necessary to have the `vision` dependency installed. Refer to the installation guide to find out how to set it up.",ID_468,ID_468,✔️,0.69
+"The datasets library provides the `load_dataset()` function to enable loading of an image dataset, where you need to specify the name of the dataset and the split you want to load.",ID_469,ID_469,✔️,0.53
+"By using the row index first and then the `image` column - `dataset[0][""image""]` - one can access an image dataset without having to decode and resample all the image objects in the dataset.",ID_470,ID_470,✔️,0.61
+"The `cast_column()` function can be used to accept a column of image file paths, and the `Image` feature can be used to decode it into a PIL image, thus allowing the loading of a dataset from the image path.",ID_471,ID_471,✔️,0.84
+An `ImageFolder` dataset builder can be used to load a dataset by indicating `imagefolder` and the directory of the dataset in `data_dir`.,ID_472,ID_472,✔️,0.59
+The `load_dataset()` function allows you to access remote datasets from their URLs by inputting the URL into the `data_files` parameter.,ID_473,ID_473,✔️,0.68
+This guide is devoted to assembling an image dataset.,ID_474,ID_474,✔️,0.56
+The guide can be located at the provided link: ./image_dataset.,ID_475,ID_475,✔️,0.68
+A guide for constructing an audio dataset is available; the link is /docs/datasets/v2.10.0/audio_dataset.,ID_476,ID_476,✔️,0.54
+"html
+
+You can find a guide on how to process image data at the link provided: /docs/datasets/v2.10.0/image_process.html",ID_477,ID_477,✔️,0.55
+The choices for loading image data include local files and ImageFolder.,ID_478,ID_478,✔️,0.49
+"Arrow is a data format that stores information in a columnar memory structure, thus allowing for rapid processing and transportation of large volumes of data.",ID_479,ID_479,✔️,0.55
+"The columnar memory layout of Arrow facilitates the rapid processing and transfer of large amounts of data, making it a highly advantageous technology.",ID_480,ID_479,❌,0.53
+"Arrow is a data interchange format that is not specific to any language and enables zero-copy reads, as well as accommodating a variety of column types.",ID_481,ID_481,✔️,0.53
+"Arrow's format is designed to enable zero-copy reads, thereby eliminating serialization overhead, and its column-oriented structure makes it highly efficient when it comes to querying and processing data slices or columns. Moreover, Arrow supports a wide range of column types and facilitates copy-free hand-offs to common machine learning tools.",ID_482,ID_482,✔️,0.55
+"Arrow's memory-mapping capability permits datasets to be supported by an on-disk cache, which is mapped to memory for quick retrieval. This design makes it possible to use large datasets on machines with limited device memory.",ID_483,ID_483,✔️,0.85
+"Iterating through a memory-mapped dataset with Arrow is speedy. For instance, going through the full English Wikipedia dataset on a laptop yields speeds of 1-3 Gbit/s.",ID_484,ID_484,✔️,0.60
+A dataset card serves to encourage responsible usage and alert users to any potential biases that may exist in a dataset.,ID_485,ID_485,✔️,1.62
+"Cards for datasets enable users to comprehend and appraise the data they are utilizing, including any possible biases or restrictions.",ID_486,ID_486,✔️,0.64
+"In order to construct a dataset card, you should furnish data about the dataset, including its intent, any potential prejudices, and any applicable metadata.",ID_487,ID_487,✔️,0.51
+"A `README.md` file in a dataset repository, known as a dataset card, is designed to give users information regarding the dataset's context, creation, and other related considerations.",ID_488,ID_488,✔️,0.58
+"To make a dataset card, go to your dataset repository on the Hub and click ""Create Dataset Card"". Afterwards, use the Metadata UI to pick applicable tags and fill out the template with details about the dataset.",ID_489,ID_489,✔️,0.61
+"A Dataset Card should provide information regarding the dataset's contents, context for utilization, how it was formulated, and any other relevant considerations that users should take into account. For more detailed information on what to include in each part of the card, please refer to the Dataset Card Creation Guide.",ID_490,ID_490,✔️,0.53
+"It is not necessary to add tags to a dataset card; nevertheless, it is advantageous to choose pertinent tags to facilitate users to locate your dataset on the Hub.",ID_491,ID_491,✔️,0.68
+"You can take advantage of existing dataset cards such as SNLI, CNN/DailyMail, and Allociné to get a head start on creating your own dataset card.",ID_492,ID_492,✔️,0.82
+The Datasets documentation furnishes directions and data on the utilization and manipulation of different types of datasets.,ID_493,ID_493,✔️,0.88
+"The documentation encompasses datasets related to audio, vision, text, and tabular.",ID_494,ID_494,✔️,0.54
+"The Datasets library furnishes particular techniques for dealing with text datasets, including tokenization and matching of labels for NLI datasets.",ID_495,ID_495,✔️,0.62
+"By becoming a member of the Hugging Face community, users can take advantage of an enhanced documentation experience, work together on models and datasets, and get quicker examples with improved inference.",ID_496,ID_496,✔️,0.55
+"The datasets package's map() function facilitates the tokenization of multiple examples in a single batch, thereby increasing its speed.",ID_497,ID_497,✔️,0.60
+"The following code can be used to get a tokenizer from the Transformers package: from transformers import AutoTokenizer and then tokenizer = AutoTokenizer.from_pretrained(""bert-base-cased"").",ID_498,ID_498,✔️,0.50
+"By setting the batched parameter to True in the map() function and passing the examples to the tokenizer, it is possible to apply the tokenizer to batches of examples.",ID_499,ID_499,✔️,0.63
+The align_labels_with_mapping() function can be used to match a dataset label id with its label name by providing a dictionary of label mappings and the column to align on.,ID_500,ID_500,✔️,0.54
+This document serves as an overview of datasets.,ID_501,ID_501,✔️,0.55
+One way to create and distribute an image dataset is to utilize `ImageFolder` and incorporate metadata.,ID_502,ID_502,✔️,0.57
+`ImageFolder` is a no-code approach that allows one to rapidly generate an image dataset with thousands of images.,ID_503,ID_503,✔️,0.63
+"This document furnishes data on how to assemble audio, visual, textual, and tabular datasets.",ID_504,ID_504,✔️,0.56
+"It is possible to work together on models, datasets, and Spaces through the Hugging Face community.",ID_505,ID_505,✔️,0.72
+"By signing up for the augmented documentation experience, you can change between documentation themes.",ID_506,ID_506,✔️,0.57
+"This file holds metadata about objects in an image, including their boundaries and classifications.",ID_507,ID_507,✔️,1.01
+The `load_dataset` function can be used to load a dataset of type `ImageFolder` by providing the directory path and split.,ID_508,ID_508,✔️,0.68
+You can upload your dataset to the Hub by calling the `push_to_hub()` method and providing your Hugging Face account details and the name of your dataset.,ID_509,ID_509,✔️,0.70
+"A Python script which defines the splits and configurations of a dataset, as well as managing the downloading and generation of the dataset, is known as a dataset loading script.",ID_510,ID_510,✔️,0.65
+The `GeneratorBasedBuilder` is the foundation class for datasets that are generated from a dictionary generator.,ID_511,ID_511,✔️,0.57
+"The document makes reference to the Imagenette dataset and furnishes a link to it, yet does not supply a thorough explanation of it.",ID_512,ID_512,✔️,0.56
+A subclass of BuilderConfig can be created to generate the links to download the images and labels in data_url and metadata_urls.,ID_513,ID_513,✔️,0.56
+"At the top of GeneratorBasedBuilder, you can specify the subsets you want to create with a name, description, and the source of images and labels for each configuration.",ID_514,ID_514,✔️,0.52
+The load_dataset function allows users to access a particular configuration of the dataset by specifying the configuration name.,ID_515,ID_515,✔️,0.53
+"In the DatasetInfo class, it is essential to include details such as description, features, supervised_keys, homepage, citation, and license.",ID_516,ID_516,✔️,0.60
+The Hugging Face Datasets library provides a code to create datasets.,ID_517,ID_517,✔️,0.52
+"The DownloadManager.download() method can take a file name from a Hub dataset repository, a URL pointing to a file hosted externally, or a list/dictionary containing file names/URLs.",ID_518,ID_518,✔️,0.51
+"Splits should be labeled using a standardized naming convention such as `Split.TRAIN`, `Split.TEST`, and `SPLIT.Validation`.",ID_519,ID_519,✔️,0.49
+The _generate_examples() function produces images and labels for divisions.,ID_520,ID_520,✔️,0.53
+"The given code is designed to generate a dictionary with image path, image bytes, and label for each image file located in the specified directory.",ID_521,ID_521,✔️,0.56
+"To create metadata for the dataset and check the loading script, use the command ""datasets-cli test path/to/<your-dataset-loading-script> --save_info --all_configs"".",ID_522,ID_522,✔️,0.69
+"The ""load_dataset"" function from the ""datasets"" module enables one to access the dataset from the Hub by providing the username and dataset name.",ID_523,ID_523,✔️,0.50
+Two varieties of dataset objects are Dataset and IterableDataset.,ID_524,ID_524,✔️,1.12
+It is not stated in the given document what the distinction is between Dataset and IterableDataset.,ID_525,ID_525,✔️,0.57
+"A major distinction between a Dataset and an IterableDataset is that a Dataset allows for random access to the rows, while an IterableDataset loads the data gradually as it is traversed.",ID_526,ID_526,✔️,0.55
+"The IterableDataset is perfect for large datasets (think hundreds of GBs!) because of its lazy loading and speed benefits. It is also great for streaming datasets composed of multiple shards, each of which is hundreds of gigabytes.",ID_527,ID_527,✔️,0.49
+Random access to the rows of a Dataset can be achieved by using `my_dataset[0]`.,ID_528,ID_528,✔️,0.79
+A `for` loop can be used to load data progressively from an IterableDataset row by row.,ID_529,ID_529,✔️,0.50
+"You can construct a Dataset from either lists or dictionaries, and all the data is converted to Arrow, thus allowing you to access any row with ease.",ID_530,ID_530,✔️,0.51
+"In order to construct an IterableDataset, a ""lazy"" loading method must be supplied. For this purpose, generator functions are commonly used in Python, which `emit` a single example at a time.",ID_531,ID_531,✔️,0.52
+The transformation from CSV to Arrow format is essential for loading the dataset and it can be time-consuming and space-consuming if the dataset is large.,ID_532,ID_532,✔️,0.51
+"You can stream local files directly to an IterableDataset, thereby avoiding the need to convert and thus conserving disk space.",ID_533,ID_533,✔️,0.48
+"A variety of file formats are accepted, such as CSV, JSONL, Parquet, images, and audio.",ID_534,ID_534,✔️,0.52
+"Data processing that is done eagerly processes the entire dataset right away and provides the result, whereas lazy data processing performs the operations as it goes through the dataset.",ID_535,ID_535,✔️,0.57
+"Exact shuffling is employed for Datasets, which shuffles the dataset precisely, while fast approximate shuffling is utilized for IterableDatasets and utilizes a shuffle buffer to take random examples iteratively from the dataset.",ID_536,ID_536,✔️,0.57
+"A for loop can be used to quickly access data from an IterableDataset, which is a kind of dataset in the Hugging Face Datasets library.",ID_537,ID_537,✔️,0.53
+"The IterableDataset class' from_generator method can be used to construct an IterableDataset from a generator function, with the generator function and its parameters being passed in as arguments.",ID_538,ID_538,✔️,0.55
+"The IterableDataset class provides a shuffle method which takes a seed and buffer size as arguments. This method rearranges the order of the shards and adds a buffer to the dataset, thus ensuring the speed of the dataset remains optimal.",ID_539,ID_539,✔️,0.60
+"To transition from a map-style Dataset to an IterableDataset, you can easily generate a new IterableDataset object from your existing data by utilizing the suitable method for your data source.",ID_540,ID_540,✔️,0.78
+You can mix up your dataset by creating a shared IterableDataset with the to_iterable_dataset() method and then utilizing it with a PyTorch DataLoader.,ID_541,ID_541,✔️,0.55
+"A streaming and lazy data processing can be achieved with an IterableDataset, which can be created by using the to_iterable_dataset() method.",ID_542,ID_542,✔️,0.56
+"By using the to_iterable_dataset() method with the num_shards parameter, it is possible to generate an IterableDataset with a specific number of shards.",ID_543,ID_543,✔️,0.50
+"Dataset loads all the local files at once, while IterableDataset streams them in a progressive manner. Dataset performs data processing eagerly, while IterableDataset does it lazily. Dataset shuffling is precise, while IterableDataset shuffling is speedy but not as accurate.",ID_544,ID_544,✔️,0.54
+The to_iterable_dataset() method can be used to transition from a map-style to an iterable dataset.,ID_545,ID_545,✔️,0.53
+The Metrics section in the Datasets documentation has been discontinued.,ID_546,ID_546,✔️,0.56
+You can consult the library to gain insight into the application of metrics.,ID_547,ID_547,✔️,0.49
+"Apart from metrics, there are other resources available for assessing models and datasets.",ID_548,ID_548,✔️,0.83
+"The `MetricInfo.inputs_description` is utilized to explain the inputs and outputs anticipated from a metric, and can also include an illustration of the metric's application.",ID_549,ID_549,✔️,0.59
+`MetricInfo.features` specifies the names and types of the predictions and references.,ID_550,ID_550,✔️,0.52
+The `Metric._download_and_prepare()` method can be used to acquire metric files by supplying a dictionary of URLs that link to them.,ID_551,ID_551,✔️,0.53
+`DatasetBuilder._compute` furnishes the directions on how to work out a metric based on the predictions and references.,ID_552,ID_552,✔️,0.53
+`acc_and_f1` gives back accuracy and F1 score.,ID_553,ID_553,✔️,0.71
+"The `DatasetBuilder._compute` function is compatible with the configurations of ""sst2"", ""mnli"", ""mnli_mismatched"", ""mnli_matched"", ""cola"", ""stsb"", ""mrpc"", ""qqp"", ""qnli"", ""rte"", ""wnli"", and ""hans"".",ID_554,ID_554,✔️,0.61
+The `load_metric` function serves to bring in a custom metric loading script.,ID_555,ID_555,✔️,0.67
+LOADIN was a feature that was included in a certain version of the documentation.,ID_556,ID_556,✔️,0.58
+Version 2.10.0 of the documentation does not include LOADIN.,ID_557,ID_557,✔️,0.58
+You can access the LOADIN documentation in the main version of the documentation by clicking on the link provided.,ID_558,ID_558,✔️,0.59
+Datasets for semantic segmentation are employed to teach a model to assign a label to each pixel in an image.,ID_559,ID_559,✔️,0.52
+"Applications that can be enabled with semantic segmentation datasets include the capability to remove backgrounds from images, stylize images, or divide scenes.",ID_560,ID_560,✔️,0.50
+The goal of the Datasets documentation is to give instruction and advice on how to manipulate and employ datasets.,ID_561,ID_561,✔️,0.56
+"The Datasets documentation offers advice on how to manage and manipulate audio, visual, textual, and tabular data.",ID_562,ID_562,✔️,0.54
+"Members of the Hugging Face community can work together on models, datasets, and Spaces.",ID_563,ID_563,✔️,0.51
+Albumentations is a Python library that provides data augmentation capabilities for computer vision.,ID_564,ID_390,❌,0.64
+"The Scene Parsing dataset is employed for dividing an image into distinct regions correlated with semantic classes, like sky, road, person, and bed.",ID_565,ID_565,✔️,0.62
+"The Scene Parsing dataset consists of three parts: `image`, `annotation`, and `scene_category`.",ID_566,ID_566,✔️,0.50
+"A color palette can be employed to superimpose the segmentation mask on the original image, thus allowing for visualization of the dataset.",ID_567,ID_567,✔️,0.51
+The goal of applying transformations to the dataset is to increase the data and enhance the accuracy of computer vision models.,ID_568,ID_568,✔️,0.69
+"The set_transform() function can be employed to apply the transformation to batches of the dataset in real-time, thus conserving disk space.",ID_569,ID_569,✔️,0.50
+You can check if the transformation was successful by accessing the pixel_values and label of a sample.,ID_570,ID_570,✔️,0.77
+It is feasible to employ torchvision to effect some analogous transformations.,ID_571,ID_571,✔️,0.74
+"By adhering to the steps outlined in the document, one can process a dataset for semantic segmentation.",ID_572,ID_572,✔️,0.65
+"By following the link provided in the document, one can gain knowledge on how to train a semantic segmentation model and apply it for inference.",ID_573,ID_573,✔️,0.52
+The AutomaticSpeechRecognition class is designed to carry out automatic speech recognition as its purpose.,ID_574,ID_574,✔️,0.54
+"The parameters of the AudioClassification class of datasets are task, audio_column, and label_column.",ID_575,ID_575,✔️,0.58
+The given document does not state the purpose of the align_with_features method in the datasets.ImageClassification and datasets.TextClassification classes.,ID_576,ID_576,✔️,0.66
+The datasets.LanguageModeling class has been designed to carry out language modeling.,ID_577,ID_577,✔️,0.64
+"The parameters of the datasets.QuestionAnsweringExtractive class consist of task, question_column, context_column, and answers_column.",ID_578,ID_578,✔️,0.58
+The aim of the datasets.Summarization class is to carry out summarization.,ID_579,ID_579,✔️,0.79
+"The parameters of the TextClassification class from the datasets are designated as task, text_column, and label_column.",ID_580,ID_580,✔️,0.55
+The documentation page for PACKAGE_REFERENCE/MAIN_CLASSE offers details about the particular package reference.,ID_581,ID_581,✔️,0.60
+The PACKAGE_REFERENCE/MAIN_CLASSE documentation page is not available in v2.10.0.,ID_582,ID_582,✔️,0.49
+You can access the PACKAGE_REFERENCE/MAIN_CLASSE documentation page on the main version of the documentation by following the link provided.,ID_583,ID_583,✔️,0.58
+A PyArrow Table serves as the foundation for a Dataset object.,ID_584,ID_584,✔️,0.65
+It is possible to either load a Table from the disk (memory mapped) or keep it in memory.,ID_585,ID_585,✔️,0.51
+"There are multiple Table types offered, all of which are derived from table.Table.",ID_586,ID_586,✔️,0.74
+The Table class in datasets is composed of a pyarrow Table.,ID_587,ID_587,✔️,0.48
+"The Table class does not include the Table transforms: `slice, filter, flatten, combine_chunks, cast, add_column, append_column, remove_column, set_column, rename_columns` and `drop`, which are all basic attributes/methods of the pyarrow Table class.",ID_588,ID_588,✔️,0.54
+"The Table class's `validate` method is employed to execute validation tests. If validation is unsuccessful, an exception will be raised. By default, only inexpensive validation tests are run. To execute a more thorough validation test (which may be `O(n)`), pass `full=True`.",ID_589,ID_589,✔️,0.52
+The Table class's `equals` method is employed to verify if the contents of two tables are the same.,ID_590,ID_590,✔️,0.61
+The `Table` class has a `to_batches` method which is used to transform it into a list of `RecordBatch` objects that are contiguous.,ID_591,ID_680,❌,0.60
+The Table class provides a `to_pydict` method to transform it into either a `dict` or an `OrderedDict`.,ID_592,ID_592,✔️,0.53
+The Table class's `to_pandas` method is utilized to transform the Table into either a `pandas.Series` or `pandas.DataFrame`.,ID_593,ID_593,✔️,0.55
+The `safe` parameter in the `to_pandas` method determines if a secure conversion is necessary for certain data types to be stored in a pandas DataFrame or Series.,ID_594,ID_594,✔️,0.48
+"When using the `to_pandas` method, the `split_blocks` option will create a single ""block"" for each column in the resulting pandas DataFrame from a RecordBatch or Table.",ID_595,ID_595,✔️,0.53
+"The `to_pandas` method's `self_destruct` option attempts to free up the Arrow memory when converting the Arrow object to pandas. However, if the object is used after this option is enabled, it will cause the program to crash.",ID_596,ID_596,✔️,0.97
+The `to_pandas` method's `types_mapper` option is a function that assigns a pyarrow DataType to a pandas `ExtensionDtype`. This can be utilized to supersede the default pandas type for the conversion of built-in pyarrow types or when `pandas_metadata` is not present in the Table schema.,ID_597,ID_597,✔️,0.86
+The `to_string` method renders the table as a string.,ID_598,ID_598,✔️,0.80
+A column name or numeric index can be used to select a schema field with the `field` method.,ID_599,ID_655,❌,0.65
+A column can be chosen by its name or numerical index using the `column` method.,ID_600,ID_612,❌,0.60
+The numerical order of all columns is traversed by the `itercolumns` method.,ID_601,ID_601,✔️,0.64
+The `schema` method gives out the structure of the table and the columns it contains.,ID_602,ID_602,✔️,0.65
+The `columns` method produces a list of all columns in numerical sequence.,ID_603,ID_615,❌,1.34
+The `num_columns` method gives back the amount of columns in the table.,ID_604,ID_604,✔️,0.59
+The `num_rows` method gives the quantity of rows in the table.,ID_605,ID_605,✔️,0.57
+The `shape` method provides the number of rows and columns in the table.,ID_606,ID_662,❌,0.55
+The `nbytes` method gives the size in bytes of all the elements in the table.,ID_607,ID_607,✔️,0.61
+A `InMemoryTable` class is employed to signify a table that has been loaded into the user's Random Access Memory.,ID_608,ID_608,✔️,0.55
+"If `to_pandas` is called with the experimental `self_destruct` option set to `True`, it will attempt to free up the Arrow memory. However, if the object is used afterwards, it will result in a program crash.",ID_609,ID_609,✔️,0.52
+The `types_mapper` option in `to_pandas` is a function that allows one to map a pyarrow DataType to a pandas `ExtensionDtype` for overriding the default pandas type for conversion of built-in pyarrow types or when `pandas_metadata` is not present in the Table schema.,ID_610,ID_610,✔️,0.60
+A column name or numeric index can be used to select a schema field through the `field` method.,ID_611,ID_655,❌,0.50
+The `column` function allows the selection of a column by its name or numerical index.,ID_612,ID_612,✔️,0.55
+An iterator over all columns in numerical order can be obtained using the `itercolumns` method.,ID_613,ID_613,✔️,0.50
+The `schema` method provides the structure of the table and its columns.,ID_614,ID_602,❌,0.53
+The `columns` method produces a list of all columns in numerical sequence.,ID_615,ID_615,✔️,0.75
+The `num_columns` method provides the count of columns in the table.,ID_616,ID_604,❌,0.50
+The `num_rows` method gives the quantity of rows in the table.,ID_617,ID_605,❌,0.64
+"The `shape` method gives the size of the table, which is (#rows, #columns).",ID_618,ID_606,❌,1.09
+The `nbytes` method gives the sum of bytes taken up by the elements in the table.,ID_619,ID_607,❌,0.51
+The `column_names` method furnishes the titles of the table's columns.,ID_620,ID_620,✔️,0.51
+The `slice` method produces a slice of the table without any copying.,ID_621,ID_621,✔️,0.57
+The `filter` method retrieves records from a table.,ID_622,ID_622,✔️,0.58
+"The `flatten` method restructures a table, converting each column with a struct type into multiple columns, one for each struct field, while leaving other columns unaltered.",ID_623,ID_623,✔️,0.84
+The `combine_chunks` method merges segments of a table.,ID_624,ID_624,✔️,0.50
+"The `memory_pool` parameter is employed for memory allocations, if necessary, otherwise the default pool will be adopted.",ID_625,ID_625,✔️,0.64
+The `cast` function transforms table values to another schema.,ID_626,ID_626,✔️,0.47
+"A shallow copy of the table is created by the `replace_schema_metadata` function, which replaces the existing schema key-value metadata with the specified new metadata.",ID_627,ID_627,✔️,0.65
+A specified position can be used to insert a column into the table with the `add_column` function.,ID_628,ID_628,✔️,0.48
+The `append_column` function adds a column to the end of the columns in the table.,ID_629,ID_629,✔️,0.74
+A new table is generated by the `remove_column` function with the specified column taken out.,ID_630,ID_630,✔️,0.47
+"The `set_column` function puts a column in the table at a specified position, replacing any existing column.",ID_631,ID_631,✔️,0.52
+A new table is generated by the `rename_columns` function with the columns having been renamed to the specified names.,ID_632,ID_632,✔️,0.57
+"A new table with the specified columns and metadata is produced by the `select` function, which selects columns from the original table.",ID_633,ID_633,✔️,0.51
+No information about the `drop` function is provided in the given document.,ID_634,ID_634,✔️,0.71
+The `datasets.table.Table` function is used to eliminate one or more columns and generate a fresh table.,ID_635,ID_635,✔️,0.51
+"The `datasets.table.Table` function requires the following parameters:
+- `columns` (List[str]): A list of field names that correspond to existing columns.",ID_636,ID_636,✔️,0.53
+The given document does not provide an explanation of the `from_file` function.,ID_637,ID_637,✔️,0.60
+No information about the `from_buffer` function is provided in the given document.,ID_638,ID_638,✔️,0.48
+The `from_pandas` function is intended to transform a pandas DataFrame into an Arrow Table.,ID_639,ID_639,✔️,0.50
+"The `from_pandas` function has the following parameters:
+- `df` (pandas.DataFrame): The pandas DataFrame to be transformed.
+- `schema` (pyarrow.Schema, optional): The expected schema of the Arrow Table.
+- `preserve_index` (bool, optional): Whether to keep the index as an extra column in the resulting Table.
+- `nthreads` (int, optional): If greater than 1, convert columns to Arrow in parallel using the specified number of threads.
+- `columns` (List[str], optional): List of columns to be converted.
+- `safe` (bool, optional): Check for overflows or other unsafe transformations.",ID_640,ID_640,✔️,0.60
+The `from_arrays` function serves to create a Table out of Arrow arrays.,ID_641,ID_641,✔️,0.51
+"The `from_arrays` function requires the following: 
+- `arrays` (List[Union[pyarrow.Array, pyarrow.ChunkedArray]]): A list of arrays with equal lengths that will form the table.
+- `names` (List[str], optional): Names for the columns of the table. If not given, a schema must be provided.
+- `schema` (Schema, optional): Schema for the created table. If not specified, names must be supplied.
+- `metadata` (Union[dict, Mapping], optional): Optional metadata for the schema (if inferred).",ID_642,ID_642,✔️,0.48
+The `from_pydict` function is intended to build a Table out of Arrow arrays or columns.,ID_643,ID_643,✔️,0.91
+"The `from_pydict` function requires the following:
+- `mapping` (Union[dict, Mapping]): A collection of strings linked to Arrays or Python lists.
+- `schema` (Schema, optional): If not given, it will be determined from the Mapping values.
+- `metadata` (Union[dict, Mapping], optional): Optional metadata for the schema (if inferred).",ID_644,ID_644,✔️,0.81
+The given document does not provide an explanation of the `from_batches` function's purpose.,ID_645,ID_645,✔️,0.48
+The `date_as_object` parameter serves to convert dates into objects.,ID_646,ID_646,✔️,0.52
+The `timestamp_as_object` parameter is employed to convert non-nanosecond timestamps into objects.,ID_647,ID_647,✔️,1.26
+The `use_threads` parameter is employed to speed up the transformation by utilizing multiple threads.,ID_648,ID_648,✔️,0.44
+"The `deduplicate_objects` parameter is employed to avoid creating multiple instances of Python objects, thereby conserving memory.",ID_649,ID_649,✔️,0.91
+"The `ignore_metadata` parameter is employed to prevent the use of 'pandas' metadata to reconstruct the DataFrame index, if it exists.",ID_650,ID_650,✔️,1.36
+The `safe` parameter is employed to determine whether a conversion is necessary to store the data in a pandas DataFrame or Series.,ID_651,ID_651,✔️,0.77
+The `split_blocks` parameter is employed to produce a single internal “block” for each column when forming a pandas.DataFrame from a RecordBatch or Table.,ID_652,ID_652,✔️,0.61
+The `self_destruct` parameter is an experimental function which tries to free up the memory used by the Arrow object while converting it to pandas.,ID_653,ID_653,✔️,0.43
+The document does not specify what type of value is returned by the `to_string` method.,ID_654,ID_654,✔️,0.72
+The `field` method is employed to pick out a schema field either by its column name or numerical index.,ID_655,ID_655,✔️,1.01
+The `column` function can be employed to select a column either by its name or its numerical index.,ID_656,ID_656,✔️,0.52
+The `itercolumns` method is employed to traverse all columns in numerical sequence.,ID_657,ID_657,✔️,0.56
+The `schema` procedure is employed to obtain the structure of the table and its components.,ID_658,ID_658,✔️,0.72
+The `columns` method is employed to acquire a list of all columns in numerical sequence.,ID_659,ID_659,✔️,0.65
+The `num_columns` method can be employed to find out how many columns this table has.,ID_660,ID_660,✔️,1.23
+The `num_rows` method can be employed to obtain the quantity of rows in this table.,ID_661,ID_661,✔️,0.56
+"The `shape` method is employed to obtain the dimensions of the table, represented as a tuple of the number of rows and columns.",ID_662,ID_662,✔️,0.51
+The size of the table is measured in terms of the total number of bytes taken up by its elements.,ID_663,ID_663,✔️,0.74
+"The ""slice"" function creates a portion of the table without making a copy, with the possibility to indicate an offset and size.",ID_664,ID_664,✔️,0.59
+"The `pyarrow.compute.filter` method is employed to select records from the table based on certain criteria through the ""filter"" function.",ID_665,ID_665,✔️,0.87
+"The ""flatten"" function converts the table into one column for each struct field, for each column with a struct type.",ID_666,ID_666,✔️,0.55
+"The ""cast"" function transforms the table values to another schema, with the capability to detect overflows or any other unsafe conversions.",ID_667,ID_667,✔️,0.63
+"The ""add_column"" function inserts a column into the table at a designated index, with the option to provide the column data and column name.",ID_668,ID_668,✔️,0.98
+"A new table is generated by the ""remove_column"" function without the designated column.",ID_669,ID_706,❌,0.67
+"The objective of the ""set_column"" function is not specified in the given document.",ID_670,ID_670,✔️,1.11
+A new table can be created with the `datasets.table.Table` class by providing the set of columns.,ID_671,ID_671,✔️,0.90
+The `rename_columns` method is employed to generate a new table with columns having been renamed to the specified names.,ID_672,ID_672,✔️,0.51
+A new table with the specified columns and metadata is generated by using the `select` method to pick columns from the table.,ID_673,ID_709,❌,0.52
+The `drop` function is employed to eliminate one or more columns and generate a fresh table.,ID_674,ID_674,✔️,0.53
+A file can be used to generate a new table via the `from_file` method.,ID_675,ID_675,✔️,0.51
+"The `datasets.table.ConcatenationTable` class allows the joining of multiple tables, referred to as blocks, along both axis 0 (for appending rows) and axis 1 (for appending columns).",ID_676,ID_676,✔️,0.51
+The `validate` method is employed to execute validation tests on the table.,ID_677,ID_677,✔️,0.51
+The `equals` method can be employed to determine if two tables are identical.,ID_678,ID_678,✔️,0.47
+The `table.py` module serves to furnish the `datasets` package with the capacity to manage tables.,ID_679,ID_679,✔️,0.61
+The `Table` class has a `to_batches` method which is utilized to transform a table into a list of `RecordBatch` objects that are contiguous.,ID_680,ID_680,✔️,0.48
+The `Table` class has a `to_pydict` method for transforming a table into a Python dictionary or `OrderedDict`.,ID_681,ID_681,✔️,0.54
+"The `Table` class provides a `to_pandas` method for transforming a table into either a `pandas.Series` or `pandas.DataFrame`. It offers a variety of optional parameters to customize the conversion, such as allocating memory, encoding strings and binaries as `pandas.Categorical`, and changing integers with nulls to objects.",ID_682,ID_682,✔️,0.48
+It is contingent on the kind of object.,ID_683,ID_683,✔️,0.51
+It transforms the object into a string.,ID_684,ID_684,✔️,0.51
+It chooses a schema field based on its column name or numerical index.,ID_685,ID_685,✔️,0.98
+It chooses a column based on either its column name or numerical index.,ID_686,ID_686,✔️,0.64
+It cycles through all columns in numerical sequence.,ID_687,ID_687,✔️,1.32
+It yields the layout of the table and its fields.,ID_688,ID_688,✔️,1.19
+It produces a list of all columns in numerical sequence.,ID_689,ID_689,✔️,1.48
+It yields the amount of columns in the table.,ID_690,ID_690,✔️,0.82
+It yields the amount of rows in the table.,ID_691,ID_691,✔️,0.61
+It yields the amount of rows and columns.,ID_692,ID_692,✔️,0.53
+It computes the aggregate number of bytes taken up by the elements of the table.,ID_693,ID_693,✔️,0.53
+It yields the titles of the table's columns.,ID_694,ID_694,✔️,0.61
+It performs a zero-copy division of the table.,ID_695,ID_695,✔️,0.71
+It retrieves records from a table.,ID_696,ID_696,✔️,0.53
+"The table is flattened, with each column of struct type being converted into a single column for each struct field.",ID_697,ID_697,✔️,0.51
+It creates a new table by amalgamating the chunks that the table contains.,ID_698,ID_698,✔️,0.54
+It transfers the values of the table to a different schema.,ID_699,ID_699,✔️,0.52
+It substitutes the metadata of the schema.,ID_700,ID_700,✔️,0.68
+The `datasets.table.Table` class serves as a representation of tabular data.,ID_701,ID_701,✔️,0.86
+"The `metadata` parameter, an optional one with `None` as its default value, is a dictionary that holds information about the table.",ID_702,ID_702,✔️,3.62
+"The `shallow_copy` method generates a shallow copy of the table, replacing the existing schema key-value metadata with the newly specified one.",ID_703,ID_703,✔️,0.56
+A specified index position is used by the `add_column` method to incorporate a new column into the table.,ID_704,ID_704,✔️,0.63
+A new column is added to the table by the `append_column` method at the end of the existing columns.,ID_705,ID_705,✔️,0.58
+"A new table is generated by the `remove_column` method, omitting the specified column.",ID_706,ID_706,✔️,0.57
+A specified index position is used to substitute a column in the table by the `set_column` method.,ID_707,ID_707,✔️,0.74
+"A new table is generated by the `rename_columns` method, with the columns renamed to the specified names.",ID_708,ID_708,✔️,0.56
+"A new table is generated by the `select` method, which retains the specified columns and associated metadata.",ID_709,ID_709,✔️,0.59
+The `drop` method eliminates one or more columns and produces a fresh table.,ID_710,ID_710,✔️,0.66
+A `TableBlockContainer` is used to generate a new table via the `from_blocks` method.,ID_711,ID_711,✔️,0.54
+A new table is generated by the `from_tables` method based on a collection of tables.,ID_712,ID_712,✔️,0.58
+"The `axis` parameter determines the direction of concatenation, with `0` representing a vertical merge and `1` representing a horizontal one.",ID_713,ID_713,✔️,0.51
+"When the `concat_tables` function has more than one input table, the `ConcatenationTable` class is the table class that is returned.",ID_714,ID_714,✔️,0.61
+The `list_table_cache_files` function retrieves the cache files loaded by the table.,ID_715,ID_715,✔️,0.58
+The aim of the Datasets library documentation is to furnish guidance on how to employ it.,ID_716,ID_309,❌,0.56
+"The Datasets documentation offers tutorials on a variety of topics, such as loading a dataset from the Hub, preprocessing data, and constructing a dataset.",ID_717,ID_717,✔️,0.52
+"The Datasets library offers a variety of logging techniques, such as altering the verbosity level of the entire library.",ID_718,ID_718,✔️,0.54
+The library has `WARNING` as its default verbosity level.,ID_719,ID_719,✔️,0.61
+You can adjust the verbosity level either by using one of the direct setters or by setting the environment variable `DATASETS_VERBOSITY`.,ID_720,ID_720,✔️,0.64
+"The verbosity levels, from least to most, are `CRITICAL` or `FATAL`, `ERROR`, `WARNING` or `WARN`, `INFO`, and `DEBUG`.",ID_721,ID_721,✔️,0.60
+The logger's current level of verbosity can be obtained by using the `logging.get_verbosity()` method.,ID_722,ID_722,✔️,0.50
+The `logging.set_verbosity()` method can be used to adjust the verbosity to the desired level.,ID_723,ID_723,✔️,0.53
+"The `logging.disable_progress_bar()` and `logging.enable_progress_bar()` methods can be used to turn off and on the `tqdm` progress bars, respectively.",ID_724,ID_724,✔️,0.96
+`datasets.logging.set_verbosity(datasets.logging.ERROR)` is used to set the logging level to ERROR.,ID_725,ID_725,✔️,0.55
+The Hugging Face datasets library allows the disabling of log propagation through the `datasets.utils.logging.disable_propagation()` function.,ID_726,ID_727,❌,0.59
+"By calling the `datasets.utils.logging.enable_propagation()` function, the Hugging Face datasets library's default handler can be disabled to avoid double logging.",ID_727,ID_727,✔️,0.67
+The `datasets.utils.logging.get_logger` function is intended to provide a logger with the designated name for use in dataset scripts.,ID_728,ID_728,✔️,0.48
+The Hugging Face datasets library offers the ability to enable the tqdm progress bar by invoking the `datasets.enable_progress_bar()` function.,ID_729,ID_729,✔️,0.53
+The Hugging Face datasets library allows users to disable the tqdm progress bar by using the `datasets.disable_progress_bar()` function.,ID_730,ID_730,✔️,0.51
+"To find out if tqdm progress bars are enabled in the Hugging Face datasets library, one can call the `datasets.is_progress_bar_enabled()` function, which will return a boolean value.",ID_731,ID_731,✔️,0.53
+Two main classes utilized in the Datasets documentation for the dataset building process are DatasetBuilder and BuilderConfig.,ID_732,ID_732,✔️,0.48
+"The aim of the Datasets library documentation is to give users a comprehensive overview of how to use the library, including tutorials, step-by-step instructions, and reference materials.",ID_733,ID_733,✔️,0.51
+"The documentation of datasets encompasses a broad variety of subjects, such as audio, vision, text, tabular data, cache administration, cloud storage, and metrics.",ID_734,ID_734,✔️,0.47
+"By signing up on the Hugging Face website, you can become a part of their community and have access to enhanced documentation, work on models and datasets together, and choose from different documentation themes.",ID_735,ID_735,✔️,0.95
+The `datasets.DatasetBuilder` class serves as the foundation for all datasets.,ID_736,ID_736,✔️,0.51
+The `datasets.DatasetBuilder` class features two essential methods: `DatasetBuilder.info` and `DatasetBuilder.download_and_prepare()`.,ID_737,ID_737,✔️,0.86
+The parameter `cache_dir` is employed to designate the directory to store cached data.,ID_738,ID_738,✔️,0.80
+The `config_name` parameter affects the data generated on disk and is used to determine the name of the dataset configuration.,ID_739,ID_739,✔️,0.60
+The `hash` parameter is employed to indicate a particular hash that is related to the dataset code. It is utilized to refresh the caching directory when the dataset loading script code is revised.,ID_740,ID_740,✔️,0.91
+The `features` parameter can be employed to designate the features types to be utilized with this dataset. It can also be used to modify the `Features` types of a dataset.,ID_741,ID_741,✔️,0.63
+The `use_auth_token` parameter is employed to indicate a string or boolean to serve as a Bearer token for external files on the Datasets Hub.,ID_742,ID_742,✔️,0.57
+The path(s) to source data file(s) can be specified by the `data_files` parameter.,ID_743,ID_743,✔️,0.62
+The path to the directory containing source data file(s) is specified by the `data_dir` parameter.,ID_744,ID_744,✔️,0.88
+The `config_name` parameter should be used instead of the deprecated `name` parameter to specify the configuration name for the dataset.,ID_745,ID_745,✔️,0.61
+It produces a `Dataset`.,ID_746,ID_746,✔️,0.58
+"A `BuilderConfig` subclass can be defined to expose multiple variants of the dataset, and a config object (or name) can be accepted on construction.",ID_747,ID_747,✔️,0.97
+Datasets with configurable options can be accessed through `DatasetBuilder.builder_configs()`.,ID_748,ID_748,✔️,0.70
+"The `as_dataset()` function has five parameters: `split`, `run_post_process`, `verification_mode`, `ignore_verifications`, and `in_memory`.",ID_749,ID_749,✔️,0.62
+It yields a `Dataset` for the designated split.,ID_750,ID_750,✔️,0.64
+It fetches and readies the dataset for downloading.,ID_751,ID_751,✔️,0.64
+"The `download_and_prepare()` function has the following parameters: `output_dir`, `download_config`, `download_mode`, `verification_mode`, `ignore_verifications`, `try_from_hf_gcs`, `dl_manager`, `base_path`, `use_auth_token`, `file_format`, `max_shard_size`, `num_proc`, `storage_options`, and `download_and_prepare_kwargs`.",ID_752,ID_752,✔️,0.61
+No mention of `ignore_verifications` is made in the given document.,ID_753,ID_753,✔️,0.54
+`ignore_verifications` should be replaced with `verification_mode`.,ID_754,ID_754,✔️,0.58
+The `try_from_hf_gcs` parameter can be set to `True` in order to attempt to retrieve the pre-prepared dataset from the HF Google cloud storage.,ID_755,ID_755,✔️,0.54
+A particular `DownloadManager` can be specified by the `dl_manager` parameter.,ID_756,ID_756,✔️,0.60
+"The `base_path` parameter serves as a basis for relative paths to download files, which can be a remote URL.",ID_757,ID_757,✔️,0.60
+"The `use_auth_token` parameter can be used as an optional string or boolean to use as a Bearer token for remote files on the Datasets Hub. If it is set to True or not specified, the token will be obtained from ~/.huggingface.",ID_758,ID_758,✔️,0.54
+"Instead of passing `use_auth_token` to the initializer, use it for `load_dataset_builder`.",ID_759,ID_759,✔️,0.75
+The dataset will be written in a data file whose format is determined by the `file_format` parameter.,ID_760,ID_760,✔️,0.90
+"The ""arrow"" format is the pre-set value of the `file_format` parameter.",ID_761,ID_761,✔️,0.57
+"The `file_format` parameter accepts ""arrow"" and ""parquet"" as its supported formats.",ID_762,ID_762,✔️,0.53
+The `max_shard_size` parameter determines the upper limit of bytes written per shard.,ID_763,ID_763,✔️,0.59
+"The `max_shard_size` parameter has a default setting of ""500MB"".",ID_764,ID_764,✔️,0.48
+The `num_proc` parameter is employed to indicate the quantity of processes when obtaining and creating the dataset locally.,ID_765,ID_765,✔️,0.52
+The `num_proc` parameter has `None` as its default setting.,ID_766,ID_766,✔️,0.64
+"The `storage_options` parameter is employed to indicate key/value pairs to be provided to the caching file-system backend, when applicable.",ID_767,ID_767,✔️,0.88
+The `download_and_prepare` method is supplied with extra keyword arguments through the `download_and_prepare_kwargs` parameter.,ID_768,ID_768,✔️,0.55
+The `get_all_exported_dataset_infos` method serves to retrieve all exported dataset information.,ID_769,ID_769,✔️,0.92
+The document does not specify the utilization of *args and **kwargs in the Beam-based Builder.,ID_770,ID_770,✔️,0.48
+The ArrowBasedBuilder class serves as a foundation for datasets whose data is generated through Arrow loading functions (CSV/JSON/Parquet).,ID_771,ID_771,✔️,0.86
+The BuilderConfig class serves as a foundation for configuring DatasetBuilder data.,ID_772,ID_772,✔️,0.56
+The create_config_id method is employed to construct the cache directory and fabricate a distinctive identifier for the dataset being produced.,ID_773,ID_773,✔️,0.57
+The DownloadManager class is employed to oversee the downloading and unpacking of datasets.,ID_774,ID_774,✔️,0.87
+The DownloadManager class utilizes its download method to obtain a URL or a list/dict of URLs.,ID_775,ID_775,✔️,0.72
+The DownloadManager class has a download_and_extract method which is used to obtain and unpack a URL or a list/dict of URLs.,ID_776,ID_776,✔️,0.52
+The DownloadManager class's download_custom method is not referenced in the given document.,ID_777,ID_777,✔️,0.50
+The `download_manager` module furnishes functions for obtaining and unpacking files from URLs.,ID_778,ID_778,✔️,0.60
+"The `download` function's `url_or_urls` argument can accept either a single URL in string format, or a list/dictionary of URLs to be downloaded and extracted.",ID_779,ID_779,✔️,0.50
+The `extract` function takes out the path(s) specified.,ID_780,ID_780,✔️,0.63
+The `iter_archive` function cycles through files inside an archive.,ID_781,ID_781,✔️,0.93
+The `iter_files` function cycles through file paths.,ID_782,ID_782,✔️,0.63
+"The `StreamingDownloadManager` class is a download manager that employs the ""::"" separator to traverse (possibly remote) compressed files.",ID_783,ID_783,✔️,0.94
+"The `StreamingDownloadManager` class's `download` method returns a path or url that can be opened with the `xopen` function, which is an extension of the native `open` function for streaming data from remote sources.",ID_784,ID_784,✔️,0.52
+The `DownloadManager` class is employed to obtain and unpack files from URLs.,ID_785,ID_785,✔️,0.75
+"The `download` function fetches the file from the specified URL(s), while the `download_and_extract` function prepares the URL(s) for streaming and incorporates an extraction protocol.",ID_786,ID_786,✔️,1.02
+A protocol for streaming is added to the `extract` method for specified URL(s).,ID_787,ID_787,✔️,0.84
+The `iter_archive` function cycles through the files contained in an archive.,ID_788,ID_781,❌,1.22
+The `iter_files` method cycles through files.,ID_789,ID_789,✔️,0.50
+"The `DownloadConfig` class is employed to set up the download procedure, including designating a cache folder, the amount of retries, and if an authentication token is to be utilized.",ID_790,ID_790,✔️,0.53
+"When the `resume_download` parameter is set to `True`, it enables the download to be resumed from where it left off if an incomplete file is detected.",ID_791,ID_791,✔️,0.53
+The `proxies` dictionary can be used as an optional parameter to specify proxy settings for the download.,ID_792,ID_792,✔️,0.60
+"An optional string or dictionary parameter, `user_agent`, can be added to the user-agent for remote requests.",ID_793,ID_793,✔️,0.52
+"When the `extract_compressed_file` parameter is set to `True` and the path is a zip or tar file, the compressed file will be extracted in a folder beside the archive.",ID_794,ID_794,✔️,0.51
+"When `force_extract` is set to `True` and `extract_compressed_file` is also enabled, the archive will be re-extracted and the existing extracted folder will be replaced.",ID_795,ID_795,✔️,0.86
+"When the `delete_extracted` parameter is set to `True`, the extracted files will be deleted.",ID_796,ID_796,✔️,0.54
+"When the `use_etag` parameter is set to `True`, the ETag HTTP response header is used to validate the cached files.",ID_797,ID_797,✔️,0.48
+An optional integer parameter `num_proc` can be specified to indicate the number of processes to be initiated for downloading the files in parallel.,ID_798,ID_798,✔️,0.51
+The `max_retries` parameter is an integer that defines how many times an HTTP request should be attempted if it is unsuccessful.,ID_799,ID_799,✔️,0.58
+The `use_auth_token` parameter is an optional string or boolean argument that can be employed as a Bearer token for accessing remote files on the Datasets Hub.,ID_800,ID_800,✔️,0.48
+"When `ignore_url_params` is set to `True`, all query parameters and fragments are removed from the download URL prior to caching the file.",ID_801,ID_801,✔️,0.49
+An optional string parameter `download_desc` can be provided to display a description alongside the progress bar during the downloading of files.,ID_802,ID_802,✔️,0.61
+"The various phases of training and assessment are TRAINING, VALIDATION, TESTING, and COMPLETE.",ID_803,ID_803,✔️,0.51
+"Validation data is usually employed as a means of assessing the model while making alterations (e.g. adjusting hyperparameters, model structure, etc.).",ID_804,ID_804,✔️,0.48
+This data is used to measure performance metrics and should not be used for model development as it may lead to overfitting.,ID_805,ID_805,✔️,0.52
+"The NamedSplit class is a descriptor that is associated with a named split such as train, test, etc.",ID_806,ID_806,✔️,0.52
+"Splitting can be achieved by either adding or slicing, and the subsplit technique can be employed to further divide the resulting split.",ID_807,ID_807,✔️,0.57
+The NamedSplitAll class is a division that is the combination of all the specified dataset splits.,ID_808,ID_808,✔️,0.49
+"The ReadInstruction class is a way of reading a dataset, allowing for the specification of a split and its parameters.",ID_809,ID_809,✔️,0.68
+"A `ReadInstruction` instance is generated by the `from_spec` function from a string spec, which details the split(s) and slice(s) to be read, as well as any rounding that may be needed if percentages are employed as the slicing unit.",ID_810,ID_810,✔️,0.73
+"The `ReadInstruction` instance is converted into a list of absolute instructions by the `to_absolute` function, and these instructions are then combined.",ID_811,ID_811,✔️,0.59
+"The `datasets.Version` class is a representation of a dataset version in `MAJOR.MINOR.PATCH` format, with an option to include a description of the changes in that version.",ID_812,ID_812,✔️,0.58
+There is no such documentation page in version v2.10.0.,ID_813,ID_813,✔️,0.48
+The main version of the documentation can be accessed by clicking on the link.,ID_814,ID_37,❌,0.75
+That version does not contain it.,ID_815,ID_815,✔️,0.47
+The Datasets library from Hugging Face has a documentation that serves to offer instructions and knowledge on its utilization.,ID_816,ID_44,❌,0.55
+"The Datasets documentation offers sections such as Loading methods, Tutorials, How-to guides, Audio, Vision, Text, Tabular, Dataset repository, Conceptual guides, and Reference.",ID_817,ID_817,✔️,0.55
+The section on Loading techniques furnishes details on the techniques for cataloging and loading datasets and metrics.,ID_818,ID_818,✔️,0.60
+"The list_datasets method of the datasets module is a function for displaying datasets and metrics, with parameters such as with_community_datasets and with_details.",ID_819,ID_819,✔️,0.84
+The `with_community_datasets` parameter is not mandatory and is set to `True` by default. It is employed to incorporate the datasets provided by the community.,ID_820,ID_820,✔️,0.61
+The `with_details` parameter is not mandatory and is set to `False` by default. It can be used to get the full information about the datasets rather than just the short name.,ID_821,ID_821,✔️,0.55
+The `datasets` module provides a `list_datasets()` function which can be used to enumerate all the Hugging Face Hub datasets.,ID_822,ID_822,✔️,0.55
+"The `load_dataset` function can be used to obtain a dataset from either a local directory or the Hugging Face Hub. It requires several parameters such as `path`, `name`, `data_dir`, `data_files`, `split`, `cache_dir`, `features`, `download_config`, `download_mode`, `verification_mode`, `ignore_verifications`, `keep_in_memory`, `save_infos`, `revision`, `use_auth_token`, `task`, `streaming`, `num_proc`, and `config_kwargs`.",ID_823,ID_823,✔️,0.51
+"The `split` parameter determines which division of the data is to be loaded. If `None` is specified, a dictionary containing all splits will be returned. Otherwise, a single dataset will be provided.",ID_824,ID_824,✔️,0.57
+"The `cache_dir` parameter has `""~/.cache/huggingface/datasets""` as its default value.",ID_825,ID_825,✔️,0.89
+The `features` parameter determines the type of features to be utilized for the dataset.,ID_826,ID_826,✔️,0.54
+The `download_config` parameter is employed to designate certain download configuration settings.,ID_827,ID_827,✔️,0.88
+The `download_mode` parameter has `REUSE_DATASET_IF_EXISTS` as its default value.,ID_828,ID_828,✔️,0.61
+The `verification_mode` parameter specifies the tests to be conducted on the acquired/processed dataset information (checksums/size/splits/…).,ID_829,ID_829,✔️,0.62
+The `ignore_verifications` parameter can be employed to bypass the verifications of the acquired/treated dataset data (checksums/size/splits/…).,ID_830,ID_830,✔️,0.62
+"As of version 2.9.1, the `ignore_verifications` parameter has been deprecated and will be eliminated in 3.0.0. The `verification_mode` parameter should be utilized as an alternative.",ID_831,ID_831,✔️,0.57
+The `keep_in_memory` parameter decides if the dataset should be stored in-memory.,ID_832,ID_832,✔️,0.88
+The `save_infos` parameter is set to `False` by default.,ID_833,ID_833,✔️,0.68
+The `revision` parameter determines which version of the dataset script should be loaded.,ID_834,ID_834,✔️,0.53
+The Bearer token for remote files on the Datasets Hub is specified by the `use_auth_token` parameter.,ID_835,ID_835,✔️,0.52
+The parameter `task` is used to determine the purpose of the dataset for both training and evaluation.,ID_836,ID_836,✔️,0.60
+"The `streaming` parameter is employed to gradually fetch the data while looping through the dataset, instead of downloading the data files all at once.",ID_837,ID_837,✔️,9.73
+"Data formats such as txt, csv, and jsonl, which can be iterated over, are suitable for streaming.",ID_838,ID_838,✔️,0.53
+The `num_proc` parameter determines the quantity of processes used when downloading and creating the dataset locally.,ID_839,ID_765,❌,0.51
+"The `config_kwargs` are provided as extra keyword arguments, which can be passed to the `BuilderConfig` and employed in the `DatasetBuilder`.",ID_840,ID_840,✔️,0.54
+"A Hugging Face dataset is a directory that contains data files in generic formats and, optionally, an accompanying dataset script.",ID_841,ID_841,✔️,0.52
+"The `load_dataset` function can be used to obtain a dataset from the Hugging Face Hub, by specifying the dataset name and split.",ID_842,ID_842,✔️,0.63
+"A Hugging Face dataset script is a Python program that specifies the construction of datasets, provides the location of the source data files, and includes the code to extract examples from the original data.",ID_843,ID_843,✔️,0.56
+"Using the `load_dataset` function, it is possible to load a local dataset in Hugging Face by indicating the data files or the local loading script.",ID_844,ID_844,✔️,0.52
+The `load_from_disk` function from Hugging Face retrieves a dataset from a stored Arrow table on disk.,ID_845,ID_845,✔️,0.47
+"The dataset that was saved using save_to_disk() can be loaded by the load_from_disk function from either a dataset directory or a filesystem, such as S3FileSystem or any other implementation of fsspec.spec.AbstractFileSystem.",ID_846,ID_846,✔️,0.51
+The dataset_path parameter is a string denoting the local or remote path of the Dataset or DatasetDict directory from which the dataset will be fetched.,ID_847,ID_847,✔️,0.55
+"The keep_in_memory parameter is a boolean that decides if the dataset should be copied into memory. If it is set to None, the dataset will not be duplicated in memory unless datasets.config.IN_MEMORY_MAX_SIZE is set to a non-zero value.",ID_848,ID_848,✔️,0.49
+"The storage_options parameter is a dictionary of key/value pairs that will be passed to the file-system backend, if applicable.",ID_849,ID_849,✔️,0.59
+"The load_dataset_builder function retrieves a dataset builder depending on the path or name of the dataset. It can be sourced from a generic dataset script (JSON, CSV, Parquet, text etc.) or from the script (a python file) inside the dataset directory.",ID_850,ID_850,✔️,0.54
+"A dataset builder can be employed to survey the necessary data for constructing a dataset (cache directory, config, dataset info, etc.) without having to download the dataset itself.",ID_851,ID_851,✔️,0.58
+"A collection of data files in generic formats (JSON, CSV, Parquet, text, etc.) and, if necessary, a dataset script to read them, is known as a dataset.",ID_852,ID_852,✔️,0.52
+The `datasets` library's `load_dataset_builder` function can be used to obtain a dataset builder from the Hugging Face Hub or a local dataset.,ID_853,ID_853,✔️,0.49
+"The Hub offers a list of datasets, which can also be accessed using `datasets.list_datasets()`.",ID_854,ID_854,✔️,0.85
+`config_kwargs` is employed to supply extra keyword arguments to the `BuilderConfig` and utilized in the `DatasetBuilder`.,ID_855,ID_855,✔️,0.54
+The `datasets.download` module offers the ability to download and manage datasets.,ID_856,ID_856,✔️,0.49
+The `datasets.get_dataset_infos` function employs the `path` parameter to indicate the location of the dataset processing script with the dataset builder.,ID_857,ID_857,✔️,0.48
+The `datasets.load_dataset` function has `REUSE_DATASET_IF_EXISTS` as the default value for the `download_mode` parameter.,ID_858,ID_858,✔️,0.63
+"The `datasets` module provides the `get_dataset_config_names` function which takes the dataset name as an argument. As an example, calling `get_dataset_config_names(""glue"")` will return a list of config names for the GLUE dataset.",ID_859,ID_859,✔️,0.51
+Using a version of the lib that is not the same as your local version could lead to compatibility problems.,ID_860,ID_860,✔️,0.48
+The get_dataset_infos function utilizes the download_config parameter to indicate particular download configuration settings.,ID_861,ID_861,✔️,0.48
+The download_mode parameter in the get_dataset_infos function is set to REUSE_DATASET_IF_EXISTS by default.,ID_862,ID_862,✔️,0.49
+The get_dataset_split_names function employs the config_name parameter to specify the dataset configuration's name.,ID_863,ID_863,✔️,0.48
+The get_dataset_split_names function utilizes the data_files parameter to specify the path(s) of the source data file(s).,ID_864,ID_864,✔️,0.70
+The get_dataset_split_names function employs the revision parameter to indicate which version of the dataset script should be loaded.,ID_865,ID_865,✔️,0.51
+A list of split names for a given dataset is yielded by the `get_dataset_split_names` function.,ID_866,ID_866,✔️,0.49
+The `datasets.inspect_dataset` function enables the inspection/alteration of a dataset script by copying it to the local drive at `local_path`.,ID_867,ID_867,✔️,0.49
+The `datasets.list_metrics` function furnishes a list of all the metrics scripts accessible on the Hugging Face Hub.,ID_868,ID_868,✔️,0.49
+"The `datasets.load_metric` function enables the loading of a metric processing script with the metric builder, allowing for the selection of a configuration for the metric and distributed evaluation.",ID_869,ID_869,✔️,0.58
+"The default storage location for cache is ""~/.cache/huggingface/metrics/"".",ID_870,ID_870,✔️,0.49
+"The experiment_id parameter is employed to designate a particular experiment id, which is advantageous for computing metrics in distributed settings (especially non-additive metrics such as F1).",ID_871,ID_871,✔️,0.54
+The keep_in_memory parameter can be set to True to enable the temporary results to be kept in memory.,ID_872,ID_872,✔️,0.51
+The download_config parameter is employed to designate certain download setup parameters.,ID_873,ID_873,✔️,0.46
+The default download setting is to REUSE EXISTING DATA IF AVAILABLE.,ID_874,ID_874,✔️,0.53
+The parameter for revision is employed to determine which version of the module should be taken from the datasets repository.,ID_875,ID_875,✔️,0.50
+The Metric datasets can be loaded by the load_metric function.,ID_876,ID_876,✔️,0.61
+The inspect_metric function enables users to inspect and modify a metric script by making a copy of it on their local drive at local_path.,ID_877,ID_877,✔️,0.78
+Parameters for data loading can be set by supplying arguments to load_dataset.,ID_878,ID_878,✔️,0.47
+The TextConfig is a BuilderConfig type specifically designed for text files.,ID_879,ID_879,✔️,2.69
+The CsvConfig class is a type of BuilderConfig that is specifically designed for CSV files.,ID_880,ID_880,✔️,0.55
+"The coerce_float parameter, which is a boolean, determines whether to transform non-string columns into floats in the SQL dataset.",ID_881,ID_881,✔️,0.50
+The parameter parse_dates indicates which columns in the SQL dataset should be parsed as dates.,ID_882,ID_882,✔️,0.54
+"An optional parameter, chunksize, can be specified to indicate the number of rows to be loaded into the SQL dataset at one time.",ID_883,ID_883,✔️,0.50
+The ImageFolderConfig is a BuilderConfig type that can be used to load image datasets.,ID_884,ID_884,✔️,0.48
+The AudioFolderConfig class acts as a BuilderConfig for loading audio datasets.,ID_885,ID_885,✔️,0.48
+The CACH documentation page is not available in version 2.10.0.,ID_886,ID_886,✔️,0.79
+The CACH documentation can be accessed by clicking on the link which will take you to the main version.,ID_887,ID_887,✔️,0.50
+The main objective of the Datasets documentation is to demonstrate how to utilize the 🤗 Datasets library to access and manipulate datasets of any format or type.,ID_888,ID_888,✔️,0.79
+One of the simplest methods to initiate loading a dataset using 🤗 Datasets is to explore and load a dataset from the Hub.,ID_889,ID_889,✔️,0.48
+Obtaining datasets of high caliber may be hampered by issues such as reproducibility and availability.,ID_890,ID_890,✔️,0.52
+"The Hugging Face Hub is a repository of datasets, created and maintained by the community, for Natural Language Processing, Computer Vision, and Audio tasks.",ID_891,ID_891,✔️,0.47
+The load_dataset_builder() function enables one to examine the characteristics of a dataset without having to download it.,ID_892,ID_892,✔️,0.47
+"The DatasetInfo holds the data of a dataset, which may include its description, characteristics, and size.",ID_893,ID_893,✔️,0.48
+The split parameter in the load_dataset() function allows you to select a particular split of a dataset.,ID_894,ID_894,✔️,0.60
+"When loading the dataset, you need to make a specific selection from the multiple sub-datasets, referred to as configurations, that it contains.",ID_895,ID_895,✔️,0.53
+The datasets module provides the get_dataset_config_names() function that can be used to obtain a list of all the potential configurations for your dataset.,ID_896,ID_896,✔️,0.51
+Absolutely! Here is one instance.,ID_897,ID_897,✔️,0.50
+An example of how to employ the load_dataset() function from the datasets module to acquire the desired configuration is provided below.,ID_898,ID_898,✔️,0.48
+"Among the available settings for the ""PolyAI/minds14"" dataset are 'cs-CZ', 'de-DE', 'en-AU', 'en-GB', 'en-US', 'es-ES', 'fr-FR', 'it-IT', 'ko-KR', 'nl-NL', 'pl-PL', 'pt-PT', 'ru-RU', 'zh-CN', and 'all'.",ID_899,ID_899,✔️,0.55
+Version 2.10.0 does not contain it.,ID_900,ID_36,❌,0.51
+The main version of the documentation can be accessed by clicking on the link provided.,ID_901,ID_37,❌,0.52
+The documentation page for PACKAGE_REFERENCE/LOADING_METHOD offers details on how to load the specified package.,ID_902,ID_902,✔️,0.46
+The PACKAGE_REFERENCE/LOADING_METHOD documentation page is not available in version 2.10.0.,ID_903,ID_903,✔️,0.51
+"To access the PACKAGE_REFERENCE/LOADING_METHOD documentation page, click on the link which will take you to the main version of the documentation.",ID_904,ID_904,✔️,0.48
+This is a page devoted to documentation.,ID_905,ID_905,✔️,0.47
+It is not present in v2.10.0.,ID_906,ID_153,❌,0.48
+You can access the main version by following the link given.,ID_907,ID_907,✔️,0.56
+The PACKAGE_REFERENCE/BUILDER_CLASSE documentation page is not available in v2.10.0.,ID_908,ID_908,✔️,0.51
+"The PACKAGE_REFERENCE/BUILDER_CLASSE documentation page is available on the main version. To access the main version of the documentation, please click [here](/docs/datasets/main/en/package_reference/builder_classe).",ID_909,ID_909,✔️,0.47
+This is a page devoted to documentation.,ID_910,ID_905,❌,0.76
+It is not available in v2.10.0.,ID_911,ID_153,❌,0.51
+The provided link will take you to the main version of the documentation where you can locate it.,ID_912,ID_37,❌,0.59
+You can upload your data files to a dataset repository on the Hugging Face Dataset Hub in order to host and share them.,ID_913,ID_913,✔️,0.49
+The Hugging Face Dataset Hub offers a guide to help you organize your dataset repository when you upload and share it.,ID_914,ID_914,✔️,0.48
+Information on constructing a dataset card can be located in the /docs/datasets/v2.10.0/dataset_card document.,ID_915,ID_915,✔️,0.57
+Information about Arrow and its datasets can be found in the /docs/datasets/v2.10.0/about_arrow document.,ID_916,ID_916,✔️,1.30
+This question is not answered directly in the document.,ID_917,ID_917,✔️,0.49
+"It is possible to have multiple files in one split, as indicated in the document.",ID_918,ID_918,✔️,0.50
+"You can name your splits by either using keywords or constructing custom split names, as detailed in the document.",ID_919,ID_919,✔️,0.81
+"The document does not explicitly declare the intention of split names, however, they are utilized to distinguish and arrange various subsets of data within a dataset.",ID_920,ID_920,✔️,0.48
+The 🤗 Datasets library has a compilation of resources and instructions for its utilization.,ID_921,ID_921,✔️,0.45
+Python 3.7+ is used for testing Datasets.,ID_922,ID_922,✔️,0.78
+"It is possible to utilize Datasets with either TensorFlow or PyTorch, though they must be installed independently.",ID_923,ID_923,✔️,0.48
+"A tutorial on how to use 🤗 Datasets is available, which includes instructions on loading a dataset from the Hub, preprocessing, evaluating predictions, creating a dataset, and sharing a dataset to the Hub.",ID_924,ID_924,✔️,0.59
+"It is possible to access resources for loading, processing and constructing an audio dataset.",ID_925,ID_925,✔️,0.80
+"The 🤗 Datasets documentation has a reference section which includes information on the main classes, builder classes, loading methods, table classes, logging methods, and task templates.",ID_926,ID_926,✔️,0.48
+The best approach to setting up 🤗 Datasets is to use pip.,ID_927,ID_927,✔️,0.45
+"To verify that 🤗 Datasets has been properly installed, execute this command: `python -c ""from datasets import load_dataset; print(load_dataset('squad', split='train')[0])""`",ID_928,ID_928,✔️,0.90
+It is suggested to install 🤗 Datasets in a virtual environment in order to maintain orderliness and avert any dependency clashes.,ID_929,ID_929,✔️,0.93
+You can add the Audio feature as an additional requirement by executing the command `pip install datasets[audio]`,ID_930,ID_930,✔️,0.63
+"To add the Image feature as an extra dependency, you can execute the command `pip install datasets[vision]`",ID_931,ID_931,✔️,0.64
+You can get 🤗 Datasets from source by cloning the repository and running the commands `git clone https://github.com/huggingface/datasets.git` and `pip install -e .`,ID_932,ID_932,✔️,0.53
+"For the specific install command for your framework, you can consult the TensorFlow installation page or the PyTorch installation page.",ID_933,ID_933,✔️,0.47
+Conda is a system for managing packages.,ID_934,ID_934,✔️,0.64
+"The command ""conda install -c huggingface -c conda-forge datasets"" can be used to install datasets through conda.",ID_935,ID_935,✔️,0.93
+It is possible to install datasets either through pip or by downloading the source code.,ID_936,ID_936,✔️,0.50
+More information about datasets can be located in the Quickstart and Overview sections of the documentation.,ID_937,ID_937,✔️,0.68
+The load_dataset() function allows you to load a CSV file by providing the data file path to the data_files parameter. It also facilitates the loading of multiple CSV files or mapping specific CSV files to the train and test splits.,ID_938,ID_938,✔️,0.69
+"A Pandas DataFrame must be created first, and then it can be passed to the from_pandas() method of the Dataset class in order to load a dataset.",ID_939,ID_939,✔️,0.64
+The split parameter requires you to provide the name of the dataset split when loading a dataset from a Pandas DataFrame.,ID_940,ID_940,✔️,0.73
+🤗 Datasets allows you to load a dataset from a SQLite database by creating the database and then utilizing the from_sql() method of the Dataset class. The from_sql() method requires the table name and the URI string that identifies the database.,ID_941,ID_941,✔️,0.50
+You can use the `from_sql()` method to load a dataset from a SQL query by providing the query and URI.,ID_942,ID_942,✔️,0.52
+The `filter()` method can be employed to query and link multiple tables.,ID_943,ID_943,✔️,0.53
+"Once the PostgreSQL database has been established, the `from_sql()` method can be used to draw a dataset from a table or query. Nevertheless, the example is only designed to be executed in a notebook.",ID_944,ID_944,✔️,0.56
+"This tool enables working with Audio, Vision, and NLP datasets.",ID_945,ID_945,✔️,0.59
+The goal of resampling an audio dataset is to adjust its sampling rate to that of the pretrained model being employed.,ID_946,ID_946,✔️,1.18
+The goal of data augmentation in image datasets is to enlarge the dataset and enhance the model's efficacy.,ID_947,ID_947,✔️,0.68
+The goal of tokenizing a dataset in NLP is to transform textual data into numerical values that can be used as input for a model.,ID_948,ID_948,✔️,0.55
+The feature extractor in audio datasets is designed to preprocess the audio signal and identify significant features that can be fed into a model.,ID_949,ID_949,✔️,0.95
+"You can get the 🤗 Datasets package up and running by executing the command ""pip install datasets"".",ID_950,ID_950,✔️,0.57
+"In order to work with audio datasets, you should use the command ""pip install datasets[audio]"" to install the Audio feature. Additionally, a feature extractor should be utilized instead of a tokenizer to preprocess the audio data.",ID_951,ID_951,✔️,0.62
+The `map()` function can be employed to accelerate processing by applying a preprocessing function to groups of samples in a dataset.,ID_952,ID_952,✔️,0.53
+You can employ the `rename_column()` function to alter the name of a column in a dataset.,ID_953,ID_953,✔️,0.52
+"In PyTorch, the `set_format()` function can be employed to convert the dataset to the `torch` format and select the desired columns. For TensorFlow, the `to_tf_dataset()` function can be used to make the dataset compatible with TensorFlow.",ID_954,ID_954,✔️,0.58
+A preprocessor utilizing feature extraction is utilized to process image datasets in computer vision.,ID_955,ID_955,✔️,1.76
+"Albumentations, imgaug, and Kornia are available for utilization.",ID_956,ID_276,❌,0.75
+A function can be created to apply the transformation to the dataset and the `with_transform()` function can be used to generate the model input.,ID_957,ID_957,✔️,0.54
+You can use `torch.utils.data.DataLoader` to encapsulate the dataset and define a collate function to group the samples into batches.,ID_958,ID_958,✔️,0.57
+The `datasets` library provides a `load_dataset()` function which can be used to obtain the MRPC dataset.,ID_959,ID_959,✔️,0.56
+You can employ a pretrained BERT model and its related tokenizer from the 🤗 Transformers library.,ID_960,ID_960,✔️,0.57
+"By employing a tokenizer, you can craft a function to tokenize the dataset and make the text into neat rectangular tensors by truncating and padding. This tokenizer will generate three columns in the dataset: `input_ids`, `token_type_ids`, and an `attention_mask`.",ID_961,ID_961,✔️,0.59
+The document in question is intended to furnish data about datasets.,ID_962,ID_962,✔️,0.59
+"By clicking on the ""Datasets"" link in the document, one can gain access to more information about datasets.",ID_963,ID_963,✔️,0.54
+"By clicking on the ""Installation"" link in the document, you can access the installation guide for datasets.",ID_964,ID_964,✔️,0.53
+"The document refers to Audio, Vision, and NLP as other accelerated start possibilities.",ID_965,ID_965,✔️,0.52
+"It is uncertain what one may encounter after exploring the quickstart options, as indicated by the document.",ID_966,ID_966,✔️,0.51
+"Two kinds of dataset objects exist, a conventional Dataset and an IterableDataset.",ID_967,ID_967,✔️,0.55
+"A Dataset offers swift random access to the rows and memory-mapping, whereas an IterableDataset facilitates access to datasets too large to fit on disk or in memory.",ID_968,ID_968,✔️,0.49
+"By adhering to the Load audio data tutorial, you can upload audio data.",ID_969,ID_969,✔️,0.51
+"By adhering to the Load tabular data tutorial, you can upload tabular data.",ID_970,ID_970,✔️,0.98
+"By joining the Hugging Face community and taking advantage of the augmented documentation experience, you can work together on models, datasets, and Spaces.",ID_971,ID_971,✔️,0.52
+"A IterableDataset is a type of dataset that allows for the progressive iteration of one example at a time, meaning you don't have to wait for the entire dataset to be downloaded before you can make use of it.",ID_972,ID_299,❌,0.87
+Iterating over the elements of an IterableDataset provides access to examples; this can be done with next(iter()) or a for loop to retrieve the next item.,ID_973,ID_973,✔️,0.57
+"It is possible to obtain a subset of an IterableDataset with a specific number of examples using IterableDataset.take(). Nevertheless, this will create a new IterableDataset, unlike slicing.",ID_974,ID_974,✔️,0.61
+"A Python script which outlines the various configurations, divisions and procedures for downloading and processing a dataset is referred to as a dataset loading script.",ID_975,ID_313,❌,0.55
+"A dataset script is not mandatory if the dataset is in any of the formats: CSV, JSON, JSON lines, text, or Parquet.",ID_976,ID_976,✔️,0.52
+The load_dataset() function can be used to automatically load a dataset if it is in one of the accepted formats.,ID_977,ID_977,✔️,0.53
+"A dataset script may comprise of configurations, divisions of the dataset, along with directions for downloading and handling the data.",ID_978,ID_978,✔️,0.51
+The script for loading the dataset should have the same title as the repository or folder where the dataset is stored.,ID_979,ID_979,✔️,0.68
+The `load_dataset` function can be called with the path to the dataset as an argument to load the dataset using the script.,ID_980,ID_980,✔️,0.62
+"The process of making a dataset loading script involves incorporating dataset information, downloading data files, producing samples, fabricating dataset metadata, and transferring the dataset to the Hub.",ID_981,ID_981,✔️,0.49
+"It is essential to provide the dataset metadata with details such as a description, features, homepage, and reference for the dataset.",ID_982,ID_982,✔️,0.52
+"Datasets' BuilderConfig offers a variety of options for the user to choose from, particularly when a dataset has multiple configurations.",ID_983,ID_983,✔️,0.71
+"A subclass of BuilderConfig can be used to define characteristics of a dataset, e.g. attributes, label classes, and the location of the data files.",ID_984,ID_984,✔️,0.57
+"In order to generate configs in SuperGlue, you must specify the values of the attributes for each config by making sub-class instances and adding them to the `DatasetBuilder.BUILDER_CONFIGS` list.",ID_985,ID_985,✔️,0.47
+"The `load_dataset` function from the `datasets` library can be used to load a particular configuration of a dataset, by specifying the dataset name and configuration name. For instance, `load_dataset('super_glue', 'boolq')`.",ID_986,ID_986,✔️,0.47
+"By setting the `DEFAULT_CONFIG_NAME` attribute in the `BuilderConfig` subclass, users can establish a default dataset configuration.",ID_987,ID_987,✔️,0.48
+"The user may find it more advantageous to not specify a configuration when loading a dataset, as a default configuration that loads all the languages of the dataset may be the most suitable choice if no particular language is requested.",ID_988,ID_988,✔️,0.47
+The initial action in downloading and arranging data files for a dataset is to make a list of URLs in the loading script that link to the source data files.,ID_989,ID_989,✔️,0.50
+"SplitGenerator is designed to categorize each split in the dataset, supplying the name of the split and the paths of the data files to be loaded.",ID_990,ID_990,✔️,0.54
+"DatasetBuilder._generate_examples is responsible for scanning and interpreting the data files, and producing a pair of an id and an example from the dataset.",ID_991,ID_991,✔️,0.56
+"Including dataset metadata can be beneficial as it provides users with information about the dataset, such as its description, citation, and license, which can facilitate their understanding and utilization of the dataset.",ID_992,ID_992,✔️,0.50
+"The `README.md` dataset card stores the metadata of the dataset in YAML, which comprises of details such as the number of examples needed to validate the dataset was created properly, and other data related to the dataset, such as its `features`.",ID_993,ID_993,✔️,0.48
+"To make sure that your new dataset loading script is functioning properly, you can execute the command `datasets-cli test path/to/<your-dataset-loading-script> --save_info --all_configs` to generate the metadata of your dataset in `README.md`.",ID_994,ID_994,✔️,0.49
+"Once you have completed your script, you can generate a dataset card and submit it to the Hub.",ID_995,ID_995,✔️,0.55
+"The `load_dataset(""<username>/my_dataset"")` function can be used to get your dataset from the Hub.",ID_996,ID_996,✔️,0.56
+"Sharding is a technique employed on datasets composed of numerous large files. By running your script in parallel, datasets can be made to execute quickly. This is especially beneficial when dealing with hundreds or thousands of TAR archives or JSONL files.",ID_997,ID_997,✔️,1.59
+"Sharding your dataset can be done by defining lists of files in `gen_kwargs`. This will enable Datasets to spawn multiple workers to execute `_generate_examples` in parallel, with each worker being assigned a set of shards. Additionally, `num_proc=` in `load_dataset()` can be used to specify the number of processes to be used as workers.",ID_998,ID_998,✔️,0.50

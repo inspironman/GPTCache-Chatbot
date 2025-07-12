@@ -1,0 +1,4002 @@
+[
+    {
+        "origin": "Can you pass a urine test for meth in 4 days?",
+        "similar": "Can meth be detected in a urine test if last used was Thursday night and the test was tuesday morning?"
+    },
+    {
+        "origin": "Why is Donald Trump nasty and why do people actually like him?",
+        "similar": "Why is Donald Trump so popular?"
+    },
+    {
+        "origin": "What are some good tips for self study?",
+        "similar": "What are the smart tips for self studying?"
+    },
+    {
+        "origin": "Is the concept of backpropagation in neural networks a phenomenon actually observed in the brain?",
+        "similar": "Neuroscience: How does backpropagation work in the brain?"
+    },
+    {
+        "origin": "Is talcum powder cancerous?",
+        "similar": "Does talcum powder really cause cancer?"
+    },
+    {
+        "origin": "Is there any hard proof of life after death?",
+        "similar": "How well proven is life after death?"
+    },
+    {
+        "origin": "What is rice puller metal?",
+        "similar": "What is a rice puller?"
+    },
+    {
+        "origin": "What is the best social media analysis tool and why?",
+        "similar": "What is the best social media analytics tool that you know?"
+    },
+    {
+        "origin": "What is the food you can eat every day for breakfast, lunch and dinner?",
+        "similar": "What same food should I eat every day to protect my health?"
+    },
+    {
+        "origin": "Which football team has the biggest fan base?",
+        "similar": "Which football club has the biggest fanbase?"
+    },
+    {
+        "origin": "What does apathy feel like? Looking for detail, ed answers?",
+        "similar": "What does apathy, feel like? Looking for a detailed answer?"
+    },
+    {
+        "origin": "What are the effective ways to increase the willpower?",
+        "similar": "What is the best way to increase your willpower?"
+    },
+    {
+        "origin": "What is your writing process on Quora?",
+        "similar": "How can I start writing answers in Quora?"
+    },
+    {
+        "origin": "When will Dribbble release a write API?",
+        "similar": "Why hasn't Dribbble released a write API?"
+    },
+    {
+        "origin": "Do long distance relationships work?",
+        "similar": "Does long distance relationship works?"
+    },
+    {
+        "origin": "Why do people ask question on Quora that can be easily and definitively answered by Googling?",
+        "similar": "Why do so many people ask things on Quora that they could just as easily Google?"
+    },
+    {
+        "origin": "How important is education?",
+        "similar": "How important is the education?"
+    },
+    {
+        "origin": "In what ways is it possible to disprove the theory of evolution?",
+        "similar": "What are some tests that could (in principle) disprove evolution?"
+    },
+    {
+        "origin": "What are the best institutions to learn Python in Hyderabad?",
+        "similar": "Which is the Best institute for learning python in hyderabad?"
+    },
+    {
+        "origin": "What's the best way to learn python on my own?",
+        "similar": "What is the best source to learn Python?"
+    },
+    {
+        "origin": "What happen if we drink liquid oxygen?",
+        "similar": "What will happen if I drink liquid oxygen?"
+    },
+    {
+        "origin": "How can I learn from my failures?",
+        "similar": "How can we learn from failures?"
+    },
+    {
+        "origin": "Why do you love her?",
+        "similar": "Why do I love her so much?"
+    },
+    {
+        "origin": "How do they make a hydrogen bomb?",
+        "similar": "How are hydrogen bombs made?"
+    },
+    {
+        "origin": "Will Rs. 2000 currency note really come with A GPS chip? Or it is just a rumor?",
+        "similar": "Is is true or just a rumor that RBI Rs 2000 note will carry a GPS tacking device?"
+    },
+    {
+        "origin": "Do you dream in color, or black and white?",
+        "similar": "Do people dream in color or black and white?"
+    },
+    {
+        "origin": "Where will the next major war be fought in the next half century?",
+        "similar": "Between which nations will the next major war most likely be fought?"
+    },
+    {
+        "origin": "What is the average package of mechanical engineers in PSUs?",
+        "similar": "What is the average package in PSUs for mechanical engineers?"
+    },
+    {
+        "origin": "How Latent Semantic Analysis can be used for text document clustering?",
+        "similar": "How do I use Latent Semantic Analysis(LSA) for document classification, preferably in java?"
+    },
+    {
+        "origin": "What are a wolverine's predators?",
+        "similar": "Do wolverines have any predators?"
+    },
+    {
+        "origin": "How do you stop a German Shepherd/Golden Retriever mix puppy from chewing your shoes?",
+        "similar": "How do you stop a English Bulldog/Pitbull mix puppy from biting my shoes?"
+    },
+    {
+        "origin": "What should you do with really old computers?",
+        "similar": "What should I do with an old computer?"
+    },
+    {
+        "origin": "What will you do if I run away with your sister?",
+        "similar": "What would you do if I run away with your sister?"
+    },
+    {
+        "origin": "How should we react on Uri camp terror attack?",
+        "similar": "How can India retaliate against terror sponsored states after the recent Uri Attack?"
+    },
+    {
+        "origin": "How do you get a book published?",
+        "similar": "How can I get a story I wrote published?"
+    },
+    {
+        "origin": "What is the best website Design company in Hyderabad?",
+        "similar": "Which company provides the best website design service in Hyderabad?"
+    },
+    {
+        "origin": "What should I do one day before an exam?",
+        "similar": "What is the best way to study one day before exam?"
+    },
+    {
+        "origin": "Is Modi ruining India?",
+        "similar": "Is Modi government ruining India?"
+    },
+    {
+        "origin": "How do I download a complete playlist from YouTube?",
+        "similar": "How can I download an entire Youtube playlist as separate MP4 files?"
+    },
+    {
+        "origin": "After our 1st date that lasted only 90 mins for dinner, he tried to kiss me and texted saying he had a lot of fun. Is he interested or being nice?",
+        "similar": "If we had a good 1st date and he tried to kiss me and texted me right after to say he had fun, why is he not contacting me at all for 2 days now?"
+    },
+    {
+        "origin": "Can the European Union survive Brexit, or will it break up?",
+        "similar": "Can the European Union remain intact or will it break up?"
+    },
+    {
+        "origin": "Is there any evidence that extraterrestrial beings exist?",
+        "similar": "Is there any proof or evidence of alien / extraterrestrial life existence?"
+    },
+    {
+        "origin": "How do you drive from Edmonton to Auckland, and how do notable features of the route compare with those of other Canadian cities?",
+        "similar": "How can the drive from Edmonton to Auckland be described, and how do these cities' attractions compare to those in Oshawa?"
+    },
+    {
+        "origin": "Who really is the richest man in the world?",
+        "similar": "Who is the richest man?"
+    },
+    {
+        "origin": "What is the best book to learn about human behaviour?",
+        "similar": "Which is the best book to understand human behavior?"
+    },
+    {
+        "origin": "Have you worn an unused plastic garbage, trash, bin bag/liner as clothing?",
+        "similar": "Will you wear an unused plastic garbage, trash, bin bag/liners as clothing?"
+    },
+    {
+        "origin": "What is the aim of religions?",
+        "similar": "What is the aim of religion?"
+    },
+    {
+        "origin": "Someone blocked me on Instagram. How do I unblock myself from their account?",
+        "similar": "How do I unblock myself from someone's Instagram?"
+    },
+    {
+        "origin": "Can you get high in the slightest bit if you accidentally ingest a few microscopic specks of weed?",
+        "similar": "Can you get high from accidentally ingesting a few tiny specks of weed without knowing?"
+    },
+    {
+        "origin": "What is John von Neumann famous for?",
+        "similar": "How did John von Neumann become famous?"
+    },
+    {
+        "origin": "What are some really delicious vegetarian recipes?",
+        "similar": "What are some yummy vegetarian recipes?"
+    },
+    {
+        "origin": "What is rape culture?",
+        "similar": "Why is rape culture a thing?"
+    },
+    {
+        "origin": "How can I get the funding for my startup without revealing my idea?",
+        "similar": "How can you get VCs to fund you if you just have an idea?"
+    },
+    {
+        "origin": "How can I learn math?",
+        "similar": "How do I learn math online?"
+    },
+    {
+        "origin": "Why do dogs pee on vehicle tyres?",
+        "similar": "Why do dogs pee on tyres?"
+    },
+    {
+        "origin": "Why is Aamir Khan not attending any awards functions?",
+        "similar": "Why does amir khan never go to any filmy awards function?"
+    },
+    {
+        "origin": "What language is iOS built on?",
+        "similar": "What language was iOS built in?"
+    },
+    {
+        "origin": "What are some ways to guarantee a lucid dream?",
+        "similar": "Is there anyway to get yourself to have a lucid dream?"
+    },
+    {
+        "origin": "Where can I get a database of family offices in the U.S.?",
+        "similar": "Where can I get a database of U.S. family offices?"
+    },
+    {
+        "origin": "How do Burmese and Siamese cats look like?",
+        "similar": "How can you compare and contrast a Burmese and a Siamese cat?"
+    },
+    {
+        "origin": "Is Donald Trump the 666 Antichrist?",
+        "similar": "Is Trump the anti-Christ?"
+    },
+    {
+        "origin": "What are the features of a good laptop?",
+        "similar": "What are the features of best laptops?"
+    },
+    {
+        "origin": "What are some unknown facts of Jayalalitha(Amma)?",
+        "similar": "What are the unknown facts or lesser known things about selvi Jayalalitha?"
+    },
+    {
+        "origin": "How many days are needed to learn JavaScript?",
+        "similar": "How much time does one need to learn JavaScript?"
+    },
+    {
+        "origin": "How should I earn money online working from home?",
+        "similar": "What are some of the best ways of earning money by working at home?"
+    },
+    {
+        "origin": "How winning money from YouTube?",
+        "similar": "How can I make money via YouTube?"
+    },
+    {
+        "origin": "Why does Quora mark so many questions as needing improvement?",
+        "similar": "Why does Quora mark most of the questions as needing improvement?"
+    },
+    {
+        "origin": "What is a j2ee?",
+        "similar": "What is difference between core java and j2ee?"
+    },
+    {
+        "origin": "How do I make my girlfriend happy on her birthday?",
+        "similar": "How can I make my girlfriend feel really special on her birthday?"
+    },
+    {
+        "origin": "What are some of the biggest misconceptions of all times?",
+        "similar": "What is the biggest misconception?"
+    },
+    {
+        "origin": "What are the best hip-hop songs?",
+        "similar": "What are some good rap or hip-hop songs?"
+    },
+    {
+        "origin": "Is it okay to marry a man two months younger than you?",
+        "similar": "What problems will I face if my husband is 6 months younger than me?"
+    },
+    {
+        "origin": "What's your favourite anime? And why?",
+        "similar": "What is your favourite anime show and why?"
+    },
+    {
+        "origin": "How can I learn machine learning?",
+        "similar": "How can I learn machine learning well?"
+    },
+    {
+        "origin": "What was the best movie of the 20th century?",
+        "similar": "What are some of the best films of the 20th century?"
+    },
+    {
+        "origin": "How do Optical Image Stabilization and Digital Image Stabilization differ?",
+        "similar": "What are the differences between optical stabilization and digital stabilization?"
+    },
+    {
+        "origin": "How does economy of India get affected by bannig 500,1000 rupee notes?",
+        "similar": "How will our economy will be affected by demonetizing Rs 500 and Rs 1000 notes?"
+    },
+    {
+        "origin": "Who do you think will win the 2016 Presidential Election?",
+        "similar": "Who do you think will win the U.S. election in November?"
+    },
+    {
+        "origin": "What is the best method to learn language?",
+        "similar": "What are the best ways to learn a foreign language by myself?"
+    },
+    {
+        "origin": "What are the best sites for learn English for beginners..?",
+        "similar": "Which are the best websites to study English online?"
+    },
+    {
+        "origin": "Which are the best stocks for trading in 2017?",
+        "similar": "What are the best stocks to invest in 2017 and why?"
+    },
+    {
+        "origin": "Who are the best photographers of all time?",
+        "similar": "Who is the best photographer of all time?"
+    },
+    {
+        "origin": "What advice would you give to 16 year old you?",
+        "similar": "What advice would you give your 16 year old self?"
+    },
+    {
+        "origin": "What are the main differences between amino acids and proteins?",
+        "similar": "What is the main difference between amino acid and protein?"
+    },
+    {
+        "origin": "What is the salary of software engineer in India per month?",
+        "similar": "Seriously, what is the salary for Software Engineers in India?"
+    },
+    {
+        "origin": "How do I know when a girl is interested in me?",
+        "similar": "How can I know whether or not a girl is interested in me?"
+    },
+    {
+        "origin": "What are best job portals in india?",
+        "similar": "What are the best portals to switch jobs in India?"
+    },
+    {
+        "origin": "How do I prepare for JEE Advanced?",
+        "similar": "What is the best way to prepare for JEE advance?"
+    },
+    {
+        "origin": "How do I fix a PS3 controller?",
+        "similar": "How I fix PS3 controller problems?"
+    },
+    {
+        "origin": "How do I reduce anxiety?",
+        "similar": "What do I do to reduce my anxiety?"
+    },
+    {
+        "origin": "How will a boy know whether a girl likes him or not?",
+        "similar": "How should I know if this girl likes me or not?"
+    },
+    {
+        "origin": "What are the best laptops within 30000?",
+        "similar": "Which laptop is best to buy within the range of 30000rs?"
+    },
+    {
+        "origin": "What's credit card fraud?",
+        "similar": "What are credit card frauds?"
+    },
+    {
+        "origin": "How much storage does the human brain have?",
+        "similar": "How much data storage does the brain have?"
+    },
+    {
+        "origin": "I'm an American citizen. Can I help my niece get the US citizenship?",
+        "similar": "I'm a US citizen. Can I help my niece get her green card faster?"
+    },
+    {
+        "origin": "What is the wildest thing you have ever done in life?",
+        "similar": "What is the wildest and amazing thing that you have ever done?"
+    },
+    {
+        "origin": "What is the best marketing automation tool for small and mid-size companies?",
+        "similar": "What is the best marketing automation tool for small and mid-sized companies?"
+    },
+    {
+        "origin": "What's the most efficient way to learn any language?",
+        "similar": "What is the best way and most efficient way to learn a language?"
+    },
+    {
+        "origin": "What is the strangest food you have ever eaten and did you enjoy it?",
+        "similar": "What was the strangest food you have ever eaten?"
+    },
+    {
+        "origin": "How does the HP OfficeJet 4620 Airprint compare to the HP DesignJet T795 44-in Printer?",
+        "similar": "How does the HP OfficeJet 4620 Airprint compare to the HP DesignJet Z3200 24-in PostScript Photo Printer?"
+    },
+    {
+        "origin": "Which is the best online test series for banking exams?",
+        "similar": "Which one is the best online test series for bank exams?"
+    },
+    {
+        "origin": "What are the benefits of one sided love?",
+        "similar": "What are benefits of one sided love?"
+    },
+    {
+        "origin": "How is Tom Hanks in person? What type of person is he?",
+        "similar": "What is Tom Hanks like in person?"
+    },
+    {
+        "origin": "What are the culture differences between Chinese and Western?",
+        "similar": "What are the major differences between Chinese culture and western cultures?"
+    },
+    {
+        "origin": "What was the significance of the battle of Somme, and how did this battle compare and contrast to the Battle of Matapan?",
+        "similar": "What was the significance of the battle of Somme, and how did this battle compare and contrast to the Battle of Rutterdam?"
+    },
+    {
+        "origin": "Which are some of the interesting facts about Antarctica and what are the research works going on in Antarctica?",
+        "similar": "What are some lesser known facts about Antarctica?"
+    },
+    {
+        "origin": "Can I restore my deleted emails from a Gmail account?",
+        "similar": "How can I recover my old mail from a Gmail account?"
+    },
+    {
+        "origin": "Which is the best social media for business?",
+        "similar": "What is the best social media marketing for businesses?"
+    },
+    {
+        "origin": "What is that one thing you would change in your life, if you could travel back in time?",
+        "similar": "If you could go back in time and change one thing about your life, what would it be and why?"
+    },
+    {
+        "origin": "Are Jews descended from the Israelites?",
+        "similar": "Is the modern Jewish people directly descended from the original Israelites?"
+    },
+    {
+        "origin": "What is your favorite movie to watch on Halloween night?",
+        "similar": "What are your 3 favorite Halloween movies?"
+    },
+    {
+        "origin": "How do you delete a question on Quora?",
+        "similar": "How do I delete a question from Quora?"
+    },
+    {
+        "origin": "Why doesn't anyone reply to my questions on Quora?",
+        "similar": "How come my questions always get ignored on Quora?"
+    },
+    {
+        "origin": "Do bad things happen to good people? Or do bad things create good people?",
+        "similar": "Why does good things happen to bad people and why bad things happen to good people?"
+    },
+    {
+        "origin": "My friend told me he loves me. He does have a girlfriend. I love him. What should I do?",
+        "similar": "My bestfriend told me he loves me. He has a girlfriend. What should I do?"
+    },
+    {
+        "origin": "What is your New Year Resolution for 2017?",
+        "similar": "What is your resolution for 2017?"
+    },
+    {
+        "origin": "Why did the Nazis want to wipe out the Jews?",
+        "similar": "Why did the Nazis hate Jews?"
+    },
+    {
+        "origin": "Are there any legitimate psychics?",
+        "similar": "Are there any legit psychics?"
+    },
+    {
+        "origin": "What should I do when I have nothing to do at the office?",
+        "similar": "What can I do when you have absolutely nothing to do at the office?"
+    },
+    {
+        "origin": "How do subsistence and commercial farming compare and contrast?",
+        "similar": "What are the basic properties of subsistence and commercial farming?"
+    },
+    {
+        "origin": "What are the good websites to learn C programming for begineer?",
+        "similar": "What is the best way to learn c programming from 0?"
+    },
+    {
+        "origin": "How do I know when I'm in love?",
+        "similar": "How do I know if I am in love?"
+    },
+    {
+        "origin": "What are some mind-blowing technologies things that exist that most people don't know about?",
+        "similar": "What are some mind-blowing tech tools that most people don't know about?"
+    },
+    {
+        "origin": "When is too late for a career change?",
+        "similar": "When is it too late to change your career?"
+    },
+    {
+        "origin": "What are some tricks to book cheap air tickets in India?",
+        "similar": "What are the best ways to get cheap airline tickets in India?"
+    },
+    {
+        "origin": "How can I lose weight effectively?",
+        "similar": "How can I lose 10 Kilos?"
+    },
+    {
+        "origin": "How I can speak English with fluency?",
+        "similar": "How do I speak English like celebrities?"
+    },
+    {
+        "origin": "How can I find my career goal and dream career?",
+        "similar": "How do I find my dream career?"
+    },
+    {
+        "origin": "Why Spotify is not available in India?",
+        "similar": "Why hasn't Daniel Ek brought Spotify to India?"
+    },
+    {
+        "origin": "What is the best rap song ever made?",
+        "similar": "What are some rap song suggestions?"
+    },
+    {
+        "origin": "How can you define life in 2 words?",
+        "similar": "What is the meaning of life in two words?"
+    },
+    {
+        "origin": "Where can I read old Superman comic books?",
+        "similar": "Where can I read old Superman comics?"
+    },
+    {
+        "origin": "Should India go for war with Pakistan?",
+        "similar": "Should India go through war with Pakistan?"
+    },
+    {
+        "origin": "What does it feel like to be a detective?",
+        "similar": "What is it like to be a detective?"
+    },
+    {
+        "origin": "How exactly is the proposed GST bill beneficial for our economy?",
+        "similar": "How is GST beneficial for the country? How would it help to improve the country's economy?"
+    },
+    {
+        "origin": "What is the funnies name you have ever heard?",
+        "similar": "What is the most funny / wannabe name you have ever heard?"
+    },
+    {
+        "origin": "Which eCommerce platform allows multiple vendors?",
+        "similar": "Is there an ecommerce platform that allows for multiple sellers?"
+    },
+    {
+        "origin": "Why did J.D. Salinger write \"\"The Catcher in the Rye\"\"?",
+        "similar": "Did J.D. Salinger ever win any awards for The Catcher in the Rye? If so, which awards did he win?"
+    },
+    {
+        "origin": "What is best way to make money online?",
+        "similar": "How can I earn money easily online?"
+    },
+    {
+        "origin": "Why is the theme of the time travel so fascinating?",
+        "similar": "Why is time travel so fascinating to you?"
+    },
+    {
+        "origin": "How do engines work?",
+        "similar": "How do diesel engines work?"
+    },
+    {
+        "origin": "How good is IRNSS against GPS?",
+        "similar": "Is the ISRO's IRNSS better than American GPS?"
+    },
+    {
+        "origin": "Do most women enjoy sex?",
+        "similar": "Do Women love and enjoy sex?"
+    },
+    {
+        "origin": "What is the best book title you've ever come across?",
+        "similar": "Best of X: What are the best book titles?"
+    },
+    {
+        "origin": "How do I prepare for CAT 2017 from now?",
+        "similar": "What should be the plan for preparation of CAT 2017 from here onwards?"
+    },
+    {
+        "origin": "What si it really like to have a child?",
+        "similar": "What is it like to have a child?"
+    },
+    {
+        "origin": "Why are my logical questions marked as needing clarification?",
+        "similar": "Why does Quora mark all my questions as needing clarification and all answers too?"
+    },
+    {
+        "origin": "Is there any scientific evidence of life extending after death?",
+        "similar": "What evidence suggests there is life after death?"
+    },
+    {
+        "origin": "What is the future of the Aam Aadmi Party?",
+        "similar": "What is the Aam Aadmi Party's future?"
+    },
+    {
+        "origin": "How I can speak English fluently?",
+        "similar": "How can I improve my English pronunciation?"
+    },
+    {
+        "origin": "What is the best TV series and why?",
+        "similar": "What is the best TV show of all time, and why?"
+    },
+    {
+        "origin": "How can Sanskrit language be developed as a programming language for computer?",
+        "similar": "Why we do not use the Sanskrit language as a programming language?"
+    },
+    {
+        "origin": "Why should I not hire you?",
+        "similar": "Why should we not hire you?"
+    },
+    {
+        "origin": "How can I stop myself from watching porn?",
+        "similar": "How do I force myself to stop watching porn?"
+    },
+    {
+        "origin": "What is the origin of the Sanskrit language?",
+        "similar": "What is the origin of Sanskrit Language?"
+    },
+    {
+        "origin": "How can I ask out a girl who works at the grocery store?",
+        "similar": "How do I become friends with the girl at the grocery store?"
+    },
+    {
+        "origin": "Is there any science behind the rule \"\"Add Pasta to boiling water\"\"?",
+        "similar": "What is the science behind cooking pasta in already boiling water to cook it properly?"
+    },
+    {
+        "origin": "How do I ask question on Quora anonymously?",
+        "similar": "I am new to Quora. How can I answer a question anonymously?"
+    },
+    {
+        "origin": "Which books are the best to improve vocabulary skills?",
+        "similar": "What are the best books to learn vocabulary?"
+    },
+    {
+        "origin": "How do I get into University of Toronto?",
+        "similar": "How did you get into University of Toronto?"
+    },
+    {
+        "origin": "Is there a black hole in the center of our galaxy?",
+        "similar": "Why is there a black hole at the center of every galaxy?"
+    },
+    {
+        "origin": "How is the epicentre of an earthquake determined?",
+        "similar": "How is the Epicentre of an earthquake located? What are some examples?"
+    },
+    {
+        "origin": "How do I break up with my girlfriend?",
+        "similar": "How can I break up with my girlfriend?"
+    },
+    {
+        "origin": "What are the different parts that make up your leg? What function do they serve?",
+        "similar": "What are the different parts that make up your leg?"
+    },
+    {
+        "origin": "Why do parents want their kids to become a doctor?",
+        "similar": "Why do most Asian parents want their children to become doctors?"
+    },
+    {
+        "origin": "Is Zee news a BJP owned channel?",
+        "similar": "Why is ZEE News so anti-AAP?"
+    },
+    {
+        "origin": "If Trump becomes president, he said he will overturn the same sex marriage decision by the supreme court. Can he do this?",
+        "similar": "Wold same sex marriage be banned/reversed under a Trump presidency?"
+    },
+    {
+        "origin": "Why is Manaphy always panicking in Pokemon ranger and the temple of the sea?",
+        "similar": "Why is Manaphy angsty in Pokemon Ranger and The Temple Of The Sea?"
+    },
+    {
+        "origin": "How do I pass an ETG test?",
+        "similar": "How do I pass an etg test for alcohol in less than 24hrs?"
+    },
+    {
+        "origin": "Why do Americans often drive slowly in the left lane?",
+        "similar": "Why do people on Bay Area highways drive so slowly in the left lane?"
+    },
+    {
+        "origin": "Are soulmates real? If so when will I know that I found her?",
+        "similar": "Are soulmates real?"
+    },
+    {
+        "origin": "How can we make our life simpler?",
+        "similar": "How do I make life easy?"
+    },
+    {
+        "origin": "Is there proof that alien life exists?",
+        "similar": "Is there any concrete irrefutable proof for the existence of alien life which the government is trying to hide?"
+    },
+    {
+        "origin": "How do you get rid of 'super lice'?",
+        "similar": "How do I get rid of a stubborn case of head lice?"
+    },
+    {
+        "origin": "What is the funniest joke you have ever read heard or listened?",
+        "similar": "What are some of funniest jokes that you have ever heard?"
+    },
+    {
+        "origin": "Is unifunds.com legit?",
+        "similar": "Is unifunds legit?"
+    },
+    {
+        "origin": "What is the best way to imagine extra dimensions?",
+        "similar": "How can onesee or find out extra dimensions?"
+    },
+    {
+        "origin": "How do vinegar and baking soda react?",
+        "similar": "What happens when you combine vinegar and baking soda?"
+    },
+    {
+        "origin": "Which is the best website to download TV shows?",
+        "similar": "Which is the best place to look for latest TV Series downloads?"
+    },
+    {
+        "origin": "Why doesn't the Indian government ban Chinese products & services permanently instead of asking its citizens to boycott Chinese products ?",
+        "similar": "Why Modi is asking citizens to boycott Chinese products when his gov itself has given Nagpur Metro contract to Chinese gov owned company CRRC?"
+    },
+    {
+        "origin": "What are the requirements for selection into MIT?",
+        "similar": "How to get admissions in MIT?"
+    },
+    {
+        "origin": "What is Hillary Clinton's view towards China's expanding ambition in the South China sea?",
+        "similar": "What is Hillary Clinton's view towards China's expanding ambition in the South China sea? Do you see a head on confrontation boiling up?"
+    },
+    {
+        "origin": "Can you make your penis larger at the age of 27?",
+        "similar": "How can I make my penis big and long?"
+    },
+    {
+        "origin": "What is Reddit and how do I use it?",
+        "similar": "How can I use Reddit effectively?"
+    },
+    {
+        "origin": "What is the name of England's cricket team?",
+        "similar": "What is the name of the England cricket team?"
+    },
+    {
+        "origin": "If I want to learn more about philosophy, which books should I read?",
+        "similar": "What books can I read to learn more about philosophy?"
+    },
+    {
+        "origin": "Are twin flames real?",
+        "similar": "Is there such thing as twin flames?"
+    },
+    {
+        "origin": "What are the components required to build a mobile jammer? Request",
+        "similar": "What are the components required to build a mobile jammer?"
+    },
+    {
+        "origin": "How can learn English?",
+        "similar": "What are the best ways to improve English?"
+    },
+    {
+        "origin": "Which is your favourite film in 2016?",
+        "similar": "Which are some of the best movies of 2016?"
+    },
+    {
+        "origin": "What are the most interesting tech startups in New York City?",
+        "similar": "What are the top tech startup companies in New York City at the moment?"
+    },
+    {
+        "origin": "What is the most beautiful word in the English language and why?",
+        "similar": "What is the most beautiful word in English? What does it resemble to YOU?"
+    },
+    {
+        "origin": "Which single fact, made public before the inauguration, could potentially lead to resignation of the President-Elect Trump?",
+        "similar": "Which single testimony, made public before the inauguration, could potentially lead to resignation of the President-Elect Trump?"
+    },
+    {
+        "origin": "Why am I blocked from asking questions under anonymous basis on Quora?",
+        "similar": "Why was I blocked from adding questions on quora anonymously and how can I change it?"
+    },
+    {
+        "origin": "Who is the better candidate for being the President of the United States of America: Hillary Clinton or Donald Trump?",
+        "similar": "Who will be a better president Donald Trump or Hillary Clinton?"
+    },
+    {
+        "origin": "How is it that the hubble space telescope can see something 13.4 billion light years away but can't see the flag on the moon?",
+        "similar": "If we can see distant galaxy using Hubble or some other telescopes, can we see the flag on moon?"
+    },
+    {
+        "origin": "What is the best science documentary you have ever watched?",
+        "similar": "What the best science documentaries?"
+    },
+    {
+        "origin": "What is the best book to read to learn Java?",
+        "similar": "What are the best books for the beginners to learn Java?"
+    },
+    {
+        "origin": "What are smelling salts and how do they work?",
+        "similar": "What are smelling salts and what are its uses?"
+    },
+    {
+        "origin": "Is God white?",
+        "similar": "Is god black or white?"
+    },
+    {
+        "origin": "Why did Arnab Goswami Resigned?",
+        "similar": "Is Arnab Goswami quitting from Times now?"
+    },
+    {
+        "origin": "What is the craziest thing you have ever done in your lifetime?",
+        "similar": "What s the craziest thing you have done in your life?"
+    },
+    {
+        "origin": "Why are all flamingos pink?",
+        "similar": "Why are flamingos pink?"
+    },
+    {
+        "origin": "Which is the best bike in Royal Enfield series?",
+        "similar": "Which is the best bike in royal Enfield?"
+    },
+    {
+        "origin": "How did you make the world a better place today?",
+        "similar": "How can we make the world a better place for all and for the future generation to come?"
+    },
+    {
+        "origin": "How can I become a Nascar driver?",
+        "similar": "How does one become a NASCAR driver?"
+    },
+    {
+        "origin": "What are some examples of an inclined plane that help explain what it is?",
+        "similar": "What are some examples of inclined planes in daily life?"
+    },
+    {
+        "origin": "Why my life sucks?",
+        "similar": "Why does life suck?"
+    },
+    {
+        "origin": "Why isn't Mark Zuckerberg active in Quora?",
+        "similar": "Why Mark Zuckerberg is not in Quora?"
+    },
+    {
+        "origin": "Who is the most inspirational person to you?",
+        "similar": "Who is the most inspirational person and how?"
+    },
+    {
+        "origin": "Why do sports people drink out of shoes?",
+        "similar": "Why do people drink from a shoe in celebration?"
+    },
+    {
+        "origin": "What are the best one-minute life hacks?",
+        "similar": "What are the best 1 minute life hacks?"
+    },
+    {
+        "origin": "Which is the best QuickBooks Tech Support Number in New York, USA?",
+        "similar": "What is the best Quickbooks technical support number?"
+    },
+    {
+        "origin": "How can I Remotely hack a mobile phone?",
+        "similar": "How do I hack phones?"
+    },
+    {
+        "origin": "What is it like to be a homosexual in India?",
+        "similar": "How does it feel to be homosexual in India?"
+    },
+    {
+        "origin": "What is the Sahara, and how do the average temperatures there compare to the ones in the Dasht-e Kavir?",
+        "similar": "What is the Sahara, and how do the average temperatures there compare to the ones in the Simpson Desert?"
+    },
+    {
+        "origin": "What were the main causes behind the start of World War 2 and how did the world react?",
+        "similar": "Why World War 2 start and how? What were the impacts of World War 2 in Europe?"
+    },
+    {
+        "origin": "What is the working principle of a cloth washing machine?",
+        "similar": "What is the operating principle of washing machine?"
+    },
+    {
+        "origin": "What are some mind-blowing iPhone/Android gadgets that most people don't know about?",
+        "similar": "What are the most useful devices or gadgets you own for your smartphone that maybe other people don't know about?"
+    },
+    {
+        "origin": "How did military tactics work during the Seven Years War and Napoleonic Wars?",
+        "similar": "What were some brilliant military strategies and tactics used during the Napoleonic wars?"
+    },
+    {
+        "origin": "As I begin to take in that Donald Trump has been elected President, do you think he may actually be a good president?",
+        "similar": "Why would Donald Trump make a good president?"
+    },
+    {
+        "origin": "What are the the best ways of learning about artificial Intelligence?",
+        "similar": "How do you learn artificial intelligence?"
+    },
+    {
+        "origin": "If you follow someone on Instagram can they see how many times you have viewed their profile?",
+        "similar": "Can people see if you have viewed their instagram?"
+    },
+    {
+        "origin": "How do I reset my gmail password when I forgot without phone number and recovery mail?",
+        "similar": "How do I recover my Gmail password when I don't remember my recovery mail ID?"
+    },
+    {
+        "origin": "What is Volkswagen doing with all the TDI cars it buys back?",
+        "similar": "What will VW do with the diesel cars it is buying back?"
+    },
+    {
+        "origin": "Is there any list of Hackathons in Bay Area for 2016?",
+        "similar": "Which hackathons will be taking place in the Bay Area During Fall 2016?"
+    },
+    {
+        "origin": "Is Hillary Clinton\u2019s lead in the popular vote totally represented by her overwhelming lead in California votes?",
+        "similar": "Is it a fact, California voting out of step with the nation, voted overwhelmingly for Clinton, therefore she owes her popular vote lead to California?"
+    },
+    {
+        "origin": "What is the Modi's values?",
+        "similar": "What is the Narendra Modi's values?"
+    },
+    {
+        "origin": "CALL@@@@@### US Talk@AVG^! |! ^1800*@251*@4919 AVG Antivirus Tech Support phone number?",
+        "similar": "Hi Avg @@@1800_@_251_@_4919@@@ Avg Antivirus Tech Support phone Number?"
+    },
+    {
+        "origin": "Who is Napoleon?",
+        "similar": "Who was Napoleon?"
+    },
+    {
+        "origin": "Can we live and enjoy life without our beloved and dangerous absolutes (for example, heaven/hell, truth/ falsehood, good/evil), but only relatives?",
+        "similar": "Can we live and enjoy life without our beloved & dangerous absolutes (heaven/hell, good/evil, truth/falsehood) but only boring, depressing relatives?"
+    },
+    {
+        "origin": "My friend says that \"\"the European Union is going down in flames\"\". How much truth is there to this statement?",
+        "similar": "Will the European Union break down If Great Britain quits?"
+    },
+    {
+        "origin": "What does Hillary Clinton plan to do to prevent illegal immigrants from entering the country?",
+        "similar": "Hillary Clinton: What action will you take on US illegal immigrants issue?"
+    },
+    {
+        "origin": "What food do I give a pitweiler puppy?",
+        "similar": "What are the best food brands for a Husky puppy?"
+    },
+    {
+        "origin": "What are the easy ways to earn money online?",
+        "similar": "How can I earn money part time online?"
+    },
+    {
+        "origin": "Is there any way to stop terrorism?",
+        "similar": "How can we stop terrorism permanently?"
+    },
+    {
+        "origin": "Why is Saltwater Taffy candy imported in Spain?",
+        "similar": "Why is Saltwater taffy candy imported in Laos?"
+    },
+    {
+        "origin": "How does a trebuchet work?",
+        "similar": "How does a trebuchet work and how is it built?"
+    },
+    {
+        "origin": "Which is the most developed country in Latin America?",
+        "similar": "What is the most economically developed country in Latin America? Why?"
+    },
+    {
+        "origin": "I don't have a proof of address, how do I apply for pan card?",
+        "similar": "How do I apply online for a PAN card free of cost?"
+    },
+    {
+        "origin": "What does it mean if a dog vomits white foam?",
+        "similar": "What should I do if my puppy throws up white foam?"
+    },
+    {
+        "origin": "How do you become a very good writer?",
+        "similar": "How can I become good writer?"
+    },
+    {
+        "origin": "How many people are in the USA?",
+        "similar": "How many people are there in the US?"
+    },
+    {
+        "origin": "Are there any ancient civilizations that still exist in the world?",
+        "similar": "How many ancient civilizations are still here today?"
+    },
+    {
+        "origin": "What is the brief comparison of KMC in Manipal and Mangalore?",
+        "similar": "What is the difference between KMC Manipal and KMC Mangalore?"
+    },
+    {
+        "origin": "What are some of the best substitutes for wine in cooking?",
+        "similar": "What is a good replacement for red wine in cooking?"
+    },
+    {
+        "origin": "Which language should I learn after I learned Python?",
+        "similar": "What programming language should I learn after Python?"
+    },
+    {
+        "origin": "Would you rather be book smart or street smart?",
+        "similar": "What is better; to be street smart or book smart?"
+    },
+    {
+        "origin": "How does magnesium oxide react with water?",
+        "similar": "What happens when magnesium oxide reacts with water?"
+    },
+    {
+        "origin": "What is your favourite movie quote and why?",
+        "similar": "Which is your favourite quote or dialogue of a movie?"
+    },
+    {
+        "origin": "How do I get call girls in hyderabad?",
+        "similar": "Where I get call girls in hyderabad?"
+    },
+    {
+        "origin": "How people learn to hack?",
+        "similar": "How can I learn hacking for free?"
+    },
+    {
+        "origin": "Are robots taking over all of our jobs?",
+        "similar": "What are the odds of robots taking huge amounts of jobs?"
+    },
+    {
+        "origin": "What is that one thing you wanted to do?",
+        "similar": "What is one thing you have always wanted to do but never got to do?"
+    },
+    {
+        "origin": "Is dog really a best friend to humans?",
+        "similar": "Are dogs really man's best friend?"
+    },
+    {
+        "origin": "I am a student of Electrical engineering,what are career options after B.tech excluding IES?",
+        "similar": "What are the good career option after b.tech in electrical engineering from an NIT?"
+    },
+    {
+        "origin": "Why do people ask questions on Quora that are easily to find answers too on Google?",
+        "similar": "Why are so many questions posted to Quora that are so easily answered by using Google?"
+    },
+    {
+        "origin": "Can someone download a whole playlist from YouTube?",
+        "similar": "How do I download a whole playlist of 40 videos on YouTube in one go?"
+    },
+    {
+        "origin": "How did we end up with probably two most disliked presidential candidates in the history of the United States?",
+        "similar": "How did USA end up with such bad presidential candidates for 2016 elections?"
+    },
+    {
+        "origin": "What is marketing strategy?",
+        "similar": "What is a market strategy?"
+    },
+    {
+        "origin": "How do I stop growing taller?",
+        "similar": "How can I stop growing taller?"
+    },
+    {
+        "origin": "How do you know you are in love with someone?",
+        "similar": "How do you know if you have fallen in love with someone and not just like them?"
+    },
+    {
+        "origin": "Just how small is an atom?",
+        "similar": "How small is an atom?"
+    },
+    {
+        "origin": "What is the difference between backend and frontend development?",
+        "similar": "What is the difference between front end and back end website development?"
+    },
+    {
+        "origin": "What's the dumbest thing you believed as a kid?",
+        "similar": "What was the dumbest thing you believed to be true as a child?"
+    },
+    {
+        "origin": "How do I lose weight in 1 months?",
+        "similar": "What should I do to lose weight in one month?"
+    },
+    {
+        "origin": "Why did you join Quora? What are some good reasons to join?",
+        "similar": "What are some reasons to join Quora?"
+    },
+    {
+        "origin": "Is Spotify available in India?",
+        "similar": "Is Spotify not available in India?"
+    },
+    {
+        "origin": "Can you offer me any advice on how to lose weight?",
+        "similar": "How can I lose 4kg weight?"
+    },
+    {
+        "origin": "Why does Quora keep deleting my answers which include a link?",
+        "similar": "Why does Quora delete my answers which include a link?"
+    },
+    {
+        "origin": "What are the cons of sweatshops?",
+        "similar": "What are the pros and cons of sweatshops?"
+    },
+    {
+        "origin": "How does modern Greek language differ from ancient Greek?",
+        "similar": "What is the difference between ancient and modern Greek?"
+    },
+    {
+        "origin": "What is biggest difference between Chinese and Western cultures?",
+        "similar": "What is the difference between Chinese and western culture?"
+    },
+    {
+        "origin": "How do we observe planets with radio telescopes?",
+        "similar": "Can we see planets with radio telescopes?"
+    },
+    {
+        "origin": "Why do Rottweiler/Boxer mixes bark at mirrors?",
+        "similar": "Why do German Boxer puppies bark at mirrors?"
+    },
+    {
+        "origin": "Will banning Rs.500 and Rs.1000 notes help to solve black money and corruption?",
+        "similar": "How would abolishing Rs. 500,1000 notes help in stopping the production of black money and curb corruption?"
+    },
+    {
+        "origin": "How do I overcome smartphone addiction?",
+        "similar": "How do I fight my phone addiction?"
+    },
+    {
+        "origin": "How do I get over someone?",
+        "similar": "How do I get over someone special to me?"
+    },
+    {
+        "origin": "Why is Achanakmar Wildlife Sanctuary so famous in Chhattisgarh?",
+        "similar": "Why Achanakmar Wildlife Sanctuary is so famous among tourists in Chhattisgarh?"
+    },
+    {
+        "origin": "Are we near World War 3?",
+        "similar": "What are the prophecies of world war 3 and will it actually happen?"
+    },
+    {
+        "origin": "What are the pros and cons of the German Shepherd dog?",
+        "similar": "What are the pros and cons of having a pet German Shepherd?"
+    },
+    {
+        "origin": "What were the major effects of the cambodia earthquake, and how do these effects compare to the Vallenar earthquake in 1922?",
+        "similar": "What were the major effects of the cambodia earthquake, and how do these effects compare to the Peru earthquake in 1687?"
+    },
+    {
+        "origin": "What are some of your favourite poems?",
+        "similar": "Which is your favourite poem and why?"
+    },
+    {
+        "origin": "What are the functions of an IAS officer?",
+        "similar": "What are the functions and job of an IAS officer?"
+    },
+    {
+        "origin": "Which are the best methods to learn a language?",
+        "similar": "What is the best way to learn any new foreign language?"
+    },
+    {
+        "origin": "How can you calculate your total annual income?",
+        "similar": "What is your total annual income? How is this calculated?"
+    },
+    {
+        "origin": "How did you teach your children to read?",
+        "similar": "How do you teach a 4 year old toddler to read?"
+    },
+    {
+        "origin": "Are Web developers also considered software developers?",
+        "similar": "Are Web Developers also considered to be software Developers?"
+    },
+    {
+        "origin": "Where does get mica used in buildings?",
+        "similar": "Where does mica used in building?"
+    },
+    {
+        "origin": "Find the equation of a circle which touches the coordinate axes and whose centre lies on a line x-2y=3 ?",
+        "similar": "Find the equation of a circle which touches the coordinate axes and whose centre lies on the line x-2y=3?"
+    },
+    {
+        "origin": "Who will win the 2016 presidential election?",
+        "similar": "Who will win the US election?"
+    },
+    {
+        "origin": "How does the concept of free will contradict the concept of time travel?",
+        "similar": "Does free will disprove time travel?"
+    },
+    {
+        "origin": "What was the best day of your life?",
+        "similar": "What was the best day of your life, and what happened?"
+    },
+    {
+        "origin": "Which is the best cosmetic brand in India?",
+        "similar": "Which is the best cosmetics brand in india?"
+    },
+    {
+        "origin": "Is it possible to have black hole inside a black hole?",
+        "similar": "Is it possible to have a black hole inside another?"
+    },
+    {
+        "origin": "Is it too late to say sorry?",
+        "similar": "Is it ever too late to apologize?"
+    },
+    {
+        "origin": "Which language is \"\"The Universal Language\"\"?",
+        "similar": "Which language is a universal language?"
+    },
+    {
+        "origin": "What is the best method to remove old stretch marks?",
+        "similar": "What's the best cream to remove or minimize old stretch marks?"
+    },
+    {
+        "origin": "What do you think about Modi government banning 500 & 1000 currency note from 9th November?",
+        "similar": "What do you think about decision by the Indian Government to demonetise 500 and 1000 rupees note?"
+    },
+    {
+        "origin": "Who will win upcoming USA election?",
+        "similar": "Who will win upcoming election of USA?"
+    },
+    {
+        "origin": "How do I learn python online?",
+        "similar": "How can I learn python online?"
+    },
+    {
+        "origin": "How do you fix a broken iPhone 4 external speaker?",
+        "similar": "How can you fix the speakers of an iPhone 4?"
+    },
+    {
+        "origin": "How can I immigrate to the US?",
+        "similar": "How can I go live/work in US?"
+    },
+    {
+        "origin": "Why doesn't food without table salt in it taste good?",
+        "similar": "How does adding salt to food add taste to it? "
+    },
+    {
+        "origin": "What would happen if every human on earth jumped at the same time?",
+        "similar": "Will earth break if all people on earth jump at the same time?"
+    },
+    {
+        "origin": "Which tech companies give out the best bonuses?",
+        "similar": "Which tech companies give out the best bonuses or equity?"
+    },
+    {
+        "origin": "If the universe starts shrinking, would the time go backwards or would it just be the same?",
+        "similar": "If one day the Universe starts to retract, would the time flow backwards?"
+    },
+    {
+        "origin": "Creative Commons: Where can I find good CC-licensed music?",
+        "similar": "What are the best sites to download Creative Commons music?"
+    },
+    {
+        "origin": "Which method is most effective to drive traffic to webpage? And why? (in 150-160 Words)",
+        "similar": "Which method is most effective for driving traffic to a webpage, and why (in 150-160 words)?"
+    },
+    {
+        "origin": "What does a dopamine reuptake inhibitor do? How is it used?",
+        "similar": "How do dopamine reuptake inhibitors work?"
+    },
+    {
+        "origin": "Is it appropriate for my kids to watch \"\"Pewdiepie\"\"?",
+        "similar": "Is it appropriate for kids to watch PewDiePie?"
+    },
+    {
+        "origin": "What are the most embarrassing moments in life?",
+        "similar": "What are the most embarassing moment in life?"
+    },
+    {
+        "origin": "Why is Saltwater Taffy candy imported in Hong Kong?",
+        "similar": "Why is Saltwater taffy candy imported in China?"
+    },
+    {
+        "origin": "Is Toronto a safe city?",
+        "similar": "Is Toronto a dangerous city?"
+    },
+    {
+        "origin": "How can we earn money online without investment?",
+        "similar": "How can I earn money on internet?"
+    },
+    {
+        "origin": "What are the major movie blogs?",
+        "similar": "Which are the most influential movie industry blogs?"
+    },
+    {
+        "origin": "How do 2-way speakers work?",
+        "similar": "What are two-way speakers? How do they work?"
+    },
+    {
+        "origin": "What is an easy way make money online?",
+        "similar": "How do you make money online?"
+    },
+    {
+        "origin": "What are the best MBA coaching institutes in Delhi?",
+        "similar": "Which is the best MBA coaching institute in Delhi?"
+    },
+    {
+        "origin": "In what ways is Hillary Clinton corrupt?",
+        "similar": "What hard evidence is there that supports the claims that Hillary is corrupt?"
+    },
+    {
+        "origin": "How can I make friends in middle school?",
+        "similar": "How do I make friends in middle school?"
+    },
+    {
+        "origin": "What some useful cmd commands in Windows?",
+        "similar": "What are some useful cmd commands for windows?"
+    },
+    {
+        "origin": "Can I lose 25 pounds in 3 months?",
+        "similar": "Is it possible to lose 30 pounds in 3 months? If so how?"
+    },
+    {
+        "origin": "Why did Quora add little icons to the home feed (October 2016)?",
+        "similar": "Why has Quora changed the feed layout to show the icon of the topics above the question (October 2016)?"
+    },
+    {
+        "origin": "How can one find a Mentor in life?",
+        "similar": "How can I get a mentor for Life?"
+    },
+    {
+        "origin": "What are some of the best or most effective self-help books on building self-esteem and confidence?",
+        "similar": "Which is the best book for building Self Esteem and Confidence?"
+    },
+    {
+        "origin": "How do we say \"\"thank you\"\" in your language?",
+        "similar": "How do you say thanks to other people in your country / in your local language?"
+    },
+    {
+        "origin": "Have you ever seen any ghost?",
+        "similar": "Have you ever seen or experienced a ghost in \"\"India\"\"?"
+    },
+    {
+        "origin": "Narendra Modi government's performance is good or bad?",
+        "similar": "Is Narendra Modi's government performance satisfactory to date?"
+    },
+    {
+        "origin": "What is the difference between an extrovert and an introvert?",
+        "similar": "What is the difference between being an introvert and being an extrovert?"
+    },
+    {
+        "origin": "What are some examples of companies with interesting business models?",
+        "similar": "What are some examples of business models?"
+    },
+    {
+        "origin": "Is it the right time to invest in the Indian stock market via mutual funds? I have 2 lacs.",
+        "similar": "Is this the right time to invest in mutual funds?"
+    },
+    {
+        "origin": "Which is best time to visit Kanyakumari?",
+        "similar": "Which is the best time to visit Kanyakumari with family?"
+    },
+    {
+        "origin": "How do I prepare for ecet?",
+        "similar": "How should I prepare for Ecet?"
+    },
+    {
+        "origin": "What are the best ways to retain the content of the non-fiction books that you read?",
+        "similar": "What is the best way to retain what l have read?"
+    },
+    {
+        "origin": "What is sociological imagination, and who developed this concept?",
+        "similar": "What is sociological thinking?"
+    },
+    {
+        "origin": "Should Hillary Clinton be in prison?",
+        "similar": "Question That Contains Assumptions: Why isn't Hillary Clinton in prison?"
+    },
+    {
+        "origin": "How do I concentrate better in my studies?",
+        "similar": "How do I concentrate in study?"
+    },
+    {
+        "origin": "Why can't we produce oxygen like trees from CO2 and reduce global warming?",
+        "similar": "Why cant we produce oxygen like trees and reduce global warming?"
+    },
+    {
+        "origin": "What's your favorite TV series?",
+        "similar": "Which is your favorite TV series? And why?"
+    },
+    {
+        "origin": "What is the best way to get funding for a startup?",
+        "similar": "How can I get funding for my startups?"
+    },
+    {
+        "origin": "How can you get rid of stretch marks created by losing weight?",
+        "similar": "How can you get rid of stretch marks by losing weight?"
+    },
+    {
+        "origin": "How is linear algebra applied in computer science?",
+        "similar": "How important is linear algebra in computer science?"
+    },
+    {
+        "origin": "How do you cook frozen tilapia fillets?",
+        "similar": "How can you cook frozen tilapia?"
+    },
+    {
+        "origin": "Do aliens even exist?",
+        "similar": "Are UFO's real? Do aliens exist?"
+    },
+    {
+        "origin": "Where can I get best assistance in Sydney for lighting repairs, installation & design?",
+        "similar": "Where can I get very assistance for lighting design and installation in Sydney?"
+    },
+    {
+        "origin": "What are some good books one should read in their 20's?",
+        "similar": "What are the best books one should read in their 20's?"
+    },
+    {
+        "origin": "What time is good for gym workout? Morning or evening?",
+        "similar": "Is it better to hit the gym in the morning or evening?"
+    },
+    {
+        "origin": "Why did Mulayam Singh Yadav sack his son Akhilesh Yadav from his party Samajwadi Party?",
+        "similar": "What is motive of Mulayam Singh Yadav behind expelling Akhilesh Yadav from Samajwadi party?"
+    },
+    {
+        "origin": "What happen when we die?",
+        "similar": "What happens when you die? (No religion)"
+    },
+    {
+        "origin": "How do porn stars get paid?",
+        "similar": "How much porn actress are paid?"
+    },
+    {
+        "origin": "Can I see my video viewers on Instagram?",
+        "similar": "How can I see who viewed my video on Instagram but didn't like my video?"
+    },
+    {
+        "origin": "Will you marry a non-virgin girl?",
+        "similar": "Will you marry non virgin girl?"
+    },
+    {
+        "origin": "Is it possible to have a dream in a dream?",
+        "similar": "Is it possible to dream in a dream?"
+    },
+    {
+        "origin": "How does it feel when the teacher asks one to leave the class ?",
+        "similar": "How it feels when teacher ask to leave the class (in fact get out)?"
+    },
+    {
+        "origin": "Is it difficult for a foreigner to use chopsticks?",
+        "similar": "Is it difficult for foreigners to use Chinese chopsticks?"
+    },
+    {
+        "origin": "When did you first think you were gay?",
+        "similar": "When did you first realize that you were gay?"
+    },
+    {
+        "origin": "How can I write a private message to one of the users of Quora?",
+        "similar": "How do you send a private message on Quora?"
+    },
+    {
+        "origin": "Is it possible to get over depression without medicine or therapy?",
+        "similar": "How do I overcome depression without professional help?"
+    },
+    {
+        "origin": "How do I lose 30 pounds?",
+        "similar": "How do I lose 15 kilos?"
+    },
+    {
+        "origin": "How can I expand my IQ?",
+        "similar": "How do I increase IQ?"
+    },
+    {
+        "origin": "Did you know that even Werewolves have Sensory Overload?",
+        "similar": "Did you know that Werewolves have Sensory Overload?"
+    },
+    {
+        "origin": "Which was the best Bollywood movie of 2016 so far?",
+        "similar": "Which is your favorite bollywood movie in 2016?"
+    },
+    {
+        "origin": "Which is the best API for generating term document matrix in Java?",
+        "similar": "Which is the best API in Java for generating term document matrix?"
+    },
+    {
+        "origin": "What are some reasons caffeine might make you tired?",
+        "similar": "Why does caffeine make you tired if it is a stimulant?"
+    },
+    {
+        "origin": "How can I learn how to play violin?",
+        "similar": "Which is the best way to learn to play the violin?"
+    },
+    {
+        "origin": "Can I lose 25 pounds in 3 months?",
+        "similar": "How can I lose 30 pounds in three months?"
+    },
+    {
+        "origin": "What is the best way to commit suicide in India?",
+        "similar": "What is the best way for me to kill myself?"
+    },
+    {
+        "origin": "If I take Amphetamines drugs prescribed by a doctor for my ADHD will that cause brain damage after a while? Or will that happen, only if I abuse it?",
+        "similar": "If I take Amphetamines drugs prescribed by a doctor for my ADHD will that cause brain damage after a while? or will that happen only if I abuse it?"
+    },
+    {
+        "origin": "How do I get rid off from porn addiction?",
+        "similar": "Why can't I beat my porn addiction?"
+    },
+    {
+        "origin": "What's the difference between the iPhone 6 and the iPhone 6s?",
+        "similar": "What is the main difference between iPhone 6 and 6s?"
+    },
+    {
+        "origin": "How one can write answers anonymously on Quora?",
+        "similar": "How do I write anonymous answers in Quora?"
+    },
+    {
+        "origin": "Can I see who viewed my videos on Instagram?",
+        "similar": "Can you see who views your videos in Instagram?"
+    },
+    {
+        "origin": "Who's your favourite anime character?",
+        "similar": "What is your favourite anime character?"
+    },
+    {
+        "origin": "Why did Trump win the election?",
+        "similar": "Why did Donald Trump win the election?"
+    },
+    {
+        "origin": "What will be the best SEO strategies in 2017?",
+        "similar": "What is the best SEO strategies in 2017?"
+    },
+    {
+        "origin": "How will introduction of new INR 500,1000,2000 in place of old Rs 500 & 1000 curb future black money accumulation by corrupt politician?",
+        "similar": "How would demonetizing 500 and 1000 rupee notes and introducing new 2000 rupee notes help curb black money and corruption?"
+    },
+    {
+        "origin": "Daniel Ek: When is Spotify coming to india?",
+        "similar": "Why hasn't Daniel Ek brought Spotify to India?"
+    },
+    {
+        "origin": "What charges require a grand jury to bring indictment?",
+        "similar": "What does being indicted by a grand jury mean?"
+    },
+    {
+        "origin": "What is the best gift you are ever received?",
+        "similar": "What is the best physical gift you've ever received?"
+    },
+    {
+        "origin": "Is there really a cure for all cancer?",
+        "similar": "Does the medical profession know the cure to cancer?"
+    },
+    {
+        "origin": "What is the EM drive? How does it work?",
+        "similar": "How does NASA's EM drive work?"
+    },
+    {
+        "origin": "Is creatine a safe supplement?",
+        "similar": "Is creatine safe to use?"
+    },
+    {
+        "origin": "What are some additional important courses to do for a mechanical engineer?",
+        "similar": "What are the best courses for mechanical engineering?"
+    },
+    {
+        "origin": "Is there no life on other planets?",
+        "similar": "Is it possible that there is life in other planets?"
+    },
+    {
+        "origin": "As a student how can you be restorer?",
+        "similar": "As a student how can you be a restorer?"
+    },
+    {
+        "origin": "How can I learn how to play the piano?",
+        "similar": "Is there a way I could learn to play the piano?"
+    },
+    {
+        "origin": "What posting will I get if I clear the SSC exams?",
+        "similar": "What are the posts we get if we clear the SSC exam?"
+    },
+    {
+        "origin": "Does it hurt to have sex for the first time? If so, why?",
+        "similar": "Does first time sex pains a lot for a girl?"
+    },
+    {
+        "origin": "How do I get refund of advance token money paid against resale property deal?",
+        "similar": "How do I get refund of advance token money paid against resale property deal ?"
+    },
+    {
+        "origin": "What are the best horror movies on Netflix right now?",
+        "similar": "What are the best Netflix and Chill horror movies?"
+    },
+    {
+        "origin": "Who will win the 2016 presidential election?",
+        "similar": "Who is most likely to win the U.S. presidential election and why?"
+    },
+    {
+        "origin": "Which video call app is good?",
+        "similar": "Which is the best video call app?"
+    },
+    {
+        "origin": "What qualities make for a good cup of coffee?",
+        "similar": "What makes a perfect cup of coffee?"
+    },
+    {
+        "origin": "Which places should I visit in Andaman and Nicobar island?",
+        "similar": "What are some must visit places in the Andaman and Nicobar Islands?"
+    },
+    {
+        "origin": "How can we protect the environment?",
+        "similar": "Why should we all protect the environment? How can we protect it?"
+    },
+    {
+        "origin": "Should india remove its embassy from Nepal?",
+        "similar": "Should india immediately close its embassy and call back all indians from Nepal?"
+    },
+    {
+        "origin": "Can I see who viewed my profile on WhatsApp?",
+        "similar": "Who visited my profile on whatsapp?"
+    },
+    {
+        "origin": "What is the easiest and painless way to commit suicide?",
+        "similar": "What\u2019s the easiest most painless way to die?"
+    },
+    {
+        "origin": "How do I repair a cracked Apple iPad screen?",
+        "similar": "How do I repair a broken Apple iPad screen?"
+    },
+    {
+        "origin": "Is there life on other planets? Are there recent studies that support your answer?",
+        "similar": "Is there life on other planets? What is the latest discoveries/evidence to support or debunk the idea?"
+    },
+    {
+        "origin": "What if I don\u2019t join Accenture after accepting offer letter?",
+        "similar": "Can I reject offer letter of Accenture after accepting?"
+    },
+    {
+        "origin": "Which is better for me: whey protein or mass gainer?",
+        "similar": "Should I take a mass gainer or whey protein?"
+    },
+    {
+        "origin": "What measures are taken by pornstars to ensure they well not get pregnant?",
+        "similar": "What kind of contraceptive measures do female pornstars take in order to avoid getting pregnant?"
+    },
+    {
+        "origin": "What is the best book for gate preparation?",
+        "similar": "What are the best books for gate for mechanical engineering?"
+    },
+    {
+        "origin": "Is it possible to die from too much coffee?",
+        "similar": "Has anyone died from drinking too much coffee?"
+    },
+    {
+        "origin": "How do I not feel discouraged that there are so many people better than me in several ways?",
+        "similar": "How can I survive with the truth that there are so many people better than me?"
+    },
+    {
+        "origin": "Is there any chance to increase height in between 20-25 years of age?",
+        "similar": "Is there any chance of gaining height naturally between the age of 25-30? I would appreciate any personal experiences."
+    },
+    {
+        "origin": "What's the difference between nite and night?",
+        "similar": "What's the difference between night and nite?"
+    },
+    {
+        "origin": "What are some of the funniest names ever heard?",
+        "similar": "What is the funniest name you have ever heard?"
+    },
+    {
+        "origin": "What was it like to write for Seinfeld?",
+        "similar": "What was it like to write for Seinfeld (TV Series)?"
+    },
+    {
+        "origin": "How are computer games made?",
+        "similar": "How are computer games developed?"
+    },
+    {
+        "origin": "what would happen if it rotates in the opposite direction?",
+        "similar": "What would happen to the Earth if the sun rotated in the opposite direction?"
+    },
+    {
+        "origin": "How can I gain thousands of Twitter followers?",
+        "similar": "How do you find twitter followers?"
+    },
+    {
+        "origin": "Why is Saltwater taffy candy imported in Switzerland?",
+        "similar": "Why is Saltwater Taffy candy imported in Mexico?"
+    },
+    {
+        "origin": "How can I delete my Quora account in one minute?",
+        "similar": "Can\u2019t delete my Quora account, what should I do?"
+    },
+    {
+        "origin": "Why are people on Quora so obsessed by IQ and intelligence?",
+        "similar": "Why are so many people on Quora obsessed with intelligence?"
+    },
+    {
+        "origin": "Will there really be any war between India and Pakistan over the Uri attack? What will be its effects?",
+        "similar": "What are the chances of war between India and Pakistan and its effects on India's economy?"
+    },
+    {
+        "origin": "If everyone over 18 died, what would happen?",
+        "similar": "Everyone over the age of 18 suddenly dies. Can our species survive?"
+    },
+    {
+        "origin": "What is salary of IBPS PO?",
+        "similar": "What is the salary of IBPS PO in hand?"
+    },
+    {
+        "origin": "Why is manaphy whining?",
+        "similar": "Why is Manaphy whiny?"
+    },
+    {
+        "origin": "Will there always be web hosting that will support php?",
+        "similar": "Will there always be web host providers that support php?"
+    },
+    {
+        "origin": "How come there are so many stupid questions on Quora?",
+        "similar": "Why some people post stupid & dumb question on Quora?"
+    },
+    {
+        "origin": "What should anyone do to increase their presence of mind?",
+        "similar": "How should one develop good presence of mind?"
+    },
+    {
+        "origin": "How do I earn from Quora?",
+        "similar": "How can I make money from Quora?"
+    },
+    {
+        "origin": "How can I make High quality video with small file size?",
+        "similar": "How do you save high quality videos in small files?"
+    },
+    {
+        "origin": "What is a CPU's main function and use?",
+        "similar": "What is the main function of a CPU?"
+    },
+    {
+        "origin": "Which are the best fiction books to be read?",
+        "similar": "What are some good fictional books to read?"
+    },
+    {
+        "origin": "How do I stop feeling guilty for something I did a while ago?",
+        "similar": "How should I stop feeling guilty?"
+    },
+    {
+        "origin": "How can I trim my cat's mustache?",
+        "similar": "How can you trim a cat's mustache?"
+    },
+    {
+        "origin": "Who is your favorite Star Trek character and why?",
+        "similar": "Who is your favorite character on Star Trek TV series? Why?"
+    },
+    {
+        "origin": "Why do Quorans ask simple factual questions that can be answered with a single search on Google?",
+        "similar": "Why do people ask Quora questions which can be answered easily by Google?"
+    },
+    {
+        "origin": "How many scientists believe in Evolution?",
+        "similar": "Percentage of scientists who believe in evolution?"
+    },
+    {
+        "origin": "Has anyone used sendmoney24.com to transfer money before?",
+        "similar": "Has anyone used sendmoney24.com to transfer money?"
+    },
+    {
+        "origin": "What software do people at Pixar use for design and animation?",
+        "similar": "What software does Pixar use besides RenderMan?"
+    },
+    {
+        "origin": "I don't know anything about coding. Where should I start?",
+        "similar": "I don't know anything about programming and coding what should I do to start it?"
+    },
+    {
+        "origin": "How do I concentrate better on my studies?",
+        "similar": "How can I concentrate in my daily studies?"
+    },
+    {
+        "origin": "What are some of the best metal songs?",
+        "similar": "What are the top five best metal songs you have heard?"
+    },
+    {
+        "origin": "Can I recover my email if I forgot the password?",
+        "similar": "What should I do if I forgot my email password?"
+    },
+    {
+        "origin": "What is the best laptop in 50000 in India?",
+        "similar": "Which is the best laptop in range of 40000 to 50000?"
+    },
+    {
+        "origin": "What is the most \"\"illegal\"\" thing you've done and gotten away with?",
+        "similar": "What is the most illegal thing you have done and got away with?"
+    },
+    {
+        "origin": "What do you think about Modi government banning 500 & 1000 currency note from 9th November?",
+        "similar": "What do you think about Modi's new policy on the ban of Rs 500 and Rs 1000 notes?"
+    },
+    {
+        "origin": "Can I learn martial arts on my own?",
+        "similar": "Is self training of martial arts possible?"
+    },
+    {
+        "origin": "How do I find angel investors?",
+        "similar": "Where can I find and pitch angel investors?"
+    },
+    {
+        "origin": "Why should one celebrate birthdays?",
+        "similar": "Why we celebrate birthdays?"
+    },
+    {
+        "origin": "Why is sex before marriage a sin?",
+        "similar": "Is it a sin to have sex before marriage?"
+    },
+    {
+        "origin": "What is the Sahara, and how do the average temperatures there compare to the ones in the Chihuahuan Desert?",
+        "similar": "What is the Sahara, and how do the average temperatures there compare to the ones in the Atacama Desert?"
+    },
+    {
+        "origin": "What is the best movie of all time? (In your opinion)",
+        "similar": "What is the single greatest movie of all time?"
+    },
+    {
+        "origin": "Why do people ask questions on Quora that are easily to find answers too on Google?",
+        "similar": "Why do so many people ask things on Quora that they could just as easily Google?"
+    },
+    {
+        "origin": "What are the best arguments against suicide for a person that feels there is no hope?",
+        "similar": "What are the arguments against suicide?"
+    },
+    {
+        "origin": "Can I earn money on Quora?",
+        "similar": "Is it possible to make money as a user on Quora?"
+    },
+    {
+        "origin": "Is there a working emulator for nintendo 2ds?",
+        "similar": "Is there a working Nintendo 3DS emulator for PC or Android?"
+    },
+    {
+        "origin": "What are your new year resolutions\u20192017?",
+        "similar": "What are some meaningful new year resolutions for 2017?"
+    },
+    {
+        "origin": "Has there ever been a guy who cums glass?",
+        "similar": "No seriously, has there been a guy who cums glass?"
+    },
+    {
+        "origin": "What is light made up of?",
+        "similar": "What is light made out of?"
+    },
+    {
+        "origin": "How similar are Philippine President Rodrigo Duterte and U.S. presidential candidate Donald Trump?",
+        "similar": "Why is the new Filipino president Rodrigo Duterte being referred to as their Donald Trump?"
+    },
+    {
+        "origin": "Which are the best classified websites?",
+        "similar": "What are the top classified site?"
+    },
+    {
+        "origin": "Who are the best tattoo artists in Bangalore?",
+        "similar": "Where can we get the best tattoo artist in Bangalore?"
+    },
+    {
+        "origin": "Why are you looking for a new opportunity?",
+        "similar": "Why are you looking at new oppurtunity?"
+    },
+    {
+        "origin": "Is astrology true? Should we believe it or not?",
+        "similar": "Could astrology de-facto be true?"
+    },
+    {
+        "origin": "How can I withdraw money from neteller as I got some real money in the account?",
+        "similar": "What is the best way to withdraw money from neteller?"
+    },
+    {
+        "origin": "What is the Sahara, and how do the average temperatures there compare to the ones in the Taklamakan Desert?",
+        "similar": "What is the Sahara, and how do the average temperatures there compare to the ones in the Karakum Desert?"
+    },
+    {
+        "origin": "Should people over 95 not be allowed to vote?",
+        "similar": "Should people over 90 not be allowed to vote?"
+    },
+    {
+        "origin": "How is B. Tech Biotechnology at SRM University?",
+        "similar": "How is the culture in biotechnology department in SRM university?"
+    },
+    {
+        "origin": "How do I remove dandruff permanently?",
+        "similar": "How do I remove dandruff safely and permanently?"
+    },
+    {
+        "origin": "What steps can I take to improve my writing skills?",
+        "similar": "How could I improve my writing skill?"
+    },
+    {
+        "origin": "Are there people who had successful long distance relationships? Can you tell me about your successful experience with long distance relationship?",
+        "similar": "Can you help me with tips for a successful long distance relationship?"
+    },
+    {
+        "origin": "What was the significance of the battle of Somme, and how did this battle compare and contrast to the Battle of Hong Kong?",
+        "similar": "What was the significance of the battle of Somme, and how did this battle compare and contrast to the Battle of Yalu River?"
+    },
+    {
+        "origin": "What are the specialities of this new 2000 rs note?",
+        "similar": "What are the security features of a new Rs. 500 and Rs. 2000 notes?"
+    },
+    {
+        "origin": "How do I reduce my weight?",
+        "similar": "What is the easiest way to loose weight?"
+    },
+    {
+        "origin": "What are the best success motivation books?",
+        "similar": "What is the best motivation book?"
+    },
+    {
+        "origin": "Did Hitler personally kill anyone?",
+        "similar": "Did Hitler ever kill anyone with his own two hands?"
+    },
+    {
+        "origin": "I want to improve my English?",
+        "similar": "How can I become good at English?"
+    },
+    {
+        "origin": "Why do most people after war have PTSD?",
+        "similar": "Why do people get PTSD?"
+    },
+    {
+        "origin": "How can I build traffic for my website?",
+        "similar": "How do I get more traffic on my website?"
+    },
+    {
+        "origin": "How come traffic from Quora comes up as \"\"direct / none\"\" in my Google Analytics reports?",
+        "similar": "Why do clicks from Quora come up as direct traffic in my Google Analytics reports?"
+    },
+    {
+        "origin": "What is the easiest and painless way to commit suicide?",
+        "similar": "What is an easy way to commit suicide?"
+    },
+    {
+        "origin": "What are the safety precautions on handling shotguns proposed by the NRA in Alaska?",
+        "similar": "What are the safety precautions on handling shotguns proposed by the NRA in North Dakota?"
+    },
+    {
+        "origin": "Do you believe in an afterlife? If so, why?",
+        "similar": "Do you believe in afterlife?"
+    },
+    {
+        "origin": "Why are there so many anonymous questions on Quora?",
+        "similar": "Why do so many people add questions anonymously?"
+    },
+    {
+        "origin": "Are REITS a good long-term investment and why?",
+        "similar": "Are REITs a good investment?"
+    },
+    {
+        "origin": "Why do people say \"\"God bless you\"\"?",
+        "similar": "Why do people say god bless you when you sneeze?"
+    },
+    {
+        "origin": "What does an obsession feel like?",
+        "similar": "What does obsession feel like?"
+    },
+    {
+        "origin": "Is the traditional VC model broken?",
+        "similar": "Is VC model broken?"
+    },
+    {
+        "origin": "Is there any human that can fly?",
+        "similar": "How can humans fly?"
+    },
+    {
+        "origin": "What makes the GoPro so popular and versatile when there are thousands of other camera models?",
+        "similar": "What is so different about GoPro Camera from other cameras that can take videos?"
+    },
+    {
+        "origin": "What is the difference between PHP and Node.js?",
+        "similar": "What is the Difference between Node.js and PHP?"
+    },
+    {
+        "origin": "Are business cards effective, why or why not?",
+        "similar": "How are business cards effective?"
+    },
+    {
+        "origin": "I wanna start preparing for ias exam, how should I proceed?",
+        "similar": "How do I start preparing for IAS prelims?"
+    },
+    {
+        "origin": "How do you determine the mass number of an isotope?",
+        "similar": "How do you find the mass number of an isotope?"
+    },
+    {
+        "origin": "What should you check before purchase domain and hosting?",
+        "similar": "What should I check before purchasing domain and hosting?"
+    },
+    {
+        "origin": "Where can I get best flavors, designs and decorations for cupcakes at Gold Coast?",
+        "similar": "Where can I get highest quality, tastiest cupcakes across the Gold Coast?"
+    },
+    {
+        "origin": "What is the worst thing ever to happen to you?",
+        "similar": "What's the worst thing that's ever happened to you?"
+    },
+    {
+        "origin": "What are the top books every writer should read (any genre)?",
+        "similar": "What are the books that every writer must read?"
+    },
+    {
+        "origin": "Is reservation necessary in jobs and other educational competitive exams in India?",
+        "similar": "Reservation is necessary or not?"
+    },
+    {
+        "origin": "Is NIIT Delhi good for a digital marketing course?",
+        "similar": "Digital Marketing colleges in India?"
+    },
+    {
+        "origin": "Which are the best earphones to buy under Rs.200?",
+        "similar": "Which Is Best Earpiece under 200 rs?"
+    },
+    {
+        "origin": "How do I get an internship at Google india?",
+        "similar": "How do I bag internship at Google India?"
+    },
+    {
+        "origin": "What were the major effects of the cambodia earthquake, and how do these effects compare to the Valparaiso earthquake in 1822?",
+        "similar": "What were the major effects of the cambodia earthquake, and how do these effects compare to the Mexico earthquake in 1787?"
+    },
+    {
+        "origin": "Why are flags on US combat uniforms reversed?",
+        "similar": "Why do combat soldiers have American flags on their uniforms sewn on backwards?"
+    },
+    {
+        "origin": "Did the universe have a beginning? And will it have an end?",
+        "similar": "Does universe has a begining and an ending?"
+    },
+    {
+        "origin": "Why is there separate emigration/immigration counter on Indian airports? Does every airport around the world has it?",
+        "similar": "Why are there separate emigration/immigration counters for diplomats/officials in Indian airports? Does every airport around the world has it?"
+    },
+    {
+        "origin": "Was Lal Bahadur Shastri poisoned in Tashkent,Uzbekistan,U.S.S.R?",
+        "similar": "Who killed Lal Bahadur Shatri?"
+    },
+    {
+        "origin": "Are we heading toward World War 3?",
+        "similar": "Is a third World War imminent?"
+    },
+    {
+        "origin": "What are the ideal growth stocks to invest in right now?",
+        "similar": "What are the best stocks to invest for long term right now?"
+    },
+    {
+        "origin": "Does everything happen for a reason?",
+        "similar": "Everything happens for a reason? Why do people believe that to be true?"
+    },
+    {
+        "origin": "What is the best bicycle to buy in the range of 10k?",
+        "similar": "Which is the best bike in in dia to buy in INR 10k?"
+    },
+    {
+        "origin": "What are some mind blowing facts about the Indian Air Force?",
+        "similar": "What are some mind-blowing facts about Indian air-force?"
+    },
+    {
+        "origin": "Where and how did surrealism start? Why did it start?",
+        "similar": "When did surrealism start?"
+    },
+    {
+        "origin": "What is the hierarchy at McKinsey and Company?",
+        "similar": "What is the hierarchy at McKinsey & Company?"
+    },
+    {
+        "origin": "How do I learn accounting on my own?",
+        "similar": "How should I learn accountancy? Any tips"
+    },
+    {
+        "origin": "What I should do to manipulate others?",
+        "similar": "What is the best way to manipulate others?"
+    },
+    {
+        "origin": "How do I escape from depression without going to therapists?",
+        "similar": "How is depression cured without a therapist?"
+    },
+    {
+        "origin": "How do I start conversation with a girl at my workspace?",
+        "similar": "How do I start a conversation with girl?"
+    },
+    {
+        "origin": "Why are there no ISIS attacks on Israel?",
+        "similar": "Why isn't ISIS attacking Israel?"
+    },
+    {
+        "origin": "Can neutrinos travel faster than the speed of light?",
+        "similar": "Is the Neutrino faster than the light?"
+    },
+    {
+        "origin": "Why did the US attack Iraq?",
+        "similar": "Why did the USA attack & destroy Iraq?"
+    },
+    {
+        "origin": "What is the last random act of kindness you did?",
+        "similar": "What random acts of kindness have been done to you or by you?"
+    },
+    {
+        "origin": "Is Donald trump intelligent?",
+        "similar": "How smart is Donald Trump?"
+    },
+    {
+        "origin": "What is exact reason for the conflict between Israel and Palestine?",
+        "similar": "What is the conflict between Israel and Palestine?"
+    },
+    {
+        "origin": "Which are the great examples of presence of mind?",
+        "similar": "What are some best examples of Presence of mind?"
+    },
+    {
+        "origin": "What are some of the best books to prepare for ntse?",
+        "similar": "How should I prepare for ntse?"
+    },
+    {
+        "origin": "How can one stop masturbating for good?",
+        "similar": "How can I stop masturbations?"
+    },
+    {
+        "origin": "Where can I learn C language online with nice user interface?",
+        "similar": "Where can I find an online course to learn C language?"
+    },
+    {
+        "origin": "Does McDonald's have a secret menu?",
+        "similar": "Is the McDonald's secret menu real?"
+    },
+    {
+        "origin": "What is the best way to deal with the boss?",
+        "similar": "What is the best way to deal with a boss?"
+    },
+    {
+        "origin": "What should I do if my dog tried to bite me?",
+        "similar": "What should I do if my dog tries to bite me?"
+    },
+    {
+        "origin": "Can white hair turn into black hair?",
+        "similar": "Can white hair turn into black?"
+    },
+    {
+        "origin": "How should I start my preparation for the IAS exam?",
+        "similar": "How do I start preparation for IAS exam?"
+    },
+    {
+        "origin": "What is the difference between the word, \"\"grey\"\" and \"\"gray\"\"?",
+        "similar": "Do you spell out the color as \"\"grey\"\" or \"\"gray\"\"?"
+    },
+    {
+        "origin": "What is the name of a good web design company in Delhi?",
+        "similar": "Which are the best web design companies in Delhi?"
+    },
+    {
+        "origin": "How do I retrieve my IRCTC username and password, without having to confirm my email?",
+        "similar": "How do I retrieve my IRCTC username and password without having to confirm my email?"
+    },
+    {
+        "origin": "What is the difference between a connotation and a denotation?",
+        "similar": "What is the difference between denotation and connotation?"
+    },
+    {
+        "origin": "What are the possible implications of Demonetization of 500 and 1000 rupee notes?",
+        "similar": "What do you think of the decision by the Indian government to demonetize 500 and 1000 rupee notes?"
+    },
+    {
+        "origin": "Why do we feel jealous when our loved ones be with other person why are we possessive of them?",
+        "similar": "Why do we feel jealous of our loved ones?"
+    },
+    {
+        "origin": "What are some of the best places to visit in Kerala in a span of 5 days?",
+        "similar": "What are the best places to visit in Kerala?"
+    },
+    {
+        "origin": "What are the craziest things you have ever done on your trips?",
+        "similar": "What's the craziest thing you've ever done on vacation?"
+    },
+    {
+        "origin": "How can I stop procrastination?",
+        "similar": "How do I stop procrastinating and wasting time?"
+    },
+    {
+        "origin": "What is the best porn site on the Internet? Why?",
+        "similar": "Which porn site is the best?"
+    },
+    {
+        "origin": "Which are the best books on self help and human psychology?",
+        "similar": "What are the best books to learn about human behavior?"
+    },
+    {
+        "origin": "Can a state court overrule a decision by the federal court?",
+        "similar": "Can a state court overrule a decision made by the federal court?"
+    },
+    {
+        "origin": "Who are conspiracy theorists?",
+        "similar": "Who is the best conspiracy theorist?"
+    },
+    {
+        "origin": "What is the main reason for headache?",
+        "similar": "What is the reason behind headaches?"
+    },
+    {
+        "origin": "How do I get rid of a pimple and its dark spot?",
+        "similar": "How do I get rid of pimples and dark spots permanently?"
+    },
+    {
+        "origin": "How do you find purpose in life?",
+        "similar": "How do you find your passion and purpose in life?"
+    },
+    {
+        "origin": "Why do most people become sad when it rains?",
+        "similar": "Why do I get sad when it rains?"
+    },
+    {
+        "origin": "Do gemstones or Rashi stones really work?",
+        "similar": "Do gemstones really work?"
+    },
+    {
+        "origin": "Are/were mermaids/mermen real?",
+        "similar": "Are maremaids real?"
+    },
+    {
+        "origin": "What are the embarrassing moment of your life?",
+        "similar": "What is the best embarrassing moment of your life?"
+    },
+    {
+        "origin": "What are benefits of rooting Android phone?",
+        "similar": "What are the benefits of rooting an Android device?"
+    },
+    {
+        "origin": "What was the scariest moment ever, in your life?",
+        "similar": "Which is the scariest moment of your life?"
+    },
+    {
+        "origin": "What steps should I take to become a good game designer?",
+        "similar": "What steps should I take to become a game designer?"
+    },
+    {
+        "origin": "How do I lose weight without stopping?",
+        "similar": "How do I lose my weight from 58 to 50 kgs?"
+    },
+    {
+        "origin": "Which are some of your favourite TV series?",
+        "similar": "Which is your favourite TV series and why is that so?"
+    },
+    {
+        "origin": "Why does India have huge population?",
+        "similar": "How did India end with such a huge population?"
+    },
+    {
+        "origin": "How do I get good marks in exam?",
+        "similar": "How can I get good marks on my exam?"
+    },
+    {
+        "origin": "Is it easier to push or pull?",
+        "similar": "It is easier to pull then to push why?"
+    },
+    {
+        "origin": "What does it mean men say \"\"need to take some time\"\" in a relationship?",
+        "similar": "What does it mean when a guy says \"\"need some time\"\" in a relationship?"
+    },
+    {
+        "origin": "What is Godrej Emerald thane?",
+        "similar": "What is Godrej Emerald Thane Mumbai?"
+    },
+    {
+        "origin": "Can receiving end current be greater than sending end current in medium transmission lines?",
+        "similar": "Can the sending end current be smaller than receiving end current in case of inductive load?"
+    },
+    {
+        "origin": "Is Crimea part of Russia now?",
+        "similar": "Is Crimea a part of Russia as of 2016?"
+    },
+    {
+        "origin": "How can I learn English from the beginning?",
+        "similar": "How do I learn English?"
+    },
+    {
+        "origin": "Are vacuum fluctuations an energy in a vacuum? Are these virtual particles? How do we know there is this energy if they didn't exist? Do they really exist?",
+        "similar": "Are vacuum fluctuations energy in vacuum? Are these virtual particles? How do we know there's energy in vacuum if they didn't exist? Do they exist?"
+    },
+    {
+        "origin": "How do you make easy money online?",
+        "similar": "How can i make money online easily?"
+    },
+    {
+        "origin": "What is your favourite historical movie?",
+        "similar": "What is your favorite historical movie?"
+    },
+    {
+        "origin": "I want to write a book - where should I start?",
+        "similar": "I want to write a book. How should I start?"
+    },
+    {
+        "origin": "Can earth survive?",
+        "similar": "Will earth survive?"
+    },
+    {
+        "origin": "Is Narendra Modi Donald Trump of India?",
+        "similar": "Is Donald Trump equivalent to Narendra Modi of America?"
+    },
+    {
+        "origin": "Why do people use Quora instead of Google to find answers to questions?",
+        "similar": "Why do people waste time waiting for answers on Quora rather than Google a question and get an instant answer?"
+    },
+    {
+        "origin": "How can I contact Jay Carney?",
+        "similar": "What are the best ways to contact Jay Carney?"
+    },
+    {
+        "origin": "What is the funniest joke you've ever heard or read?",
+        "similar": "What are some of funniest jokes that you have ever heard?"
+    },
+    {
+        "origin": "Which reference books are best to crack IIT chemistry?",
+        "similar": "Which reference books is the best for chemistry for IIT exams?"
+    },
+    {
+        "origin": "What are some good ideas to make a YouTube video about?",
+        "similar": "What are some good ideas for making YouTube videos?"
+    },
+    {
+        "origin": "What is the Sahara, and how do the average temperatures there compare to the ones in the Kalahari Desert?",
+        "similar": "What is the Sahara, and how do the average temperatures there compare to the ones in the Dasht-e Kavir?"
+    },
+    {
+        "origin": "Are the wwe fights scripted and fake?",
+        "similar": "Are WWE fights real or pre planned?"
+    },
+    {
+        "origin": "Should I buy the IPhone 6s or Samsung Galaxy s7?",
+        "similar": "Which one is better: Samsung Galaxy s7 edge or iPhone 6s?"
+    },
+    {
+        "origin": "What is the best spell in Harry Potter?",
+        "similar": "What are the best spells used in Harry Potter?"
+    },
+    {
+        "origin": "What are the best laptops around 50k?",
+        "similar": "What are the best laptops under 50K in India presently?"
+    },
+    {
+        "origin": "What is the difference between python coding and scripting?",
+        "similar": "What is the difference between Python scripting and object-oriented Python sevelopment?"
+    },
+    {
+        "origin": "Why does discrimination exist?",
+        "similar": "Why does discrimination happen?"
+    },
+    {
+        "origin": "How can I increase the traffic to a website?",
+        "similar": "What is the best way to increase traffic for a new blog?"
+    },
+    {
+        "origin": "What are some mind-blowing Car tools that exist that most people don't know about?",
+        "similar": "What are the best new Car technology that most people don't know about?"
+    },
+    {
+        "origin": "How can I find out if my wife is cheating on me?",
+        "similar": "How do I find out my wife is cheating?"
+    },
+    {
+        "origin": "Why is that the news channels broadcast advertisements all at the same time?",
+        "similar": "Why do all Hindi news channel show ads at the same time?"
+    },
+    {
+        "origin": "Who is the next Michael Jackson?",
+        "similar": "Who is going to be the next Michael Jackson?"
+    },
+    {
+        "origin": "What are the applications of surface area in real life?",
+        "similar": "How is the lateral surface area of cube and cuboid determined?"
+    },
+    {
+        "origin": "How do I find the PUK code my LG TacFone?",
+        "similar": "How can I get the PUK code for my LG mobile?"
+    },
+    {
+        "origin": "How will the PM of India bring the black money from Swiss bank accounts?",
+        "similar": "How can the Indian Govt. bring black money from Swiss banks?"
+    },
+    {
+        "origin": "Why is ISRO very successful?",
+        "similar": "Why is ISRO the most successful?"
+    },
+    {
+        "origin": "Which is the best field in engineering in future?",
+        "similar": "What is the best field of engineering for the future?"
+    },
+    {
+        "origin": "What can I learn from your life?",
+        "similar": "What did I learn from life?"
+    },
+    {
+        "origin": "What are some ideas of a new business with low investment to start in India?",
+        "similar": "What is a new business to start with less investment?"
+    },
+    {
+        "origin": "Are there really holes at the geographic north and south poles?",
+        "similar": "Are there holes in the North and South Poles?"
+    },
+    {
+        "origin": "Why is Spontaneous Human Combustion considered to be a supernatural phenomenon rather than a biological phenomenon?",
+        "similar": "Why is Spontaneous Human Combustion considered Paranormal and not a bichemical or bioelectrical anomaly?"
+    },
+    {
+        "origin": "Is there infinite energy in zero point energy and infinite virtual particles in vacuum energy? Is this a real or just a mathematical thing?",
+        "similar": "If there's infinite energy in zero point energy and infinite virtual particles in vacuum energy, is this real or just a mathematical thing?"
+    },
+    {
+        "origin": "What dog breed has the strongest bite pressure? How is this determined?",
+        "similar": "Which dog breed has the strongest bite force, and how many pounds is it?"
+    },
+    {
+        "origin": "Was the Egyptian god Horus really born on December 25?",
+        "similar": "Mythology: Was Egyptian God Horus born on 25th of December? What about other \"\"Gods\"\" compared with Jesus in Zeitgeist movie?"
+    },
+    {
+        "origin": "What are the safety precautions on handling shotguns proposed by the NRA in Alaska?",
+        "similar": "What are the safety precautions on handling shotguns proposed by the NRA in Alabama and every other state, territory and possession in the U.S.?"
+    },
+    {
+        "origin": "What do you think about the Indian Government policy of not circulating INR 500 and INR 1000?",
+        "similar": "What's your opinion on Indian Prime Minister Modi's new policy about illegalization of 500 and 1000 currency notes?"
+    },
+    {
+        "origin": "How will real estate prices be affected in India after banning of 500 and 1000 rupees notes?",
+        "similar": "What will be the impact on real estate by banning 500 and 1000 rupee notes from India?"
+    },
+    {
+        "origin": "How should I improve my English speaking and writing skills?",
+        "similar": "How can I enhance my English writing skills?"
+    },
+    {
+        "origin": "Can you buy a car safely from eBay or Craigslist? How would you go about doing it?",
+        "similar": "How do you buy a car off of Craigslist?"
+    },
+    {
+        "origin": "How do I create own search engine?",
+        "similar": "How can I make my own search engine?"
+    },
+    {
+        "origin": "What should I do to reduce weight?",
+        "similar": "What are the best was to lose weight?"
+    },
+    {
+        "origin": "What's your New Year 2017 resolution?",
+        "similar": "What can be my new year resolution for 2017?"
+    },
+    {
+        "origin": "What are the best programming languages to learn today?",
+        "similar": "In what order should I learn programming languages?"
+    },
+    {
+        "origin": "How can one earn money online without investment?",
+        "similar": "Is there any way I can earn money online without any kind of investment?"
+    },
+    {
+        "origin": "How did Corridor Digital make their stop motion videos?",
+        "similar": "How did corridor digital create their stop motion videos?"
+    },
+    {
+        "origin": "What do you think of the decision by the Indian Government to demonetize 500 and 1000 rupee notes?",
+        "similar": "Do you think Indian governments decision to demonetize the 500 and 1000 rupee note is a sudden action?"
+    },
+    {
+        "origin": "How do I add an image to a question on Quora?",
+        "similar": "Can I add images to my questions on Quora?"
+    },
+    {
+        "origin": "Which are the top Digital marketing agences in India?",
+        "similar": "Which are the top digital marketing companies in India?"
+    },
+    {
+        "origin": "What is the fastest way to get a PAN card?",
+        "similar": "How can I get an urgent PAN card no?"
+    },
+    {
+        "origin": "How is GST beneficial for a common man?",
+        "similar": "How exactly is the proposed GST bill beneficial for our economy?"
+    },
+    {
+        "origin": "How do you know if someone is a psychopath? I am feeling like I am a psychopath of some sort? I don't feel anything about my friends or people I know?",
+        "similar": "How do you know if someone is a psychopath or a sociopath?"
+    },
+    {
+        "origin": "What is the difference between scripting language and web technology?",
+        "similar": "What is the difference between scripting language, programming language and network protocol?"
+    },
+    {
+        "origin": "What is the best way to lose calories fast?",
+        "similar": "How do I lose weight fast?"
+    },
+    {
+        "origin": "Instagram (product): How can I know who visits my Instagram profile?",
+        "similar": "How can I know who views my Instagram profile?"
+    },
+    {
+        "origin": "How I can I logout from Quora?",
+        "similar": "How do I log out on Quora?"
+    },
+    {
+        "origin": "How can I recover data on a broken iPhone?",
+        "similar": "How can I recover data on a broken iPhone 5?"
+    },
+    {
+        "origin": "As a novice writer, what are some tips to get beyond writer's block?",
+        "similar": "What are some ways to combat a writer's block?"
+    },
+    {
+        "origin": "Why do people ask questions on Quora that are easily answerable via a quick internet search?",
+        "similar": "Why do so many people ask questions on Quora that can be found in a Google search?"
+    },
+    {
+        "origin": "Why do people ask questions on Quora that are easily to find answers too on Google?",
+        "similar": "Why do some people ask simple direct science questions in Quora when there are sufficient resources available in internet?"
+    },
+    {
+        "origin": "What are the easy ways to earn money online?",
+        "similar": "What is make money online?"
+    },
+    {
+        "origin": "What is your favorite Prabhas movie and why?",
+        "similar": "Which is the best Prabhas movie and why?"
+    },
+    {
+        "origin": "What is/are your New Year resolutions for 2017?",
+        "similar": "What is your resolution for this year 2017?"
+    },
+    {
+        "origin": "How do I reduce my anger?",
+        "similar": "How can we control anger?"
+    },
+    {
+        "origin": "What is your worst birthday memory? Why?",
+        "similar": "What has been your worst birthday experience ever?"
+    },
+    {
+        "origin": "Do you believe in free will?",
+        "similar": "Do you believe in free will or determinism?"
+    },
+    {
+        "origin": "Can skipping increase my height?",
+        "similar": "What are the ways to gain height?"
+    },
+    {
+        "origin": "Physically, how does it feel to be old?",
+        "similar": "How does it feel to be old physically?"
+    },
+    {
+        "origin": "What does it feel like to have a miscarriage?",
+        "similar": "What is it like to have a miscarriage?"
+    },
+    {
+        "origin": "What is main difference between synchronous machine and induction motor?",
+        "similar": "What is the difference between a synchronous machine and an induction machine?"
+    },
+    {
+        "origin": "How can I boost the sale on my E-commerce website?",
+        "similar": "How can I increase sales on my e-commerce website?"
+    },
+    {
+        "origin": "What keeps all the 8 planets in a planer orbit? How come the planets not loose their plane?",
+        "similar": "Are all planets orbiting in the same plane?"
+    },
+    {
+        "origin": "What is the best way to prepare for any competitive exam?",
+        "similar": "How do I prepare for competitive exams online?"
+    },
+    {
+        "origin": "What is the best Hollywood movie of 2016 and why?",
+        "similar": "Which are the best Hollywood movies of 2016?"
+    },
+    {
+        "origin": "What is the best historical novel?",
+        "similar": "The best historical novels? why?"
+    },
+    {
+        "origin": "What are the best car accessories?",
+        "similar": "What are the best car accessories technology?"
+    },
+    {
+        "origin": "Which is the best laptop under 40000 INR?",
+        "similar": "What is best laptop under 40000 rupees?"
+    },
+    {
+        "origin": "What's the difference in a wedding between western country and Chinese country?",
+        "similar": "What are the differences between a Chinese and a Western wedding?"
+    },
+    {
+        "origin": "Which are the best places in hauz khas?",
+        "similar": "What are the best places in hauz khas, delhi?"
+    },
+    {
+        "origin": "What is the primary, principle purpose of life?",
+        "similar": "What's the purpose of a human life?"
+    },
+    {
+        "origin": "Who is your favorite musician or band and why?",
+        "similar": "Who is your favorite musician?"
+    },
+    {
+        "origin": "How is being transgender not a mental illness?",
+        "similar": "Is transgender a mental illness?"
+    },
+    {
+        "origin": "Where is the wildest place you ever had sex?",
+        "similar": "Where or what is the strangest place you have ever had sex?"
+    },
+    {
+        "origin": "Why are my logical questions marked as needing clarification?",
+        "similar": "Why were my last few questions I asked marked as needing improvement?"
+    },
+    {
+        "origin": "What are the remedies of equity?",
+        "similar": "What are the remedies in equity?"
+    },
+    {
+        "origin": "How can I speak English more fluently?",
+        "similar": "How I can speak English with fluency?"
+    },
+    {
+        "origin": "What is the best way to teach children the alphabet?",
+        "similar": "How can I teach my kids the alphabet?"
+    },
+    {
+        "origin": "Which is the best phone under 15000 Rs.?",
+        "similar": "What is the best phone to buy below 15k?"
+    },
+    {
+        "origin": "What purpose do you find in life?",
+        "similar": "From your perspective, what is the purpose of life?"
+    },
+    {
+        "origin": "How did you attract your ex to come back?",
+        "similar": "How do I get my ex boyfriend back?"
+    },
+    {
+        "origin": "If gay marriage is legal, then what's to stop people who want to reintroduce polygamy?",
+        "similar": "If gay marriage is legal, why isn't polygamy?"
+    },
+    {
+        "origin": "What is India's relationship with Bangladesh?",
+        "similar": "What is Bangladesh's relationship with India?"
+    },
+    {
+        "origin": "Why did the Universe get created ?",
+        "similar": "Why did the universe get created?"
+    },
+    {
+        "origin": "How can I Transfer Music from iPhone to Mac without iTunes?",
+        "similar": "What is the best iTunes alternative to transfer my iPhone music to my computer without barriers?"
+    },
+    {
+        "origin": "What are some of the things that make you angry?",
+        "similar": "What is it that makes you angry?"
+    },
+    {
+        "origin": "Are there Quorans who ask a question and answer it themselves?",
+        "similar": "Is it common for Quorans to ask a question and then answer it themselves?"
+    },
+    {
+        "origin": "How does the HP OfficeJet 4620 Airprint compare to the HP DesignJet T795 44-in Printer?",
+        "similar": "How does the HP OfficeJet 4620 Airprint compare to the HP LaserJet Pro P1102w Printer?"
+    },
+    {
+        "origin": "What are some of the best music albums ever?",
+        "similar": "What is the best music album of all time?"
+    },
+    {
+        "origin": "I want to buy the best Android phone. Which one should I buy?",
+        "similar": "I want to get an android phone. Which is a good brand to buy?"
+    },
+    {
+        "origin": "What ways will you suggest to curb air pollution in delhi? How will they be implemented also?",
+        "similar": "How can we curb pollution in Delhi?"
+    },
+    {
+        "origin": "What is the current scientific thinking on the cause of homosexuality?",
+        "similar": "Is there a scientific explanation for homosexuality?"
+    },
+    {
+        "origin": "Are people born smart or do they learn to be smart?",
+        "similar": "Are people born smart?"
+    },
+    {
+        "origin": "Is there any way I can contact Keanu Reeves?",
+        "similar": "How can I contact Keanu Reeves or his agent?"
+    },
+    {
+        "origin": "Which book should I start with for the GATE preparation?",
+        "similar": "What book do I start with for GATE preparation?"
+    },
+    {
+        "origin": "How easily could the US invade the UK?",
+        "similar": "Could the USA successfully invade and occupy the UK?"
+    },
+    {
+        "origin": "How are Kerala and Keralites different from other states in India? What are some achievements unique to Kerala?",
+        "similar": "How is Kerala is so different from all the other states of India in every respect?"
+    },
+    {
+        "origin": "What is the best way to get rid of acne?",
+        "similar": "How do I get rid of acne and its spots?"
+    },
+    {
+        "origin": "Have you been scammed? What happened and what did you lose?",
+        "similar": "Have you ever been scammed?"
+    },
+    {
+        "origin": "What do you think about ban on Rs. 500 and Rs. 1000 currency notes?",
+        "similar": "What do you think of the decision by the Indian government to demonetize 500 and 1000 rupee notes?"
+    },
+    {
+        "origin": "How do we control our own thoughts?",
+        "similar": "How do I control my thoughts?"
+    },
+    {
+        "origin": "What is equilibrium constant?",
+        "similar": "What are equilibrium constants?"
+    },
+    {
+        "origin": "How do social work and sociology differ?",
+        "similar": "What is the difference between sociology and social work?"
+    },
+    {
+        "origin": "What the best way to improve English?",
+        "similar": "How can I improve my speaking?"
+    },
+    {
+        "origin": "Which are the best Bollywood songs ever?",
+        "similar": "What are the best Bollywood songs?"
+    },
+    {
+        "origin": "What is Delta Charting Group in Tucson, Arizona?",
+        "similar": "Have you heard about the Delta Charting Group out of Tucson, Arizona?"
+    },
+    {
+        "origin": "How does Flipkart make profits?",
+        "similar": "How does Flipkart make money?"
+    },
+    {
+        "origin": "Why are Youtube videos not playing? How can I fix this?",
+        "similar": "Why is my computer unable to play YouTube videos? How can I fix it?"
+    },
+    {
+        "origin": "Does green tea really reduces weight?",
+        "similar": "How can green tea help you reduce belly fat?"
+    },
+    {
+        "origin": "In the end, what seems to be the most important things in life?",
+        "similar": "Are money, time, and friends the most important things in life?"
+    },
+    {
+        "origin": "What are some ways to negotiate a higher salary?",
+        "similar": "How do I negotiate salary for higher pay?"
+    },
+    {
+        "origin": "What are some effective study and exam-testing habits or tricks that you would recommend?",
+        "similar": "What are some tricks to study effectively?"
+    },
+    {
+        "origin": "Is it possible to prepare IAS and BANK exam at the same time?",
+        "similar": "Is it possible to prepare for IAS and bank exams at same time?"
+    },
+    {
+        "origin": "With the terrorist attack in Uri, is going to war with Pakistan is the only option left with India ?",
+        "similar": "How should India respond to the latest Pakistani terrorist attack in Uri?"
+    },
+    {
+        "origin": "How can I increase my height I am 5'2 and 13 years old?",
+        "similar": "How do I increase my height after 22?"
+    },
+    {
+        "origin": "What is the most difficult lesson to teach?",
+        "similar": "What is the most difficult great lesson to teach?"
+    },
+    {
+        "origin": "Which are some of the best web series to watch?",
+        "similar": "What are the best web series to watch?"
+    },
+    {
+        "origin": "Will the Supreme Court's decision of playing the National Anthem before movie screenings affect your patriotism?",
+        "similar": "Don\u2019t you think it is not a good decision by the honorable Supreme Court to play the national anthem at cinema halls?"
+    },
+    {
+        "origin": "How do Imake huge profits in Nifty?",
+        "similar": "How do I predict nifty?"
+    },
+    {
+        "origin": "What is the expected cutoff for the KVPY 2016?",
+        "similar": "What is your analysis of 2016-17 KVPY aptitude exam? What would you expect the cutoff to be?"
+    },
+    {
+        "origin": "What is your favourite painting?",
+        "similar": "Which is your favourite painting and why?"
+    },
+    {
+        "origin": "Is Federer unlucky that Nadal, the son of the gun was born in the same era?",
+        "similar": "Is Nadal unlucky to be born in the same era as Federer?"
+    },
+    {
+        "origin": "Why does airbnb disable accounts?",
+        "similar": "Why does Airbnb disable customer accounts?"
+    },
+    {
+        "origin": "What's the quickest way to get rid of belly fat?",
+        "similar": "How do you lose belly fat?"
+    },
+    {
+        "origin": "Can trump get elected?",
+        "similar": "Can Donald Trump win?"
+    },
+    {
+        "origin": "What's your New Year's resolution for 2017?",
+        "similar": "What is your New Year Resolution for 2017?"
+    },
+    {
+        "origin": "What is the best, and the shortest way to happiness?",
+        "similar": "What is the best and most proven way to happiness?"
+    },
+    {
+        "origin": "How do prepare the prelims exam of IBPS PO?",
+        "similar": "How can I prepare for ibps po exam?"
+    },
+    {
+        "origin": "What is the difference between Jainism and Buddhism?",
+        "similar": "What are the differences between Jainism and Buddhism?"
+    },
+    {
+        "origin": "Does long distance relationships actually work?",
+        "similar": "How do we can remain satisfied in a long distance relationship?"
+    },
+    {
+        "origin": "What are some other movies like Lucy?",
+        "similar": "Are there more movies like Lucy?"
+    },
+    {
+        "origin": "Can i get pregnant the day after my period ends?",
+        "similar": "Can I get pregnant 14 days after my period started?"
+    },
+    {
+        "origin": "How waves are formed?",
+        "similar": "How are waves formed?"
+    },
+    {
+        "origin": "What are the pros and cons of the new GST bill in India?",
+        "similar": "What are the pros and cons of GST bill as per a common man?"
+    },
+    {
+        "origin": "How can I get rank in IPCC MAY 2017?",
+        "similar": "How do I secure a rank in the IPCC (both groups)?"
+    },
+    {
+        "origin": "What are your reasons for voting for Trump?",
+        "similar": "What are valid rational reasons for voting for Donald Trump?"
+    },
+    {
+        "origin": "What is the scientific evidence to support macro evolution?",
+        "similar": "Is there any clear proof of macro evolution?"
+    },
+    {
+        "origin": "If Hitler\u2019s Germany hadn\u2019t attacked the Soviet Union, would the Allies have won WW2?",
+        "similar": "What if Germany had not attacked the Soviet Union during WW2?"
+    },
+    {
+        "origin": "Who will win the US presidential elections 2016: Hillary Clinton or Donald Trump?",
+        "similar": "Do you think Donald Trump or Hillary Clinton will be the next president of the US?"
+    },
+    {
+        "origin": "What is the agenda of isis?",
+        "similar": "What is the hidden agenda of ISIS?"
+    },
+    {
+        "origin": "Do deaf people 'hear' a voice in their head when reading words?",
+        "similar": "What do deaf people hear internally when they read?"
+    },
+    {
+        "origin": "Does it make sense to ask commercial airline passengers to switchoff cellphones during take-off and landing?",
+        "similar": "Why do we turn cellphones off during commercial flights?"
+    },
+    {
+        "origin": "What are the best programming languages to learn today?",
+        "similar": "What programming languages should be learned to become best programmer?"
+    },
+    {
+        "origin": "How can I earn money online or have an online job?",
+        "similar": "How can I earn money by doing online jobs?"
+    },
+    {
+        "origin": "How do I possibly dress like it's the year called 1990 if I'm a guy?",
+        "similar": "How do I dress like it's the year 1990 if I'm a guy?"
+    },
+    {
+        "origin": "How you make money?",
+        "similar": "What is the best way make extra money?"
+    },
+    {
+        "origin": "What do you feel is the purpose of life?",
+        "similar": "What is the GRAND purpose of life?"
+    },
+    {
+        "origin": "Does it turn off a guy to drink 2 4lokos in his car before going into a bar?",
+        "similar": "Does it turn off a guy if I drink 2 cans of 4loko malt liquor beverage in his car before we even go into the bar?"
+    },
+    {
+        "origin": "What are the best ways to improve my writing skills in English?",
+        "similar": "What are the best ways to improve my writing skills in English.?"
+    },
+    {
+        "origin": "What are some inspiring short films?",
+        "similar": "What are some thought-provoking short films?"
+    },
+    {
+        "origin": "There are brilliant minds out there who change the whole context of one's questions. How can I avoid people from editing my questions on Quora?",
+        "similar": "How can I stop Quora from modifying and editing other people\u2019s questions on Quora?"
+    },
+    {
+        "origin": "How do I know if I got a panic attack?",
+        "similar": "How do you know if you're having a panic attack?"
+    },
+    {
+        "origin": "How do I draw realistic hair with pencil?",
+        "similar": "How do you draw realistic hair, for art?"
+    },
+    {
+        "origin": "What is the best way to inprove my English writing ability?",
+        "similar": "What are the best ways to improve my writing skills in English.?"
+    },
+    {
+        "origin": "How is it to not want kids but have one anyways?",
+        "similar": "What is it like not to want kids but have one anyway?"
+    },
+    {
+        "origin": "How can you get Hulu free for two months?",
+        "similar": "How can you get a free Hulu Plus account?"
+    },
+    {
+        "origin": "What is the QuickBooks Hosting Support Number?",
+        "similar": "What is the QuickBooks contact number?"
+    },
+    {
+        "origin": "What are examples of a rational choice theory?",
+        "similar": "What is rational choice theory? What are some examples?"
+    },
+    {
+        "origin": "What is the difference between democratic socialism, and social democracy?",
+        "similar": "What's the difference between democratic socialism and social democracy?"
+    },
+    {
+        "origin": "How do I earn money through a blog?",
+        "similar": "How do you make money writing a blog?"
+    },
+    {
+        "origin": "Where can I learn data structures and algorithms online?",
+        "similar": "Which is the best website for learning data structures or algorithm?"
+    },
+    {
+        "origin": "What are three habits that highly productive people have on a daily basis?",
+        "similar": "What are 3 habits that highly productive people have on a daily basis?"
+    },
+    {
+        "origin": "What are the risks associated with mutual funds? How to reduce such risk?",
+        "similar": "What are the risks associated with mutual funds?"
+    },
+    {
+        "origin": "Is there any treatment for lactose intolerance?",
+        "similar": "Is lactose intolerance curable?"
+    },
+    {
+        "origin": "What are some of the famous conspiracy theories that came true?",
+        "similar": "Has there been any major conspiracy theory that has turned out to be true?"
+    },
+    {
+        "origin": "Why do some people think the Earth is flat?",
+        "similar": "Why do people still believe the world is flat?"
+    },
+    {
+        "origin": "What is the best imaginary world in entertainment or literature? ",
+        "similar": "What is the best fantasy world ever conceived of in literature?"
+    },
+    {
+        "origin": "How do I deal with conservative parents?",
+        "similar": "How do I deal with my Conservative parents?"
+    },
+    {
+        "origin": "What are some mind-blowing iPhone/Android gadgets that most people don't know about?",
+        "similar": "What are some mind-blowing phones accessories that exist that most people don't know about?"
+    },
+    {
+        "origin": "When I get paid by Paytm by someone how do I transfer it to my bank account?",
+        "similar": "Can I get back my money from paytm wallet to my bank account?"
+    },
+    {
+        "origin": "What are some tips for getting into a final club at Harvard?",
+        "similar": "How do I get into a final club at Harvard?"
+    },
+    {
+        "origin": "What are the effects of long term sleep deprivation?",
+        "similar": "What health effects does the lack of sleep have?"
+    },
+    {
+        "origin": "Who made over 10 million dollars playing poker?",
+        "similar": "Who made over 30 million dollars playing poker?"
+    },
+    {
+        "origin": "How one can crack any interview?",
+        "similar": "How do I crack interview?"
+    },
+    {
+        "origin": "Why did Napoleon invade Russia?",
+        "similar": "Why did Napoleon and Hitler want to invade Russia so bad?"
+    },
+    {
+        "origin": "Will cannabis be legal in California this year?",
+        "similar": "Will California vote to legalize recreational marijuana this year?"
+    },
+    {
+        "origin": "What are some good old songs?",
+        "similar": "What are some of the best old songs?"
+    },
+    {
+        "origin": "Why do people drive so slowly on the left lane in Hawaii?",
+        "similar": "Why do people drive slow in the fast lane?"
+    },
+    {
+        "origin": "Is it the right time to buy Welspun India for long term?",
+        "similar": "Is this the right time to invest in Welspun India shares?"
+    },
+    {
+        "origin": "What do recruiters value in candidates?",
+        "similar": "How did some Uber recruiters mislead candidates about the value of their RSUs?"
+    },
+    {
+        "origin": "Is there any scientific proof for the existence of aliens?",
+        "similar": "What is the biggest proof till now about the existence of aliens?"
+    },
+    {
+        "origin": "Is there a U.S. public pension fund database?",
+        "similar": "Where can I find a list of U.S. public pension funds?"
+    },
+    {
+        "origin": "How can you delete your Yahoo mail account?",
+        "similar": "How do you disable a Yahoo account?"
+    },
+    {
+        "origin": "Why do you waer makeup?",
+        "similar": "Why do women wear makeup?"
+    },
+    {
+        "origin": "What is the best way to make a suicide look like an accident?",
+        "similar": "How do I make a suicide look like accidental death?"
+    },
+    {
+        "origin": "Who were the greatest heroes of the Trojan War? How did they became heroes?",
+        "similar": "Who were the greatest heroes of the Trojan War?"
+    },
+    {
+        "origin": "How can I improve my fluency in English to face a more confortable job interview?",
+        "similar": "How can I improve fluency in English?"
+    },
+    {
+        "origin": "How can I check mobile battery capacity?",
+        "similar": "How do I check mobile inbuilt battery capacity?"
+    },
+    {
+        "origin": "How did you feel when you had sex for the first time?",
+        "similar": "How does having sex feel for the first time?"
+    },
+    {
+        "origin": "How can a person become interesting?",
+        "similar": "How do you become more interesting?"
+    },
+    {
+        "origin": "What are some good unknown computer hacks?",
+        "similar": "What are some good computer tricks that are not commonly known? AnswerRe-Ask"
+    },
+    {
+        "origin": "What is your favorite thing about your life?",
+        "similar": "What's your favorite thing about life?"
+    },
+    {
+        "origin": "Is required 2000 Rs notes?",
+        "similar": "What is the necessity of introducing 2000 rupee notes?"
+    },
+    {
+        "origin": "How do I make money flying my drone?",
+        "similar": "How do I make money with a drone.?"
+    },
+    {
+        "origin": "How much money do I need to live comfortably in New York City?",
+        "similar": "How much do I need to earn to live in New York City?"
+    },
+    {
+        "origin": "Which is the best programming language for a beginner to learn?",
+        "similar": "What are the best programming languages for beginners and why?"
+    },
+    {
+        "origin": "What is GST bill and how it is going to benefit middle class people?",
+        "similar": "How do GST bill will benefit local people?"
+    },
+    {
+        "origin": "What's the best online resource to learn C?",
+        "similar": "What are the best online websites to study c programming?"
+    },
+    {
+        "origin": "What's the best earphones in India under 2000?",
+        "similar": "Which are the best earphones under 2000INR or 35USD?"
+    },
+    {
+        "origin": "How do I know someone blocked me on Facebook?",
+        "similar": "How do I know if someone blocked themselves in Facebook?"
+    },
+    {
+        "origin": "What are some good Telugu movies?",
+        "similar": "What are the best telugu movies?"
+    },
+    {
+        "origin": "Can I become a good doctor with an average IQ?",
+        "similar": "Can a person with average marks become a great doctor?"
+    },
+    {
+        "origin": "How can I create multiple streams of income?",
+        "similar": "How can I successfully get multiple streams of income?"
+    },
+    {
+        "origin": "What do guys find most attractive about a girl?",
+        "similar": "What things do guys find attractive in girls?"
+    },
+    {
+        "origin": "How can I be a better person and improve my questions on Quora?",
+        "similar": "What is the best way to improve my questions on Quora?"
+    },
+    {
+        "origin": "What is the chance that Trump will become president?",
+        "similar": "Is there any chance that Donald Trump will win this election?"
+    },
+    {
+        "origin": "How can I make money with memes?",
+        "similar": "How can I make money from an image or a meme that I have created?"
+    },
+    {
+        "origin": "What's Stephen King's writing style?",
+        "similar": "What is Stephen Kings typical writing style?"
+    },
+    {
+        "origin": "What should I do to improve my English ?",
+        "similar": "How can I improve my English speaking .?"
+    },
+    {
+        "origin": "How much money can I earn from the internet?",
+        "similar": "How much money can I make in the internet with or without money investment?"
+    },
+    {
+        "origin": "What is the solution to control anger?",
+        "similar": "What should I do for controlling anger?"
+    },
+    {
+        "origin": "Can the sum of two vectors be equal to either vector?",
+        "similar": "Can the sum of the magnitudes of two vectors ever be equal to the magnitude of the sum of the same two vectors?"
+    },
+    {
+        "origin": "Why Central Govt banned old 500 and 1000 Rs note, but issued new 500 and 2000 Rs note?",
+        "similar": "What do you think about Modi's new policy on the ban of Rs 500 and Rs 1000 notes?"
+    },
+    {
+        "origin": "What would be the effect on India if Donald Trump really becomes the president of US?",
+        "similar": "Will relations between India and the USA get affected with Donald Trump as President?"
+    },
+    {
+        "origin": "What is the best online coach for medical post-graduate entrance exam preparation?",
+        "similar": "Which is the best post graduate medical entrance exam coaching centre in India?"
+    },
+    {
+        "origin": "What is triangle law of vector addition?",
+        "similar": "Explain the triangle law of vectors?"
+    },
+    {
+        "origin": "How do I getting outsource projects from us?",
+        "similar": "How do I get outsourcing projects from us?"
+    },
+    {
+        "origin": "Who is the greatest traitor in India?",
+        "similar": "Who is biggest traitor in india?"
+    },
+    {
+        "origin": "Examples for Newtons second law?",
+        "similar": "What are some of the most common examples of Newton's Second Law?"
+    },
+    {
+        "origin": "In English, which sentence has all letters of the alphabet?",
+        "similar": "Which sentence in English has all the letters in the alphabet?"
+    },
+    {
+        "origin": "How do I stop being such a racist?",
+        "similar": "How do I stop being so racist?"
+    },
+    {
+        "origin": "Is robot a machine or mechanisms?",
+        "similar": "Is robot a machine or a mechanism?"
+    },
+    {
+        "origin": "How can someone invent a time machine?",
+        "similar": "Is there any chance of inventing time machine?"
+    },
+    {
+        "origin": "Is a brain transplant theoretically possible?",
+        "similar": "Is brain transplant true?"
+    },
+    {
+        "origin": "What are some secrets which you have never told anybody?",
+        "similar": "What is something that you have never told anybody, and that you can only say anonymously?"
+    },
+    {
+        "origin": "In HTML, how do you start a new line?",
+        "similar": "How do I start a new line using HTML?"
+    },
+    {
+        "origin": "What is the best book to read on how to become rich?",
+        "similar": "What are the best books for getting rich?"
+    },
+    {
+        "origin": "What does it mean when you have your menstrual cycle for two weeks?",
+        "similar": "Is it normal to have a menstrual cycle for two weeks? Why or why not?"
+    },
+    {
+        "origin": "How can I feel love?",
+        "similar": "How do I feel love again?"
+    },
+    {
+        "origin": "Why was the cross product defined to give a perpendicular vector?",
+        "similar": "Why is the cross product of two vectors perpendicular to the plane they reside in?"
+    },
+    {
+        "origin": "What is the use of a RS-232 cable?",
+        "similar": "Why is a RS-232 cable used?"
+    },
+    {
+        "origin": "How can I get admission in the IITs?",
+        "similar": "How can I get admission in to the IIT?"
+    },
+    {
+        "origin": "What are some things about Quora that most of the people don't know?",
+        "similar": "What are best things in Quora that are some people don't know ?"
+    },
+    {
+        "origin": "What is actual meaning of life?",
+        "similar": "What is the meaning of living life?"
+    },
+    {
+        "origin": "How should I loose weight?",
+        "similar": "How do I reduce body weight?"
+    },
+    {
+        "origin": "How difficult is it for the average person to become a computer programmer?",
+        "similar": "How do I become great programmer?"
+    },
+    {
+        "origin": "How can I lose 4kg weight?",
+        "similar": "I'm fat. How do I lose weight?"
+    },
+    {
+        "origin": "What are pi and sigma bonds?",
+        "similar": "What are sigma bonds?"
+    },
+    {
+        "origin": "Can you save money by shopping wisely?",
+        "similar": "What are some great tricks to save money while shopping online?"
+    },
+    {
+        "origin": "Why in your opinion were certain cities able to profit during the industrial era, but not during the digital age?",
+        "similar": "Why in your opinion were certain cities able to profit during the industrial era?"
+    },
+    {
+        "origin": "Why did you join ISIS?",
+        "similar": "Why do people join ISIS?"
+    },
+    {
+        "origin": "What is best way for earning money?",
+        "similar": "How can I start making money? What are the best ways to make money?"
+    },
+    {
+        "origin": "What is surgical strike by India?",
+        "similar": "What is meant by surgical strike?"
+    },
+    {
+        "origin": "Is a heavy cricket bat helpful while playing with tennis cricket bat?",
+        "similar": "Is a heavy cricket useful while playing with tennis cricket ball?"
+    },
+    {
+        "origin": "How do you find the percent of two numbers?",
+        "similar": "How do you find a percentage of two numbers?"
+    },
+    {
+        "origin": "How do I know the person's name seated next to me in flight?",
+        "similar": "How can find a person who traveled next seat in flight?"
+    },
+    {
+        "origin": "What would be the best programming language to DIY learn today?",
+        "similar": "What is the best programming language for learning programming from scratch?"
+    },
+    {
+        "origin": "Can you find someone's name from his photo?",
+        "similar": "How can you find out someone's name from a picture?"
+    },
+    {
+        "origin": "What is the greatest Christmas song of all time?",
+        "similar": "What is the all-time greatest Christmas song?"
+    },
+    {
+        "origin": "Where can I get best assistance in Sydney for any property purchasing?",
+        "similar": "Where can I get necessary advice for any property transaction in Sydney?"
+    },
+    {
+        "origin": "How do I build traffic to my website?",
+        "similar": "How can I increase the traffic on my website?"
+    },
+    {
+        "origin": "Which is better, Coke or Pepsi?",
+        "similar": "What is better, Coke or Pepsi? Why?"
+    },
+    {
+        "origin": "What are some ways that a Donald Trump presidency may actually be good for America?",
+        "similar": "In what ways would a Donald Trump presidency be good for America?"
+    },
+    {
+        "origin": "What does receiving anal sex feel like?",
+        "similar": "How does it feel to be on the receiving end while having anal intercourse?"
+    },
+    {
+        "origin": "What is the difference between distilled water and purified water?",
+        "similar": "How are purified water and distilled water different?"
+    },
+    {
+        "origin": "How can I stop caring about a girl who doesn't care about me?",
+        "similar": "How do I stop caring about someone who obviously doesn't care about me anymore?"
+    },
+    {
+        "origin": "What is the best way to download a movie?",
+        "similar": "How do I download movies?"
+    },
+    {
+        "origin": "Why moving iron instruments work on AC and DC supply both but moving coil instruments work only in DC supply only ? ",
+        "similar": "What is difference between moving coil and moving iron ammeter?"
+    },
+    {
+        "origin": "Does iPhone 5 sound better than iPod classic?",
+        "similar": "Why my iphone 5 sounds better than my ipod classic?"
+    },
+    {
+        "origin": "How will it affect poor people by banning rs 500 & 1000?",
+        "similar": "What is going to be the impact of banning 500 1000 rs on poor and middle class?"
+    },
+    {
+        "origin": "What was one of your life changing experiences?",
+        "similar": "What one decision changed your life drastically?"
+    },
+    {
+        "origin": "How can I apply to join Accenture?",
+        "similar": "What is the recruitment process of Accenture?"
+    },
+    {
+        "origin": "If we had a good first date and he tried to kiss me and texted me right after to say he had fun, why is he not contacting me at all for 3 days now?",
+        "similar": "If we had a good 1st date and he tried to kiss me and texted me right after to say he had fun, why is he not contacting me at all for 2 days now?"
+    },
+    {
+        "origin": "How is everyone doing?",
+        "similar": "How's everyone doing?"
+    },
+    {
+        "origin": "Is it rude to call Jewish people Jews?",
+        "similar": "Is it disrespectful to call Jewish people \"\"Jews\"\"?"
+    },
+    {
+        "origin": "How is Donald Trump going to make America great again?",
+        "similar": "Will Donald Trump really make America great again?"
+    },
+    {
+        "origin": "How can I find a good graphic designer?",
+        "similar": "How can I be a good graphic designer?"
+    },
+    {
+        "origin": "How fast do we believe the universe is expanding?",
+        "similar": "What is the speed of the universe with which it is expanding?"
+    },
+    {
+        "origin": "Why do I want to sleep immediately after an orgasm?",
+        "similar": "Why do people sleep after orgasm?"
+    },
+    {
+        "origin": "Why are Republicans against Climate Change evidence?",
+        "similar": "Why don't Republicans believe in climate change?"
+    },
+    {
+        "origin": "Can I play wynk music files in another player?",
+        "similar": "Is there any way to play songs downloaded using Airtel Wynk on any other player?"
+    },
+    {
+        "origin": "Who is the most inspirational person ever?",
+        "similar": "Who is the most inspirational person and how?"
+    },
+    {
+        "origin": "How can I dress for a foam party?",
+        "similar": "What should you wear to a foam party?"
+    },
+    {
+        "origin": "How has Quora improved your life?",
+        "similar": "How has Quora helped you in your life?"
+    },
+    {
+        "origin": "Does love always hurt?",
+        "similar": "Does true love always hurt or die?"
+    },
+    {
+        "origin": "What are the safety precautions on handling shotguns proposed by the NRA in South Carolina?",
+        "similar": "What are the safety precautions on handling shotguns proposed by the NRA in Michigan?"
+    },
+    {
+        "origin": "Can India become a developed country from a developing one? Do we really get that day?",
+        "similar": "Do Indians really think India can become a developed country?"
+    },
+    {
+        "origin": "What foods and drinks are widely believed to be aphrodisiacs?",
+        "similar": "What modern foods are considered to be aphrodisiacs?"
+    },
+    {
+        "origin": "What are some tools of critical thinking for ethics?",
+        "similar": "What are some of the tools of critical thinking for ethics?"
+    },
+    {
+        "origin": "Which is the best dancing academy in pune?",
+        "similar": "Which is the best dance academy in Pune?"
+    },
+    {
+        "origin": "How harmful is it if a dog eats a chocolate bar? What should be done?",
+        "similar": "What should you do if your dog eats chocolate?"
+    },
+    {
+        "origin": "What are the safety precautions on handling shotguns proposed by the NRA in Alaska?",
+        "similar": "What are the safety precautions on handling shotguns proposed by the NRA in Maryland?"
+    },
+    {
+        "origin": "Who would play you in a movie of your life?",
+        "similar": "If there was a movie produced about your life, who would play you and why?"
+    },
+    {
+        "origin": "When will you know the result of US 2016 presidential election?",
+        "similar": "What time will the 2016 Presidential Election winner be announced?"
+    },
+    {
+        "origin": "Do you have any regrets in your life?",
+        "similar": "Do u have any regrets in Your life?"
+    },
+    {
+        "origin": "When is the world going to the end?",
+        "similar": "Will the world end?"
+    },
+    {
+        "origin": "How can I go to Google Summer of Code?",
+        "similar": "How do I prepare for the Google Summer of Code (GSoC)?"
+    },
+    {
+        "origin": "What is the truth behind the Bermuda Triangle?",
+        "similar": "What mystery is hidden in the Bermuda Triangle?"
+    },
+    {
+        "origin": "How can I locate a person using a cell phone number?",
+        "similar": "How do l find the location of a person using his mobile number?"
+    },
+    {
+        "origin": "What is the easiest way to earn money using internet?",
+        "similar": "What is the easiest way to make a little money online?"
+    },
+    {
+        "origin": "How can you delete your Yahoo Mail ID?",
+        "similar": "What are some ways to delete my Yahoo Mail account?"
+    },
+    {
+        "origin": "Meshing in hypermesh?",
+        "similar": "What is meshing in hypermesh?"
+    },
+    {
+        "origin": "Which was the best film of 2016?",
+        "similar": "What are some interesting movies in 2016?"
+    },
+    {
+        "origin": "What dog food brand is best for yorkie puppies?",
+        "similar": "What are the best food brands for a Husky puppy?"
+    },
+    {
+        "origin": "Which came first: chicken or the egg?",
+        "similar": "Who came first, hen or egg?"
+    },
+    {
+        "origin": "Why are people on Quora so obsessed with people's high IQs?",
+        "similar": "Why are people on Quora obsessed with their IQ?"
+    },
+    {
+        "origin": "How can you determine the variable cost ratio formula?",
+        "similar": "How do you calculate the average of a variable cost? What is the formula?"
+    },
+    {
+        "origin": "How can I gain weight but also eat healthy?",
+        "similar": "What is the best weight gain treatment for gaining weight?"
+    },
+    {
+        "origin": "What is the best way to avoid procrastination?",
+        "similar": "How can I stop procrastination?"
+    },
+    {
+        "origin": "Is it cheaper to buy tickets at the airport or online?",
+        "similar": "Is it cheaper to buy your airline tickets at the airport than in advance online?"
+    },
+    {
+        "origin": "Reservations is good?",
+        "similar": "Why is reservation in india good?"
+    },
+    {
+        "origin": "What is the best book for JEE Mains?",
+        "similar": "What are the best books to practice for JEE mains only?"
+    },
+    {
+        "origin": "What was the most embarassing moment because of your clothes?",
+        "similar": "What was the most embarassing moment due to your clothes?"
+    },
+    {
+        "origin": "Who Invented the internet and how was it first used?",
+        "similar": "Who invented the internet and how?"
+    },
+    {
+        "origin": "What were your experiences when you had \"\"roll no.1\"\"?",
+        "similar": "What were your experiences when you had \"\"roll no. 1\"\" ?"
+    },
+    {
+        "origin": "How do I contact someone on Quora?",
+        "similar": "How do I personal message on Quora?"
+    },
+    {
+        "origin": "What are the consequences of ingesting dish soap?",
+        "similar": "How harmful could it be to ingest dish soap?"
+    },
+    {
+        "origin": "How reliable are PS3 slims?",
+        "similar": "Are PS3 slims reliable?"
+    },
+    {
+        "origin": "When can we expect rbi assistant 2016 notification?",
+        "similar": "By when can we expect RBI assistant 2016 notification?"
+    },
+    {
+        "origin": "How would utilitarianism evaluate the banality of evil (eichmann poses)?",
+        "similar": "How would utilitarianism evaluate the banality of evil?"
+    },
+    {
+        "origin": "How can the Big Bang be created by vacuum fluctuations if time didn't exist before the Big Bang?",
+        "similar": "If time started because of the big bang happening then how could the big bang start because there was no time for the big bang to start?"
+    },
+    {
+        "origin": "What are some interesting things to do when bored?",
+        "similar": "Any ideas on what to do if I'm bored?"
+    },
+    {
+        "origin": "How can I train my mind to forget someone I love?",
+        "similar": "How do I forget someone whom I once loved and cared for deeply?"
+    },
+    {
+        "origin": "What is that good logical reason behind scrapping the 1000 Rs. note and introducing the 2000 Rs. note?",
+        "similar": "What is the rationale behind starting a 2000 Rs note?"
+    },
+    {
+        "origin": "What is the meaning of our life?",
+        "similar": "What is the purpose of life?"
+    },
+    {
+        "origin": "What are adverbs? What are some kind of adverbs?",
+        "similar": "What are some good adverbs?"
+    },
+    {
+        "origin": "What is the purpose of a mail merge and why are they used?",
+        "similar": "What is the purpose of the mail merge and which one should I use?"
+    },
+    {
+        "origin": "What did you enjoy most in your undergraduate academic experience?",
+        "similar": "What did you enjoy most in your undergraduate academic experience? *"
+    },
+    {
+        "origin": "How do I cook manchurian?",
+        "similar": "How do I cook vegetable manchurian?"
+    },
+    {
+        "origin": "How is life like a surgeon?",
+        "similar": "How is life of a surgeon?"
+    },
+    {
+        "origin": "How do prepare for IAS for a fresher?",
+        "similar": "How do I prepare for the IAS 2017?"
+    },
+    {
+        "origin": "What is the most beautiful place you have visited?",
+        "similar": "What\u2019s the most beautiful place you\u2019ve ever been?"
+    },
+    {
+        "origin": "What is the difference between rational no. And fractions?",
+        "similar": "What is difference between rational and fraction numbers?"
+    },
+    {
+        "origin": "How do I lose weight?",
+        "similar": "How can I lose weight slowly and naturally?"
+    },
+    {
+        "origin": "Is there an easy way to transfer Google Authenticator codes to a new device?",
+        "similar": "How do I transfer my Google Authenticator data from one device to another?"
+    },
+    {
+        "origin": "Have you ever met a celebrity? Who were they and what were they like?",
+        "similar": "Have you ever randomly met a celebrity?"
+    },
+    {
+        "origin": "Why do most of the developers in Silicon Valley prefer OS X over Linux or Windows?",
+        "similar": "Why should someone choose Windows over Mac OS X or Linux?"
+    },
+    {
+        "origin": "How do I know If I'm really in love?",
+        "similar": "How can I know if I'm in love?"
+    },
+    {
+        "origin": "Why is the suicide rate high in Japan?",
+        "similar": "Why is the suicide rate high in Japan? Why do the Japanese take failure so negatively that they are driven to suicide?"
+    },
+    {
+        "origin": "Is there any conspiracy theory proven true?",
+        "similar": "Which is the most unlikely conspiracy theory which turned out to be true?"
+    },
+    {
+        "origin": "What is the derivative of x! (X factorial)?",
+        "similar": "What is the derivative of [math]x![/math]?"
+    },
+    {
+        "origin": "How fast does hair grow?",
+        "similar": "How quickly does human hair grow?"
+    },
+    {
+        "origin": "What must I do to have good handwriting?",
+        "similar": "What can I do improve my handwriting?"
+    },
+    {
+        "origin": "Does DNA change during the life?",
+        "similar": "Does DNA change when growing up from baby to adult?"
+    },
+    {
+        "origin": "Which book changed your life the most?",
+        "similar": "Has reading a book ever changed your life? Which one?"
+    },
+    {
+        "origin": "Who are the youngest billionaires in the world?",
+        "similar": "Who are the youngest self made billionaires in the 21st century?"
+    },
+    {
+        "origin": "Why did MS Dhoni give up captaincy?",
+        "similar": "Why MS Dhoni has quit the captaincy from limited overs?"
+    },
+    {
+        "origin": "What Quora means?",
+        "similar": "What does the name Quora exactly mean?"
+    },
+    {
+        "origin": "Why doesn't anyone here answer my questions?",
+        "similar": "Why is no one giving me an answer to my questions?"
+    },
+    {
+        "origin": "How do I improve my guitar skills?",
+        "similar": "How do I play guitar better?"
+    },
+    {
+        "origin": "What is the best beginner coding language?",
+        "similar": "Which coding language is the best for beginners to start with?"
+    },
+    {
+        "origin": "How can I slowly lose weight?",
+        "similar": "Can you offer me any advice on how to lose weight?"
+    },
+    {
+        "origin": "What are the skills required to be a successful entrepreneur?",
+        "similar": "How can one become a successful entrepreneur?"
+    },
+    {
+        "origin": "Should men wear makeup?",
+        "similar": "Can men wear makeup?"
+    },
+    {
+        "origin": "What is happiness?",
+        "similar": "What is meant by happiness?"
+    },
+    {
+        "origin": "How do you turn someone down?",
+        "similar": "How do you nicely turn down someone who is too old for you?"
+    },
+    {
+        "origin": "Why atom is neutral?",
+        "similar": "Why are atoms electrically neutral?"
+    },
+    {
+        "origin": "What are the best ways to lose weight, especially around your core?",
+        "similar": "What are the best was to lose weight?"
+    },
+    {
+        "origin": "Who is the biggest love marriage astrologer?",
+        "similar": "Who is the love solutions super specialist astrologer?"
+    },
+    {
+        "origin": "How can I get rid of a pimple on the bridge of my nose?",
+        "similar": "How can I get rid of a pimple on my nose?"
+    },
+    {
+        "origin": "How do I earn money through a blog?",
+        "similar": "How do I make money from blog?"
+    },
+    {
+        "origin": "Why did China again object to India's bid at UN to ban JeM chief Masood Azhar?",
+        "similar": "Why is china favouring Pakistan in blocking India's bid at the UN for a ban on Pakistani terror group Jaish-e -Mohammad chief Masood Azhar?"
+    },
+    {
+        "origin": "How does one prepare for a ServiceNow interview?",
+        "similar": "How can I prepare for a ServiceNow interview?"
+    },
+    {
+        "origin": "What are the ten best short stories written by Isaac Asimov?",
+        "similar": "What is your favourite story by Isaac Asimov?"
+    },
+    {
+        "origin": "Should we actually believe in astrologers?",
+        "similar": "Do you believe in astrology? Is it true?"
+    },
+    {
+        "origin": "How can I make women smile at me in a flirting way?",
+        "similar": "How can I make women smile at me in a flirting way? If I'm A stranger?"
+    },
+    {
+        "origin": "How do you tell the difference between a crush and a love?",
+        "similar": "What is the difference between a crush and a love?"
+    },
+    {
+        "origin": "What is dark matter and should it exist?",
+        "similar": "What is dark matter and what are its properties?"
+    },
+    {
+        "origin": "How do I increase the vocabulary?",
+        "similar": "How can I increase my vocabulary?"
+    },
+    {
+        "origin": "If vacuum gravitational and dark energy is created without limit as universe expands?",
+        "similar": "Is vacuum energy infinite?"
+    },
+    {
+        "origin": "What are the most efficient methods for me to improve my English?",
+        "similar": "What are the best ways to improve English?"
+    },
+    {
+        "origin": "What are some common misconceptions about asexuality?",
+        "similar": "What are some misconceptions about asexuality?"
+    },
+    {
+        "origin": "How can I earn money by writing a blog?",
+        "similar": "How do you make money writing a blog?"
+    },
+    {
+        "origin": "What is that one thing you would want to change in your society?",
+        "similar": "What is one thing you would want to change about society?"
+    },
+    {
+        "origin": "What's the reason India fails in Olympics?",
+        "similar": "Why India fails to get medals in Olympics?"
+    },
+    {
+        "origin": "How do I get a boy to stop following me?",
+        "similar": "How can I get a boy to stop following me?"
+    },
+    {
+        "origin": "If the printing of 2000 Rs notes were ongoing before six months then how can Urjit Patel's signature be on it who is appointed just 2 months back?",
+        "similar": "How can Rs 2000 notes have signature of Urjit Patel, the newly appointed RBI governor just 2 months Back?"
+    },
+    {
+        "origin": "How do you find who a cell phone number belongs to for free?",
+        "similar": "How do you find out who a phone or cell phone number belongs to?"
+    },
+    {
+        "origin": "What do men wish women knew without having to say it?",
+        "similar": "What do men wish women knew?"
+    },
+    {
+        "origin": "What is the best question asked on Quora? What was the best answer?",
+        "similar": "Which is the best question you've read on Quora?"
+    },
+    {
+        "origin": "Is Quora liberal or conservative?",
+        "similar": "Has Quora always been liberal and anti-conservative?"
+    },
+    {
+        "origin": "What are the similarities between Narendra Modi and Donald Trump?",
+        "similar": "Are there any similarities in the rise of Narendra Modi in India (2014) and Donald Trump in USA (2016)?"
+    },
+    {
+        "origin": "What are the good human being qualities?",
+        "similar": "The human qualities resources by become a good human?"
+    },
+    {
+        "origin": "How do I start learning Python Socket Programming?",
+        "similar": "How do I start learning Python modules?"
+    },
+    {
+        "origin": "How can I hack other's Whatsapp account remotely?",
+        "similar": "How do I hack or spy on someone's WhatsApp conversation remotely?"
+    },
+    {
+        "origin": "How do you potty train large puppies?",
+        "similar": "How do I potty train my two-month-old Labrador pup?"
+    },
+    {
+        "origin": "How can I improve my writing skills for blogs?",
+        "similar": "How do I improve writing skills.?"
+    },
+    {
+        "origin": "How can I keep my natural hair curly when it dries?",
+        "similar": "What is the best way to keep your natural hair curly?"
+    },
+    {
+        "origin": "Is it safe to give a cat Benadryl?",
+        "similar": "How safe is it to give my cat Benadryl?"
+    },
+    {
+        "origin": "Does masturbation really reduce the sperm count?",
+        "similar": "Does masturbating twice in a week result in low sperm count?"
+    },
+    {
+        "origin": "Is it likely to get pregnant during day 3 of my period with unprotected sex?",
+        "similar": "Can i get pregnant the day after my period ends?"
+    },
+    {
+        "origin": "Are you against the two party political system?",
+        "similar": "Are you against the 2 party political system?"
+    },
+    {
+        "origin": "What is the principle behind chromatography?",
+        "similar": "What is chromatography? What are the principles?"
+    },
+    {
+        "origin": "Where can I find trustworthy backpack manufacturers?",
+        "similar": "Where can I find a trustworthy school backpack manufacturer?"
+    },
+    {
+        "origin": "What are the effects of demonitization of 500 and 1000 rupees notes on real estate sector?",
+        "similar": "What will be the impact of scrapping of \u20b9500 and \u20b91000 rupee notes on the real estate market?"
+    },
+    {
+        "origin": "What is the Sahara, and how do the average temperatures there compare to the ones in the Great Basin Desert?",
+        "similar": "What is the Sahara, and how do the average temperatures there compare to the ones in the Gobi Desert?"
+    },
+    {
+        "origin": "Can we apply all Newton laws on projectile motion?",
+        "similar": "Which Newton laws are applied on projectile motion?"
+    },
+    {
+        "origin": "How can I explain to a 16 year old about the 2008 financial crisis?",
+        "similar": "How will you explain the 2008 financial crisis to a teenager?"
+    },
+    {
+        "origin": "Can India regain control in PoK areas?",
+        "similar": "Can India regain POK?"
+    },
+    {
+        "origin": "What would happen if you submerged your arm in fresh water for a month?",
+        "similar": "What would happen if you put your hand in water for a month?"
+    },
+    {
+        "origin": "What is the human body?",
+        "similar": "What is a human body?"
+    },
+    {
+        "origin": "Why do dogs get \"\"stuck\"\" together after mating?",
+        "similar": "Why do dogs get stuck in the bitches after mating?"
+    },
+    {
+        "origin": "What is the difference between the Scripting language and programming languages?",
+        "similar": "What is the difference between scripting languages and programming languages, explained with examples?"
+    },
+    {
+        "origin": "Is PM Narendra Modi the brand ambassador of Reliance Jio?",
+        "similar": "Why is Narendra Modi promoting Reliance Jio?"
+    },
+    {
+        "origin": "Before the Big Bang was it in complete darkness?",
+        "similar": "What actually existed before the Big Bang?"
+    },
+    {
+        "origin": "Where can I find a surf (Speeded Up Robust Features) MATLAB Code for Keypoint detector and keypoint descriptor?",
+        "similar": "Where can I find Code of SURF keypoint detector & keypoint descriptor in MATLAB?"
+    },
+    {
+        "origin": "How did Donald Trump win the Presidential election?",
+        "similar": "How and Why did Donald Trump win the election?"
+    },
+    {
+        "origin": "How does a 21 year old man loose an erection and or ejaculates quickly?",
+        "similar": "How does a 21 year old man lose an erection and or ejaculate quickly?"
+    },
+    {
+        "origin": "What are things that make Indians sad?",
+        "similar": "India: What are things that make Indians sad? And what are you doing about it?"
+    },
+    {
+        "origin": "How do I hack my wife's phone?",
+        "similar": "I want to hack into my wife's phone. who can help me with reliable hackers?"
+    },
+    {
+        "origin": "If we all evolved from monkeys, then how come monkeys still exist?",
+        "similar": "If human beings evolved from monkeys, why do we still have monkeys today?"
+    },
+    {
+        "origin": "What is the solution to control anger?",
+        "similar": "How do I control my anger and have patience?"
+    },
+    {
+        "origin": "Which is the best joke you have ever heard?",
+        "similar": "What are some of the best jokes?"
+    },
+    {
+        "origin": "Why do still people using their caste names at the end of their names though the caste is bullshit concept?",
+        "similar": "Why do north Indians still use caste names in their names?"
+    },
+    {
+        "origin": "Can people having tattoos donate blood?",
+        "similar": "If I have a tattoo can I donate blood?"
+    },
+    {
+        "origin": "Where and how did you meet your spouse?",
+        "similar": "If you are in a serious relationship, where or how did you meet your partner?"
+    },
+    {
+        "origin": "Biswapati Sarkar: When will the music of Pitchers be released?",
+        "similar": "Biswapati Sarkar: When will you release the soundtracks of Pitchers?"
+    },
+    {
+        "origin": "There are always people who say that they don't trust Wikipedia sources. What does Jimmy Wales have to say?",
+        "similar": "What does Jimmy Wales think of people who say Wikipedia is a bad source for correct information?"
+    },
+    {
+        "origin": "How can I get AIR 1 in the IIT-JEE exam?",
+        "similar": "How can I get AIR rank 1 in IIT -advance?"
+    },
+    {
+        "origin": "How cold can the Gobi Desert get, and how do its average temperatures compare to the ones in the Great Basin Desert?",
+        "similar": "How cold can the Gobi Desert get, and how do its average temperatures compare to the ones in the Atacama Desert?"
+    },
+    {
+        "origin": "What would happen if Donald Trump were assassinated after the election?",
+        "similar": "What would happen if both Trump and Pence were assassinated before taking office?"
+    },
+    {
+        "origin": "Which is the best college for BBA?",
+        "similar": "What are the best colleges for bba?"
+    },
+    {
+        "origin": "Is Russia really planning on starting a war with America?",
+        "similar": "Will there be a war between the United States and Russia in 2016?"
+    },
+    {
+        "origin": "How much does it cost to file a patent application?",
+        "similar": "How much does it cost to patent something?"
+    },
+    {
+        "origin": "What are you tired of?",
+        "similar": "What are you sick and tired of?"
+    },
+    {
+        "origin": "What are some best ways to earn money without monetary investment or fixed regular job?",
+        "similar": "What are possible ways to be able to generate a lot of money without a degree?"
+    },
+    {
+        "origin": "How can I study for CFA level 1? And what is the best material?",
+        "similar": "What is the best way for preparing CFA Level - 1 Exam?"
+    },
+    {
+        "origin": "What country has the best cuisine and why?",
+        "similar": "Which country has best cuisine?"
+    },
+    {
+        "origin": "What kind of car did Steve jobs drive?",
+        "similar": "Which car did Steve Jobs use?"
+    },
+    {
+        "origin": "How can I make an extra $2000 this month?",
+        "similar": "What can I do to make an extra $1000?"
+    },
+    {
+        "origin": "How can I use WhatsApp on PC?",
+        "similar": "How can I use WhatsApp in a computer?"
+    },
+    {
+        "origin": "How do I recover my lost Gmail password if I don't have the same number and don't remember the recovery email?",
+        "similar": "How do you rest your rescue password if you don't remember your answers to the sequrity questions?"
+    },
+    {
+        "origin": "What causes addiction?",
+        "similar": "What exactly causes addiction?"
+    },
+    {
+        "origin": "Will foreign students studying in the USA be unwelcomed after Donald Trump is elected as president?",
+        "similar": "What will happen to international students in the US if Donald Trump becomes president?"
+    },
+    {
+        "origin": "How do I enhance my English?",
+        "similar": "How can I improve my communication skills in English?"
+    },
+    {
+        "origin": "What is SAT?",
+        "similar": "What is this SAT?"
+    },
+    {
+        "origin": "What is disease? What is epidemic?",
+        "similar": "What is a disease? What is an epidemic?"
+    },
+    {
+        "origin": "Who is going to win the presidential election?",
+        "similar": "Who do you think will win the 2016 presidential election?"
+    },
+    {
+        "origin": "Was Lee Kuan Yew a dictator?",
+        "similar": "What are the evidences that Lee Kuan Yew wasn't a dictator?"
+    }
+]

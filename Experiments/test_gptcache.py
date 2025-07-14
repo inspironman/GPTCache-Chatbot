@@ -1,7 +1,7 @@
 import os
 import time
 import csv
-import openai  # Version 0.28
+import openai  
 from gptcache import cache, Config
 from gptcache.adapter import openai as gptcache_openai
 from gptcache.embedding import OpenAI

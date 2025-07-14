@@ -19,11 +19,13 @@ SQLITE_PATH = os.path.abspath("sqlite.db")
 FAISS_PATH = os.path.abspath("faiss.index")
 
 # Clean up old files if exist
+
 for f in [SQLITE_PATH, FAISS_PATH]:
     if os.path.exists(f):
         os.remove(f)
 
 # Use OpenAI embedding model
+
 embedding_model = GPTCacheOpenAI(
     api_key=openai_api_key,
     model="text-embedding-3-small"
@@ -39,9 +41,7 @@ cache.init(
     config=Config(similarity_threshold=0.75),  
 )
 
-
 # Load Data
-
 
 with open("similiar_qqp.json", "r", encoding="utf-8") as f:
     full_dataset = json.load(f)
@@ -53,7 +53,6 @@ test_dataset = full_dataset[:1000]
 
 
 # Index similar questions ONLY
-
 
 print("\n Indexing 300 similar questions...")
 for idx, item in enumerate(tqdm(index_dataset)):
@@ -75,7 +74,6 @@ for idx, item in enumerate(tqdm(index_dataset)):
 
 
 # Evaluation loop with corrected logic
-
 
 results = []
 TP = FP = FN = TN = 0
@@ -157,7 +155,6 @@ for idx, item in enumerate(tqdm(test_dataset)):
 
 
 # Metrics
-
 
 precision = TP / (TP + FP) if (TP + FP) else 0
 recall = TP / (TP + FN) if (TP + FN) else 0

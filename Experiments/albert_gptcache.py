@@ -45,7 +45,6 @@ cache.init(
 
 # Load Data
 
-
 with open("similiar_qqp.json", "r", encoding="utf-8") as f:
     full_dataset = json.load(f)
 
@@ -57,7 +56,6 @@ test_dataset = full_dataset[:1000]
 
 # Index similar only (or both, up to you)
 
-
 print("\nIndexing 300 similar questions...")
 for idx, item in enumerate(tqdm(index_dataset)):
     similar = item.get("similar", "")
@@ -68,7 +66,6 @@ for idx, item in enumerate(tqdm(index_dataset)):
 
 
 # Evaluation loop
-
 
 results = []
 TP, FP, FN, TN = 0, 0, 0, 0
@@ -135,7 +132,6 @@ for idx, item in enumerate(tqdm(test_dataset)):
 
 
 # Final metrics
-
 
 precision = TP / (TP + FP) if (TP + FP) else 0
 recall = TP / (TP + FN) if (TP + FN) else 0

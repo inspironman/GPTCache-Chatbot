@@ -1,6 +1,8 @@
 # GRIPS — Semantic LLM Cache & Streaming Dialogue Assistant
 
-**GRIPS** is a FastAPI + GPTCache + FAISS + SentenceTransformers semantic caching system that serves paraphrased LLM queries from local vector memory in milliseconds and streams fresh responses from **Groq** (`openai/gpt-oss-20b`) only on cache misses.
+> **Research Origin:** Developed as part of the **GRIPS Research Programme at Zhejiang University**, investigating semantic caching architectures for Large Language Models using **GPTCache**.
+
+**GRIPS** is a semantic caching research & production dialogue system built on **GPTCache**, **FastAPI**, **FAISS**, **SQLite**, and **SentenceTransformers**. It serves paraphrased LLM queries from local vector memory in milliseconds and streams fresh responses from **Groq** (`openai/gpt-oss-20b`) only on cache misses.
 
 ---
 

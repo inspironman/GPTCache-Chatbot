@@ -12,8 +12,7 @@ from sentence_transformers import SentenceTransformer
 
 
 # Setup
-
-
+COSINE_THRESHOLD = 0.75  # Cosine similarity threshold for unit-normalized vectors
 SQLITE_PATH = os.path.abspath("sqlite.db")
 FAISS_PATH = os.path.abspath("faiss.index")
 
@@ -27,19 +26,19 @@ embedding_model = SentenceTransformer("paraphrase-albert-small-v2")
 
 # Normalized embedding function
 def embed(texts):
-    vecs = embedding_model.encode(texts)
-    vecs = normalize(vecs)
-    return vecs
+    vecs = embedding_model.encode(texts, normalize_embeddings=True)
+    return np.asarray(vecs, dtype=np.float32)
 
-# Initialize cache
+# Initialize data manager
+data_manager = get_data_manager(
+    CacheBase("sqlite", db_path=SQLITE_PATH),
+    VectorBase("faiss", dimension=768, index_path=FAISS_PATH)
+)
 cache.init(
     embedding_func=embed,
-    data_manager=get_data_manager(
-        CacheBase("sqlite", db_path=SQLITE_PATH),
-        VectorBase("faiss", dimension=768, index_path=FAISS_PATH)
-    ),
+    data_manager=data_manager,
     similarity_evaluation=SearchDistanceEvaluation(),
-    config=Config(similarity_threshold=0.5)  # you can tune this
+    config=Config(similarity_threshold=COSINE_THRESHOLD),
 )
 
 
@@ -54,15 +53,18 @@ index_dataset = full_dataset[:300]
 test_dataset = full_dataset[:1000]
 
 
-# Index similar only (or both, up to you)
-
+# Batch-encode and index similar questions
 print("\nIndexing 300 similar questions...")
-for idx, item in enumerate(tqdm(index_dataset)):
-    similar = item.get("similar", "")
-    if not isinstance(similar, str) or not similar.strip():
-        continue
-    emb = embed([similar]).reshape(1, -1)
-    cache.data_manager.save(similar, f"ID_{idx}", emb[0])
+index_items = [
+    (idx, item["similar"].strip())
+    for idx, item in enumerate(index_dataset)
+    if isinstance(item.get("similar"), str) and item["similar"].strip()
+]
+index_texts = [text for _, text in index_items]
+index_embs = embed(index_texts)
+
+for (idx, similar), emb in zip(tqdm(index_items), index_embs):
+    cache.data_manager.save(similar, f"ID_{idx}", emb)
 
 
 # Evaluation loop
@@ -90,10 +92,12 @@ for idx, item in enumerate(tqdm(test_dataset)):
     result = "None"
     distance = 1.0
 
-    if search_results and len(search_results[0]) >= 2:
+    if search_results and len(search_results[0]) >= 2 and int(search_results[0][1]) >= 0:
         distance, raw_id = search_results[0]
+        # For unit-normalized vectors, FAISS L2 returns squared L2: d^2 = 2 * (1 - cos)
+        cosine_sim = 1.0 - (float(distance) / 2.0)
 
-        if distance <= 0.5:  # TUNING 
+        if cosine_sim >= COSINE_THRESHOLD:
             cache_data = cache.data_manager.s.get_data_by_id(int(raw_id))
             if cache_data and cache_data.answers:
                 result = cache_data.answers[0].answer

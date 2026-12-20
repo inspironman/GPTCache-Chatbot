@@ -1,1001 +1,1001 @@
-Test #,Origin Question,Expected ID,Returned ID,Result Type,Distance,Time(s)
-1,Can you pass a urine test for meth in 4 days?,ID_0,ID_0,True Positive,0.5315,0.6758
-2,Why is Donald Trump nasty and why do people actually like him?,ID_1,ID_1,True Positive,0.5666,0.4676
-3,What are some good tips for self study?,ID_2,ID_2,True Positive,0.2063,0.5211
-4,Is the concept of backpropagation in neural networks a phenomenon actually observed in the brain?,ID_3,ID_3,True Positive,0.4760,0.4769
-5,Is talcum powder cancerous?,ID_4,ID_4,True Positive,0.1881,0.4830
-6,Is there any hard proof of life after death?,ID_5,ID_147,False Positive,0.3407,0.5985
-7,What is rice puller metal?,ID_6,ID_6,True Positive,0.4747,0.5258
-8,What is the best social media analysis tool and why?,ID_7,ID_7,True Positive,0.2279,0.4947
-9,"What is the food you can eat every day for breakfast, lunch and dinner?",ID_8,ID_8,True Positive,0.7379,0.4914
-10,Which football team has the biggest fan base?,ID_9,ID_9,True Positive,0.1389,0.4906
-11,"What does apathy feel like? Looking for detail, ed answers?",ID_10,ID_10,True Positive,0.1402,0.7287
-12,What are the effective ways to increase the willpower?,ID_11,ID_11,True Positive,0.1674,0.4655
-13,What is your writing process on Quora?,ID_12,ID_12,True Positive,0.5293,0.5279
-14,When will Dribbble release a write API?,ID_13,ID_13,True Positive,0.1573,0.5828
-15,Do long distance relationships work?,ID_14,ID_14,True Positive,0.1513,0.4734
-16,Why do people ask question on Quora that can be easily and definitively answered by Googling?,ID_15,ID_15,True Positive,0.2729,0.4787
-17,How important is education?,ID_16,ID_16,True Positive,0.0708,0.4801
-18,In what ways is it possible to disprove the theory of evolution?,ID_17,ID_17,True Positive,0.4249,0.5617
-19,What are the best institutions to learn Python in Hyderabad?,ID_18,ID_18,True Positive,0.2144,0.5251
-20,What's the best way to learn python on my own?,ID_19,ID_19,True Positive,0.4717,0.5064
-21,What happen if we drink liquid oxygen?,ID_20,ID_20,True Positive,0.1140,0.5251
-22,How can I learn from my failures?,ID_21,ID_21,True Positive,0.2517,0.4573
-23,Why do you love her?,ID_22,ID_22,True Positive,0.3844,0.5404
-24,How do they make a hydrogen bomb?,ID_23,ID_23,True Positive,0.1916,0.4998
-25,Will Rs. 2000 currency note really come with A GPS chip? Or it is just a rumor?,ID_24,ID_24,True Positive,0.3389,0.5062
-26,"Do you dream in color, or black and white?",ID_25,ID_25,True Positive,0.1801,0.5486
-27,Where will the next major war be fought in the next half century?,ID_26,ID_26,True Positive,0.3734,0.5477
-28,What is the average package of mechanical engineers in PSUs?,ID_27,ID_27,True Positive,0.1390,0.4935
-29,How Latent Semantic Analysis can be used for text document clustering?,ID_28,ID_28,True Positive,0.5742,0.4897
-30,What are a wolverine's predators?,ID_29,ID_29,True Positive,0.1971,0.4780
-31,How do you stop a German Shepherd/Golden Retriever mix puppy from chewing your shoes?,ID_30,ID_30,True Positive,0.3738,0.5017
-32,What should you do with really old computers?,ID_31,ID_31,True Positive,0.2055,0.4534
-33,What will you do if I run away with your sister?,ID_32,ID_32,True Positive,0.0492,0.5426
-34,How should we react on Uri camp terror attack?,ID_33,ID_33,True Positive,0.6776,0.5008
-35,How do you get a book published?,ID_34,ID_34,True Positive,0.6306,0.5182
-36,What is the best website Design company in Hyderabad?,ID_35,ID_35,True Positive,0.0896,0.4535
-37,What should I do one day before an exam?,ID_36,ID_36,True Positive,0.3466,0.5503
-38,Is Modi ruining India?,ID_37,ID_37,True Positive,0.1215,0.4711
-39,How do I download a complete playlist from YouTube?,ID_38,ID_38,True Positive,0.3719,0.6646
-40,"After our 1st date that lasted only 90 mins for dinner, he tried to kiss me and texted saying he had...",ID_39,ID_39,True Positive,0.6235,0.5252
-41,"Can the European Union survive Brexit, or will it break up?",ID_40,ID_40,True Positive,0.2664,0.5144
-42,Is there any evidence that extraterrestrial beings exist?,ID_41,ID_41,True Positive,0.2511,0.5283
-43,"How do you drive from Edmonton to Auckland, and how do notable features of the route compare with th...",ID_42,ID_42,True Positive,0.4219,0.5430
-44,Who really is the richest man in the world?,ID_43,ID_43,True Positive,0.2336,0.6054
-45,What is the best book to learn about human behaviour?,ID_44,ID_44,True Positive,0.1717,0.6434
-46,"Have you worn an unused plastic garbage, trash, bin bag/liner as clothing?",ID_45,ID_45,True Positive,0.1737,0.4966
-47,What is the aim of religions?,ID_46,ID_46,True Positive,0.1535,1.0066
-48,Someone blocked me on Instagram. How do I unblock myself from their account?,ID_47,ID_47,True Positive,0.2622,0.5889
-49,Can you get high in the slightest bit if you accidentally ingest a few microscopic specks of weed?,ID_48,ID_48,True Positive,0.1711,0.4511
-50,What is John von Neumann famous for?,ID_49,ID_49,True Positive,0.2069,0.5001
-51,What are some really delicious vegetarian recipes?,ID_50,ID_50,True Positive,0.1804,0.4441
-52,What is rape culture?,ID_51,ID_51,True Positive,0.2766,0.5034
-53,How can I get the funding for my startup without revealing my idea?,ID_52,ID_52,True Positive,0.6701,0.4670
-54,How can I learn math?,ID_53,ID_53,True Positive,0.2995,0.4982
-55,Why do dogs pee on vehicle tyres?,ID_54,ID_54,True Positive,0.0791,0.4831
-56,Why is Aamir Khan not attending any awards functions?,ID_55,ID_55,True Positive,0.2996,0.4466
-57,What language is iOS built on?,ID_56,ID_56,True Positive,0.0970,0.5181
-58,What are some ways to guarantee a lucid dream?,ID_57,ID_57,True Positive,0.4192,0.5323
-59,Where can I get a database of family offices in the U.S.?,ID_58,ID_58,True Positive,0.0415,0.6492
-60,How do Burmese and Siamese cats look like?,ID_59,ID_59,True Positive,0.3704,0.4745
-61,Is Donald Trump the 666 Antichrist?,ID_60,ID_60,True Positive,0.4436,0.5112
-62,What are the features of a good laptop?,ID_61,ID_61,True Positive,0.3014,3.4576
-63,What are some unknown facts of Jayalalitha(Amma)?,ID_62,ID_62,True Positive,0.2825,0.4249
-64,How many days are needed to learn JavaScript?,ID_63,ID_63,True Positive,0.2396,0.4818
-65,How should I earn money online working from home?,ID_64,ID_64,True Positive,0.5027,0.5168
-66,How winning money from YouTube?,ID_65,ID_65,True Positive,0.5564,0.4450
-67,Why does Quora mark so many questions as needing improvement?,ID_66,ID_66,True Positive,0.0273,0.4628
-68,What is a j2ee?,ID_67,ID_67,True Positive,0.5157,0.4909
-69,How do I make my girlfriend happy on her birthday?,ID_68,ID_68,True Positive,0.2342,0.6001
-70,What are some of the biggest misconceptions of all times?,ID_69,ID_69,True Positive,0.3811,0.4891
-71,What are the best hip-hop songs?,ID_70,ID_70,True Positive,0.4504,0.4908
-72,Is it okay to marry a man two months younger than you?,ID_71,None,False Negative,0.9000,0.5117
-73,What's your favourite anime? And why?,ID_72,ID_72,True Positive,0.1722,0.6476
-74,How can I learn machine learning?,ID_73,ID_73,True Positive,0.2473,0.7038
-75,What was the best movie of the 20th century?,ID_74,ID_74,True Positive,0.2165,0.5097
-76,How do Optical Image Stabilization and Digital Image Stabilization differ?,ID_75,ID_75,True Positive,0.2340,0.8195
-77,"How does economy of India get affected by bannig 500,1000 rupee notes?",ID_76,ID_76,True Positive,0.3879,0.5392
-78,Who do you think will win the 2016 Presidential Election?,ID_77,ID_77,True Positive,0.4673,0.4490
-79,What is the best method to learn language?,ID_78,ID_97,False Positive,0.2333,0.9816
-80,What are the best sites for learn English for beginners..?,ID_79,ID_79,True Positive,0.4696,0.4416
-81,Which are the best stocks for trading in 2017?,ID_80,ID_80,True Positive,0.2717,2.5673
-82,Who are the best photographers of all time?,ID_81,ID_81,True Positive,0.1053,0.5062
-83,What advice would you give to 16 year old you?,ID_82,ID_82,True Positive,0.1067,0.4800
-84,What are the main differences between amino acids and proteins?,ID_83,ID_83,True Positive,0.1593,0.5117
-85,What is the salary of software engineer in India per month?,ID_84,ID_84,True Positive,0.2466,0.4880
-86,How do I know when a girl is interested in me?,ID_85,ID_85,True Positive,0.2073,0.4886
-87,What are best job portals in india?,ID_86,ID_86,True Positive,0.3126,0.5168
-88,How do I prepare for JEE Advanced?,ID_87,ID_87,True Positive,0.2355,0.5144
-89,How do I fix a PS3 controller?,ID_88,ID_88,True Positive,0.1393,0.6176
-90,How do I reduce anxiety?,ID_89,ID_89,True Positive,0.0961,0.5736
-91,How will a boy know whether a girl likes him or not?,ID_90,ID_90,True Positive,0.5353,0.5399
-92,What are the best laptops within 30000?,ID_91,ID_91,True Positive,0.2777,0.4772
-93,What's credit card fraud?,ID_92,ID_92,True Positive,0.1609,0.5933
-94,How much storage does the human brain have?,ID_93,ID_93,True Positive,0.1992,0.8952
-95,I'm an American citizen. Can I help my niece get the US citizenship?,ID_94,ID_94,True Positive,0.2754,0.4842
-96,What is the wildest thing you have ever done in life?,ID_95,ID_95,True Positive,0.1833,0.5898
-97,What is the best marketing automation tool for small and mid-size companies?,ID_96,ID_96,True Positive,0.0090,0.4817
-98,What's the most efficient way to learn any language?,ID_97,ID_97,True Positive,0.1386,0.5101
-99,What is the strangest food you have ever eaten and did you enjoy it?,ID_98,ID_98,True Positive,0.2098,0.4800
-100,How does the HP OfficeJet 4620 Airprint compare to the HP DesignJet T795 44-in Printer?,ID_99,ID_99,True Positive,0.3038,0.5288
-101,Which is the best online test series for banking exams?,ID_100,ID_100,True Positive,0.0450,0.4940
-102,What are the benefits of one sided love?,ID_101,ID_101,True Positive,0.0160,0.5228
-103,How is Tom Hanks in person? What type of person is he?,ID_102,ID_102,True Positive,0.1522,0.5169
-104,What are the culture differences between Chinese and Western?,ID_103,ID_272,False Positive,0.1743,0.4863
-105,"What was the significance of the battle of Somme, and how did this battle compare and contrast to th...",ID_104,ID_104,True Positive,0.4817,0.5100
-106,Which are some of the interesting facts about Antarctica and what are the research works going on in...,ID_105,ID_105,True Positive,0.5407,0.5311
-107,Can I restore my deleted emails from a Gmail account?,ID_106,ID_106,True Positive,0.3581,0.5392
-108,Which is the best social media for business?,ID_107,ID_107,True Positive,0.2220,0.4428
-109,"What is that one thing you would change in your life, if you could travel back in time?",ID_108,ID_108,True Positive,0.3145,0.5228
-110,Are Jews descended from the Israelites?,ID_109,ID_109,True Positive,0.3815,0.4492
-111,What is your favorite movie to watch on Halloween night?,ID_110,ID_110,True Positive,0.4959,0.4811
-112,How do you delete a question on Quora?,ID_111,ID_111,True Positive,0.0657,0.4965
-113,Why doesn't anyone reply to my questions on Quora?,ID_112,ID_112,True Positive,0.3823,0.8536
-114,Do bad things happen to good people? Or do bad things create good people?,ID_113,ID_113,True Positive,0.3113,0.5437
-115,My friend told me he loves me. He does have a girlfriend. I love him. What should I do?,ID_114,ID_114,True Positive,0.1646,0.5662
-116,What is your New Year Resolution for 2017?,ID_115,ID_115,True Positive,0.2604,0.8982
-117,Why did the Nazis want to wipe out the Jews?,ID_116,ID_116,True Positive,0.4856,0.4596
-118,Are there any legitimate psychics?,ID_117,ID_117,True Positive,0.0468,0.5311
-119,What should I do when I have nothing to do at the office?,ID_118,ID_118,True Positive,0.1362,0.4918
-120,How do subsistence and commercial farming compare and contrast?,ID_119,ID_119,True Positive,0.2999,0.4471
-121,What are the good websites to learn C programming for begineer?,ID_120,ID_120,True Positive,0.6882,0.4447
-122,How do I know when I'm in love?,ID_121,ID_121,True Positive,0.0921,0.4829
-123,What are some mind-blowing technologies things that exist that most people don't know about?,ID_122,ID_122,True Positive,0.2089,0.4542
-124,When is too late for a career change?,ID_123,ID_123,True Positive,0.1181,0.4789
-125,What are some tricks to book cheap air tickets in India?,ID_124,ID_124,True Positive,0.2070,0.5076
-126,How can I lose weight effectively?,ID_125,ID_268,False Positive,0.6228,0.5336
-127,How I can speak English with fluency?,ID_126,ID_126,True Positive,0.7406,0.5231
-128,How can I find my career goal and dream career?,ID_127,ID_127,True Positive,0.2265,0.4626
-129,Why Spotify is not available in India?,ID_128,ID_267,False Positive,0.1086,0.4428
-130,What is the best rap song ever made?,ID_129,ID_70,False Positive,0.7357,0.4892
-131,How can you define life in 2 words?,ID_130,ID_130,True Positive,0.3647,0.5161
-132,Where can I read old Superman comic books?,ID_131,ID_131,True Positive,0.0234,0.4205
-133,Should India go for war with Pakistan?,ID_132,ID_132,True Positive,0.0991,0.5385
-134,What does it feel like to be a detective?,ID_133,ID_133,True Positive,0.1223,0.4985
-135,How exactly is the proposed GST bill beneficial for our economy?,ID_134,ID_134,True Positive,0.3768,0.4676
-136,What is the funnies name you have ever heard?,ID_135,ID_135,True Positive,0.6125,0.6154
-137,Which eCommerce platform allows multiple vendors?,ID_136,ID_136,True Positive,0.2831,0.4398
-138,"Why did J.D. Salinger write """"The Catcher in the Rye""""?",ID_137,ID_137,True Positive,0.6772,0.6869
-139,What is best way to make money online?,ID_138,ID_138,True Positive,0.5765,0.5242
-140,Why is the theme of the time travel so fascinating?,ID_139,ID_139,True Positive,0.3305,0.4836
-141,How do engines work?,ID_140,ID_140,True Positive,0.4282,0.4961
-142,How good is IRNSS against GPS?,ID_141,ID_141,True Positive,0.3885,0.5038
-143,Do most women enjoy sex?,ID_142,ID_142,True Positive,0.2585,0.5790
-144,What is the best book title you've ever come across?,ID_143,ID_143,True Positive,0.6128,0.4490
-145,How do I prepare for CAT 2017 from now?,ID_144,ID_144,True Positive,0.2438,0.4590
-146,What si it really like to have a child?,ID_145,ID_145,True Positive,0.1582,0.5368
-147,Why are my logical questions marked as needing clarification?,ID_146,ID_146,True Positive,0.4593,0.4545
-148,Is there any scientific evidence of life extending after death?,ID_147,ID_147,True Positive,0.4015,0.4828
-149,What is the future of the Aam Aadmi Party?,ID_148,ID_148,True Positive,0.0809,0.4996
-150,How I can speak English fluently?,ID_149,ID_149,True Positive,0.6132,0.5045
-151,What is the best TV series and why?,ID_150,ID_150,True Positive,0.3219,0.4717
-152,How can Sanskrit language be developed as a programming language for computer?,ID_151,ID_151,True Positive,0.4086,0.5193
-153,Why should I not hire you?,ID_152,ID_152,True Positive,0.1551,0.5078
-154,How can I stop myself from watching porn?,ID_153,ID_153,True Positive,0.1845,0.5050
-155,What is the origin of the Sanskrit language?,ID_154,ID_154,True Positive,0.0358,0.4746
-156,How can I ask out a girl who works at the grocery store?,ID_155,ID_155,True Positive,0.5615,0.6963
-157,"Is there any science behind the rule """"Add Pasta to boiling water""""?",ID_156,ID_156,True Positive,0.4689,0.5161
-158,How do I ask question on Quora anonymously?,ID_157,ID_157,True Positive,0.2684,0.4728
-159,Which books are the best to improve vocabulary skills?,ID_158,ID_158,True Positive,0.2554,0.4192
-160,How do I get into University of Toronto?,ID_159,ID_159,True Positive,0.3246,0.5244
-161,Is there a black hole in the center of our galaxy?,ID_160,ID_160,True Positive,0.3773,0.4943
-162,How is the epicentre of an earthquake determined?,ID_161,ID_161,True Positive,0.4580,0.4668
-163,How do I break up with my girlfriend?,ID_162,ID_162,True Positive,0.0323,0.5011
-164,What are the different parts that make up your leg? What function do they serve?,ID_163,ID_163,True Positive,0.2963,0.4650
-165,Why do parents want their kids to become a doctor?,ID_164,ID_164,True Positive,0.3169,0.4996
-166,Is Zee news a BJP owned channel?,ID_165,ID_165,True Positive,0.6773,0.5335
-167,"If Trump becomes president, he said he will overturn the same sex marriage decision by the supreme c...",ID_166,ID_166,True Positive,0.5170,0.4797
-168,Why is Manaphy always panicking in Pokemon ranger and the temple of the sea?,ID_167,ID_167,True Positive,0.3288,0.5435
-169,How do I pass an ETG test?,ID_168,ID_168,True Positive,0.4342,0.6124
-170,Why do Americans often drive slowly in the left lane?,ID_169,ID_169,True Positive,0.3973,0.4656
-171,Are soulmates real? If so when will I know that I found her?,ID_170,ID_170,True Positive,0.3366,0.4931
-172,How can we make our life simpler?,ID_171,ID_171,True Positive,0.4676,0.5190
-173,Is there proof that alien life exists?,ID_172,ID_41,False Positive,0.1857,0.7380
-174,How do you get rid of 'super lice'?,ID_173,ID_173,True Positive,0.3973,0.4809
-175,What is the funniest joke you have ever read heard or listened?,ID_174,ID_174,True Positive,0.2865,0.4835
-176,Is unifunds.com legit?,ID_175,ID_175,True Positive,0.0881,0.4523
-177,What is the best way to imagine extra dimensions?,ID_176,ID_176,True Positive,0.4477,0.6101
-178,How do vinegar and baking soda react?,ID_177,ID_177,True Positive,0.2654,0.5105
-179,Which is the best website to download TV shows?,ID_178,ID_178,True Positive,0.3393,0.5731
-180,Why doesn't the Indian government ban Chinese products & services permanently instead of asking its ...,ID_179,ID_179,True Positive,0.6772,0.5541
-181,What are the requirements for selection into MIT?,ID_180,ID_180,True Positive,0.4193,0.4987
-182,What is Hillary Clinton's view towards China's expanding ambition in the South China sea?,ID_181,ID_181,True Positive,0.2801,0.5071
-183,Can you make your penis larger at the age of 27?,ID_182,ID_182,True Positive,0.6770,0.4543
-184,What is Reddit and how do I use it?,ID_183,ID_183,True Positive,0.4718,0.6889
-185,What is the name of England's cricket team?,ID_184,ID_184,True Positive,0.0495,0.8745
-186,"If I want to learn more about philosophy, which books should I read?",ID_185,ID_185,True Positive,0.2118,0.5000
-187,Are twin flames real?,ID_186,ID_186,True Positive,0.2951,0.6685
-188,What are the components required to build a mobile jammer? Request,ID_187,ID_187,True Positive,0.0921,0.5170
-189,How can learn English?,ID_188,ID_188,True Positive,0.5367,0.4897
-190,Which is your favourite film in 2016?,ID_189,ID_189,True Positive,0.4772,0.4985
-191,What are the most interesting tech startups in New York City?,ID_190,ID_190,True Positive,0.2522,0.5105
-192,What is the most beautiful word in the English language and why?,ID_191,ID_191,True Positive,0.3193,0.4900
-193,"Which single fact, made public before the inauguration, could potentially lead to resignation of the...",ID_192,ID_192,True Positive,0.3376,0.5178
-194,Why am I blocked from asking questions under anonymous basis on Quora?,ID_193,ID_193,True Positive,0.2918,0.5944
-195,Who is the better candidate for being the President of the United States of America: Hillary Clinton...,ID_194,ID_194,True Positive,0.2607,0.7062
-196,How is it that the hubble space telescope can see something 13.4 billion light years away but can't ...,ID_195,ID_195,True Positive,0.4872,0.6013
-197,What is the best science documentary you have ever watched?,ID_196,ID_196,True Positive,0.2247,0.5248
-198,What is the best book to read to learn Java?,ID_197,ID_197,True Positive,0.2392,0.4634
-199,What are smelling salts and how do they work?,ID_198,ID_198,True Positive,0.2744,0.4964
-200,Is God white?,ID_199,ID_199,True Positive,0.2950,0.5005
-201,Why did Arnab Goswami Resigned?,ID_200,ID_200,True Positive,0.3941,0.4527
-202,What is the craziest thing you have ever done in your lifetime?,ID_201,ID_201,True Positive,0.1256,0.5350
-203,Why are all flamingos pink?,ID_202,ID_202,True Positive,0.0682,0.5550
-204,Which is the best bike in Royal Enfield series?,ID_203,ID_203,True Positive,0.0799,0.4417
-205,How did you make the world a better place today?,ID_204,ID_204,True Positive,0.6978,0.5010
-206,How can I become a Nascar driver?,ID_205,ID_205,True Positive,0.1533,0.4537
-207,What are some examples of an inclined plane that help explain what it is?,ID_206,ID_206,True Positive,0.3846,0.4982
-208,Why my life sucks?,ID_207,ID_207,True Positive,0.3339,0.5798
-209,Why isn't Mark Zuckerberg active in Quora?,ID_208,ID_208,True Positive,0.1438,0.5041
-210,Who is the most inspirational person to you?,ID_209,ID_209,True Positive,0.1645,1.5246
-211,Why do sports people drink out of shoes?,ID_210,ID_210,True Positive,0.5189,0.4680
-212,What are the best one-minute life hacks?,ID_211,ID_211,True Positive,0.0561,0.4954
-213,"Which is the best QuickBooks Tech Support Number in New York, USA?",ID_212,ID_212,True Positive,0.3628,0.7114
-214,How can I Remotely hack a mobile phone?,ID_213,ID_213,True Positive,0.4429,0.5949
-215,What is it like to be a homosexual in India?,ID_214,ID_214,True Positive,0.1391,0.5361
-216,"What is the Sahara, and how do the average temperatures there compare to the ones in the Dasht-e Kav...",ID_215,ID_215,True Positive,0.4223,0.4861
-217,What were the main causes behind the start of World War 2 and how did the world react?,ID_216,ID_216,True Positive,0.6811,0.4446
-218,What is the working principle of a cloth washing machine?,ID_217,ID_217,True Positive,0.3305,0.5334
-219,What are some mind-blowing iPhone/Android gadgets that most people don't know about?,ID_218,ID_122,False Positive,0.4004,0.5102
-220,How did military tactics work during the Seven Years War and Napoleonic Wars?,ID_219,ID_219,True Positive,0.3916,0.4510
-221,"As I begin to take in that Donald Trump has been elected President, do you think he may actually be ...",ID_220,ID_220,True Positive,0.6630,0.4738
-222,What are the the best ways of learning about artificial Intelligence?,ID_221,ID_221,True Positive,0.2800,0.6253
-223,If you follow someone on Instagram can they see how many times you have viewed their profile?,ID_222,ID_222,True Positive,0.3088,0.6056
-224,How do I reset my gmail password when I forgot without phone number and recovery mail?,ID_223,ID_223,True Positive,0.3582,0.5969
-225,What is Volkswagen doing with all the TDI cars it buys back?,ID_224,ID_224,True Positive,0.2501,0.4407
-226,Is there any list of Hackathons in Bay Area for 2016?,ID_225,ID_225,True Positive,0.2159,0.4721
-227,Is Hillary Clinton’s lead in the popular vote totally represented by her overwhelming lead in Califo...,ID_226,ID_226,True Positive,0.4859,0.5382
-228,What is the Modi's values?,ID_227,ID_227,True Positive,0.2678,0.4834
-229,CALL@@@@@### US Talk@AVG^! |! ^1800*@251*@4919 AVG Antivirus Tech Support phone number?,ID_228,ID_228,True Positive,0.3416,0.5514
-230,Who is Napoleon?,ID_229,ID_229,True Positive,0.0807,0.4745
-231,"Can we live and enjoy life without our beloved and dangerous absolutes (for example, heaven/hell, tr...",ID_230,ID_230,True Positive,0.1180,0.8668
-232,"My friend says that """"the European Union is going down in flames"""". How much truth is there to this ...",ID_231,None,False Negative,0.8653,0.5575
-233,What does Hillary Clinton plan to do to prevent illegal immigrants from entering the country?,ID_232,ID_232,True Positive,0.4167,0.4648
-234,What food do I give a pitweiler puppy?,ID_233,ID_233,True Positive,0.6695,0.6093
-235,What are the easy ways to earn money online?,ID_234,ID_138,False Positive,0.2652,0.4590
-236,Is there any way to stop terrorism?,ID_235,ID_235,True Positive,0.3203,0.9660
-237,Why is Saltwater Taffy candy imported in Spain?,ID_236,ID_236,True Positive,0.4749,0.4566
-238,How does a trebuchet work?,ID_237,ID_237,True Positive,0.1615,0.4668
-239,Which is the most developed country in Latin America?,ID_238,ID_238,True Positive,0.2410,0.4921
-240,"I don't have a proof of address, how do I apply for pan card?",ID_239,ID_239,True Positive,0.6212,0.5785
-241,What does it mean if a dog vomits white foam?,ID_240,ID_240,True Positive,0.3687,0.5010
-242,How do you become a very good writer?,ID_241,ID_241,True Positive,0.2185,0.4888
-243,How many people are in the USA?,ID_242,ID_242,True Positive,0.2031,0.5854
-244,Are there any ancient civilizations that still exist in the world?,ID_243,ID_243,True Positive,0.3595,0.5280
-245,What is the brief comparison of KMC in Manipal and Mangalore?,ID_244,ID_244,True Positive,0.1681,0.5118
-246,What are some of the best substitutes for wine in cooking?,ID_245,ID_245,True Positive,0.3389,0.4872
-247,Which language should I learn after I learned Python?,ID_246,ID_246,True Positive,0.1521,0.5032
-248,Would you rather be book smart or street smart?,ID_247,ID_247,True Positive,0.1311,0.5346
-249,How does magnesium oxide react with water?,ID_248,ID_248,True Positive,0.0995,0.4782
-250,What is your favourite movie quote and why?,ID_249,ID_249,True Positive,0.5344,0.6063
-251,How do I get call girls in hyderabad?,ID_250,ID_250,True Positive,0.1031,0.5185
-252,How people learn to hack?,ID_251,ID_251,True Positive,0.5506,0.6745
-253,Are robots taking over all of our jobs?,ID_252,ID_252,True Positive,0.4037,0.4821
-254,What is that one thing you wanted to do?,ID_253,ID_253,True Positive,0.4986,0.7686
-255,Is dog really a best friend to humans?,ID_254,ID_254,True Positive,0.3573,0.5306
-256,"I am a student of Electrical engineering,what are career options after B.tech excluding IES?",ID_255,ID_255,True Positive,0.4858,0.5106
-257,Why do people ask questions on Quora that are easily to find answers too on Google?,ID_256,ID_256,True Positive,0.2085,0.4304
-258,Can someone download a whole playlist from YouTube?,ID_257,ID_38,False Positive,0.4212,0.5180
-259,How did we end up with probably two most disliked presidential candidates in the history of the Unit...,ID_258,ID_258,True Positive,0.6810,0.5873
-260,What is marketing strategy?,ID_259,ID_259,True Positive,0.2533,0.4916
-261,How do I stop growing taller?,ID_260,ID_260,True Positive,0.0461,0.5057
-262,How do you know you are in love with someone?,ID_261,ID_121,False Positive,0.2660,0.5391
-263,Just how small is an atom?,ID_262,ID_262,True Positive,0.0658,0.4547
-264,What is the difference between backend and frontend development?,ID_263,ID_263,True Positive,0.3401,0.5031
-265,What's the dumbest thing you believed as a kid?,ID_264,ID_264,True Positive,0.1057,0.4932
-266,How do I lose weight in 1 months?,ID_265,ID_265,True Positive,0.2519,0.4902
-267,Why did you join Quora? What are some good reasons to join?,ID_266,ID_266,True Positive,0.2231,0.6156
-268,Is Spotify available in India?,ID_267,ID_267,True Positive,0.1114,0.4942
-269,Can you offer me any advice on how to lose weight?,ID_268,None,False Negative,0.8072,0.4528
-270,Why does Quora keep deleting my answers which include a link?,ID_269,ID_269,True Positive,0.0562,0.4931
-271,What are the cons of sweatshops?,ID_270,ID_270,True Positive,0.2738,0.4964
-272,How does modern Greek language differ from ancient Greek?,ID_271,ID_271,True Positive,0.2536,0.5254
-273,What is biggest difference between Chinese and Western cultures?,ID_272,ID_272,True Positive,0.1646,0.5106
-274,How do we observe planets with radio telescopes?,ID_273,ID_273,True Positive,0.3435,0.5441
-275,Why do Rottweiler/Boxer mixes bark at mirrors?,ID_274,ID_274,True Positive,0.2894,0.4731
-276,Will banning Rs.500 and Rs.1000 notes help to solve black money and corruption?,ID_275,ID_275,True Positive,0.2674,0.4346
-277,How do I overcome smartphone addiction?,ID_276,ID_276,True Positive,0.3299,0.4593
-278,How do I get over someone?,ID_277,ID_277,True Positive,0.2661,0.4958
-279,Why is Achanakmar Wildlife Sanctuary so famous in Chhattisgarh?,ID_278,ID_278,True Positive,0.0793,0.7029
-280,Are we near World War 3?,ID_279,None,False Negative,0.7986,0.4467
-281,What are the pros and cons of the German Shepherd dog?,ID_280,ID_280,True Positive,0.1688,0.6410
-282,"What were the major effects of the cambodia earthquake, and how do these effects compare to the Vall...",ID_281,ID_281,True Positive,0.3736,0.5036
-283,What are some of your favourite poems?,ID_282,ID_282,True Positive,0.5733,0.4476
-284,What are the functions of an IAS officer?,ID_283,ID_283,True Positive,0.0613,0.6603
-285,Which are the best methods to learn a language?,ID_284,ID_97,False Positive,0.2773,0.5060
-286,How can you calculate your total annual income?,ID_285,ID_285,True Positive,0.2709,0.9092
-287,How did you teach your children to read?,ID_286,ID_286,True Positive,0.5436,0.5287
-288,Are Web developers also considered software developers?,ID_287,ID_287,True Positive,0.0521,0.5998
-289,Where does get mica used in buildings?,ID_288,ID_288,True Positive,0.1443,0.4512
-290,Find the equation of a circle which touches the coordinate axes and whose centre lies on a line x-2y...,ID_289,ID_289,True Positive,0.0157,0.4843
-291,Who will win the 2016 presidential election?,ID_290,ID_290,True Positive,0.4444,0.5191
-292,How does the concept of free will contradict the concept of time travel?,ID_291,ID_291,True Positive,0.2527,0.5735
-293,What was the best day of your life?,ID_292,ID_292,True Positive,0.1706,0.5313
-294,Which is the best cosmetic brand in India?,ID_293,ID_293,True Positive,0.0748,0.5186
-295,Is it possible to have black hole inside a black hole?,ID_294,ID_294,True Positive,0.1856,0.5592
-296,Is it too late to say sorry?,ID_295,ID_295,True Positive,0.1693,0.4553
-297,"Which language is """"The Universal Language""""?",ID_296,ID_296,True Positive,0.3042,0.5242
-298,What is the best method to remove old stretch marks?,ID_297,ID_297,True Positive,0.3196,0.4675
-299,What do you think about Modi government banning 500 & 1000 currency note from 9th November?,ID_298,ID_298,True Positive,0.3567,0.5007
-300,Who will win upcoming USA election?,ID_299,ID_299,True Positive,0.1005,0.5663
-301,How do I learn python online?,None,ID_19,False Positive,0.4667,0.4796
-302,How do you fix a broken iPhone 4 external speaker?,None,None,True Negative,1.2449,0.4846
-303,How can I immigrate to the US?,None,None,True Negative,0.9431,0.5272
-304,Why doesn't food without table salt in it taste good?,None,None,True Negative,1.2446,0.5159
-305,What would happen if every human on earth jumped at the same time?,None,None,True Negative,1.3769,0.4496
-306,Which tech companies give out the best bonuses?,None,None,True Negative,0.9951,0.6114
-307,"If the universe starts shrinking, would the time go backwards or would it just be the same?",None,None,True Negative,1.2400,0.5079
-308,Creative Commons: Where can I find good CC-licensed music?,None,None,True Negative,1.3639,0.4956
-309,Which method is most effective to drive traffic to webpage? And why? (in 150-160 Words),None,None,True Negative,1.1368,0.5315
-310,What does a dopamine reuptake inhibitor do? How is it used?,None,None,True Negative,1.5097,0.5204
-311,"Is it appropriate for my kids to watch """"Pewdiepie""""?",None,None,True Negative,1.4029,0.4840
-312,What are the most embarrassing moments in life?,None,None,True Negative,1.1112,1.0488
-313,Why is Saltwater Taffy candy imported in Hong Kong?,None,ID_236,False Positive,0.4060,0.5158
-314,Is Toronto a safe city?,None,None,True Negative,1.1472,0.4700
-315,How can we earn money online without investment?,None,ID_138,False Positive,0.5276,0.6290
-316,What are the major movie blogs?,None,None,True Negative,1.1937,0.5903
-317,How do 2-way speakers work?,None,None,True Negative,1.4281,0.4918
-318,What is an easy way make money online?,None,ID_138,False Positive,0.3186,0.8573
-319,What are the best MBA coaching institutes in Delhi?,None,None,True Negative,1.1307,0.5003
-320,In what ways is Hillary Clinton corrupt?,None,None,True Negative,1.0973,0.5638
-321,How can I make friends in middle school?,None,None,True Negative,1.0237,0.5398
-322,What some useful cmd commands in Windows?,None,None,True Negative,1.2609,0.5282
-323,Can I lose 25 pounds in 3 months?,None,ID_265,False Positive,0.7369,0.5281
-324,Why did Quora add little icons to the home feed (October 2016)?,None,None,True Negative,1.0010,0.7273
-325,How can one find a Mentor in life?,None,None,True Negative,1.1397,0.5190
-326,What are some of the best or most effective self-help books on building self-esteem and confidence?,None,None,True Negative,1.1214,0.4413
-327,"How do we say """"thank you"""" in your language?",None,None,True Negative,1.4174,0.4930
-328,Have you ever seen any ghost?,None,None,True Negative,1.2904,0.4860
-329,Narendra Modi government's performance is good or bad?,None,None,True Negative,0.7866,0.4873
-330,What is the difference between an extrovert and an introvert?,None,None,True Negative,1.2776,0.4912
-331,What are some examples of companies with interesting business models?,None,None,True Negative,1.1556,0.5167
-332,Is it the right time to invest in the Indian stock market via mutual funds? I have 2 lacs.,None,None,True Negative,1.1870,0.4841
-333,Which is best time to visit Kanyakumari?,None,None,True Negative,1.3451,0.5671
-334,How do I prepare for ecet?,None,None,True Negative,0.9508,1.5089
-335,What are the best ways to retain the content of the non-fiction books that you read?,None,None,True Negative,1.1357,0.4962
-336,"What is sociological imagination, and who developed this concept?",None,None,True Negative,1.4529,0.6737
-337,Should Hillary Clinton be in prison?,None,None,True Negative,1.0823,0.6504
-338,How do I concentrate better in my studies?,None,None,True Negative,0.7959,0.5678
-339,Why can't we produce oxygen like trees from CO2 and reduce global warming?,None,None,True Negative,1.3260,0.7520
-340,What's your favorite TV series?,None,None,True Negative,0.7722,0.5276
-341,What is the best way to get funding for a startup?,None,None,True Negative,0.7541,0.4345
-342,How can you get rid of stretch marks created by losing weight?,None,ID_297,False Positive,0.7060,0.5131
-343,How is linear algebra applied in computer science?,None,None,True Negative,1.3124,0.4539
-344,How do you cook frozen tilapia fillets?,None,None,True Negative,1.3953,0.5405
-345,Do aliens even exist?,None,ID_41,False Positive,0.6602,214.1670
-346,"Where can I get best assistance in Sydney for lighting repairs, installation & design?",None,None,True Negative,1.2612,0.9046
-347,What are some good books one should read in their 20's?,None,None,True Negative,1.1030,0.5337
-348,What time is good for gym workout? Morning or evening?,None,None,True Negative,1.4263,0.4652
-349,Why did Mulayam Singh Yadav sack his son Akhilesh Yadav from his party Samajwadi Party?,None,None,True Negative,1.3426,0.4915
-350,What happen when we die?,None,None,True Negative,0.9660,0.6011
-351,How do porn stars get paid?,None,None,True Negative,1.2096,0.4649
-352,Can I see my video viewers on Instagram?,None,ID_222,False Positive,0.5778,0.4413
-353,Will you marry a non-virgin girl?,None,None,True Negative,1.3959,0.4984
-354,Is it possible to have a dream in a dream?,None,None,True Negative,0.7865,0.7470
-355,How does it feel when the teacher asks one to leave the class ?,None,None,True Negative,1.3792,0.5344
-356,Is it difficult for a foreigner to use chopsticks?,None,None,True Negative,1.3452,0.4495
-357,When did you first think you were gay?,None,None,True Negative,1.1767,0.5162
-358,How can I write a private message to one of the users of Quora?,None,ID_157,False Positive,0.6723,0.5365
-359,Is it possible to get over depression without medicine or therapy?,None,None,True Negative,1.1387,0.4271
-360,How do I lose 30 pounds?,None,ID_125,False Positive,0.6412,0.5224
-361,How can I expand my IQ?,None,None,True Negative,1.1130,0.4628
-362,Did you know that even Werewolves have Sensory Overload?,None,None,True Negative,1.1815,0.4435
-363,Which was the best Bollywood movie of 2016 so far?,None,ID_189,False Positive,0.5048,0.5370
-364,Which is the best API for generating term document matrix in Java?,None,None,True Negative,1.1054,0.5144
-365,What are some reasons caffeine might make you tired?,None,None,True Negative,1.3759,0.5939
-366,How can I learn how to play violin?,None,None,True Negative,1.1620,0.5039
-367,Can I lose 25 pounds in 3 months?,None,ID_265,False Positive,0.7369,0.5270
-368,What is the best way to commit suicide in India?,None,None,True Negative,1.0435,0.5056
-369,If I take Amphetamines drugs prescribed by a doctor for my ADHD will that cause brain damage after a...,None,None,True Negative,1.4503,0.5265
-370,How do I get rid off from porn addiction?,None,ID_153,False Positive,0.4671,0.5032
-371,What's the difference between the iPhone 6 and the iPhone 6s?,None,None,True Negative,1.4313,0.5054
-372,How one can write answers anonymously on Quora?,None,ID_157,False Positive,0.2780,0.4811
-373,Can I see who viewed my videos on Instagram?,None,ID_222,False Positive,0.4497,0.4779
-374,Who's your favourite anime character?,None,ID_72,False Positive,0.6108,0.4985
-375,Why did Trump win the election?,None,ID_1,False Positive,0.6078,0.4975
-376,What will be the best SEO strategies in 2017?,None,None,True Negative,0.9963,0.4736
-377,"How will introduction of new INR 500,1000,2000 in place of old Rs 500 & 1000 curb future black money...",None,ID_275,False Positive,0.4891,0.5657
-378,Daniel Ek: When is Spotify coming to india?,None,ID_128,False Positive,0.3862,0.5192
-379,What charges require a grand jury to bring indictment?,None,None,True Negative,1.5198,0.4668
-380,What is the best gift you are ever received?,None,None,True Negative,1.1993,0.4991
-381,Is there really a cure for all cancer?,None,None,True Negative,1.1282,0.5084
-382,What is the EM drive? How does it work?,None,None,True Negative,1.2698,0.4867
-383,Is creatine a safe supplement?,None,None,True Negative,1.4053,0.4348
-384,What are some additional important courses to do for a mechanical engineer?,None,None,True Negative,1.0672,0.4229
-385,Is there no life on other planets?,None,None,True Negative,0.9304,0.4980
-386,As a student how can you be restorer?,None,None,True Negative,1.2842,0.5257
-387,How can I learn how to play the piano?,None,None,True Negative,1.1123,0.4332
-388,What posting will I get if I clear the SSC exams?,None,None,True Negative,1.2738,0.4404
-389,"Does it hurt to have sex for the first time? If so, why?",None,None,True Negative,1.0575,0.4613
-390,How do I get refund of advance token money paid against resale property deal?,None,None,True Negative,1.3720,0.4713
-391,What are the best horror movies on Netflix right now?,None,None,True Negative,0.9714,0.4599
-392,Who will win the 2016 presidential election?,ID_290,ID_290,True Positive,0.4445,0.7590
-393,Which video call app is good?,None,None,True Negative,1.3813,0.5075
-394,What qualities make for a good cup of coffee?,None,None,True Negative,1.3496,0.5109
-395,Which places should I visit in Andaman and Nicobar island?,None,None,True Negative,1.2191,0.4782
-396,How can we protect the environment?,None,None,True Negative,0.7837,0.4271
-397,Should india remove its embassy from Nepal?,None,None,True Negative,1.2099,0.4861
-398,Can I see who viewed my profile on WhatsApp?,None,ID_222,False Positive,0.6749,0.5249
-399,What is the easiest and painless way to commit suicide?,None,None,True Negative,1.0995,0.4606
-400,How do I repair a cracked Apple iPad screen?,None,None,True Negative,1.3176,0.4848
-401,Is there life on other planets? Are there recent studies that support your answer?,None,None,True Negative,0.8827,0.4506
-402,What if I don’t join Accenture after accepting offer letter?,None,None,True Negative,1.2748,0.4359
-403,Which is better for me: whey protein or mass gainer?,None,None,True Negative,1.4229,0.4836
-404,What measures are taken by pornstars to ensure they well not get pregnant?,None,None,True Negative,1.2756,0.4473
-405,What is the best book for gate preparation?,None,None,True Negative,0.9597,0.4938
-406,Is it possible to die from too much coffee?,None,None,True Negative,1.3086,0.4463
-407,How do I not feel discouraged that there are so many people better than me in several ways?,None,None,True Negative,1.2762,0.4860
-408,Is there any chance to increase height in between 20-25 years of age?,None,None,True Negative,0.9432,0.4435
-409,What's the difference between nite and night?,None,None,True Negative,1.3537,0.4842
-410,What are some of the funniest names ever heard?,None,ID_135,False Positive,0.4631,0.4553
-411,What was it like to write for Seinfeld?,None,None,True Negative,1.2846,0.4419
-412,How are computer games made?,None,None,True Negative,1.2824,0.4983
-413,what would happen if it rotates in the opposite direction?,None,None,True Negative,1.4560,0.4380
-414,How can I gain thousands of Twitter followers?,None,None,True Negative,1.2062,0.4924
-415,Why is Saltwater taffy candy imported in Switzerland?,None,ID_236,False Positive,0.4099,0.5094
-416,How can I delete my Quora account in one minute?,None,ID_111,False Positive,0.4747,0.5025
-417,Why are people on Quora so obsessed by IQ and intelligence?,None,None,True Negative,0.9269,0.4670
-418,Will there really be any war between India and Pakistan over the Uri attack? What will be its effect...,None,None,True Negative,0.7636,0.5816
-419,"If everyone over 18 died, what would happen?",None,None,True Negative,1.3544,0.8086
-420,What is salary of IBPS PO?,None,None,True Negative,1.0733,0.4747
-421,Why is manaphy whining?,None,ID_167,False Positive,0.6575,0.4691
-422,Will there always be web hosting that will support php?,None,None,True Negative,1.3605,0.4800
-423,How come there are so many stupid questions on Quora?,None,ID_15,False Positive,0.5630,0.4999
-424,What should anyone do to increase their presence of mind?,None,None,True Negative,0.9747,0.4385
-425,How do I earn from Quora?,None,ID_12,False Positive,0.5446,0.4887
-426,How can I make High quality video with small file size?,None,None,True Negative,1.3214,0.4760
-427,What is a CPU's main function and use?,None,None,True Negative,1.3835,0.4663
-428,Which are the best fiction books to be read?,None,None,True Negative,0.9895,0.4856
-429,How do I stop feeling guilty for something I did a while ago?,None,None,True Negative,1.0065,0.6489
-430,How can I trim my cat's mustache?,None,None,True Negative,1.3284,0.4679
-431,Who is your favorite Star Trek character and why?,None,None,True Negative,0.9901,0.4218
-432,Why do Quorans ask simple factual questions that can be answered with a single search on Google?,None,ID_15,False Positive,0.5889,0.5237
-433,How many scientists believe in Evolution?,None,None,True Negative,1.0595,0.5015
-434,Has anyone used sendmoney24.com to transfer money before?,None,None,True Negative,1.1966,0.4539
-435,What software do people at Pixar use for design and animation?,None,None,True Negative,1.4013,0.5622
-436,I don't know anything about coding. Where should I start?,None,None,True Negative,0.9116,0.4546
-437,How do I concentrate better on my studies?,None,None,True Negative,0.7853,0.5566
-438,What are some of the best metal songs?,None,None,True Negative,0.8830,0.5447
-439,Can I recover my email if I forgot the password?,None,ID_223,False Positive,0.6457,0.5227
-440,What is the best laptop in 50000 in India?,None,ID_91,False Positive,0.4391,0.4872
-441,"What is the most """"illegal"""" thing you've done and gotten away with?",None,None,True Negative,0.8144,0.4951
-442,What do you think about Modi government banning 500 & 1000 currency note from 9th November?,ID_298,ID_298,True Positive,0.3567,0.5427
-443,Can I learn martial arts on my own?,None,None,True Negative,1.0239,0.4697
-444,How do I find angel investors?,None,None,True Negative,0.9413,0.4482
-445,Why should one celebrate birthdays?,None,None,True Negative,1.2015,0.6002
-446,Why is sex before marriage a sin?,None,None,True Negative,1.4405,0.4673
-447,"What is the Sahara, and how do the average temperatures there compare to the ones in the Chihuahuan ...",None,ID_215,False Positive,0.3564,0.4946
-448,What is the best movie of all time? (In your opinion),None,ID_150,False Positive,0.6751,0.4575
-449,Why do people ask questions on Quora that are easily to find answers too on Google?,ID_256,ID_256,True Positive,0.2085,0.4686
-450,What are the best arguments against suicide for a person that feels there is no hope?,None,None,True Negative,1.2042,0.4834
-451,Can I earn money on Quora?,None,ID_12,False Positive,0.6462,0.5202
-452,Is there a working emulator for nintendo 2ds?,None,None,True Negative,1.5031,0.4414
-453,What are your new year resolutions’2017?,None,ID_115,False Positive,0.5213,0.5334
-454,Has there ever been a guy who cums glass?,None,None,True Negative,1.4275,0.5564
-455,What is light made up of?,None,None,True Negative,1.4057,0.4705
-456,How similar are Philippine President Rodrigo Duterte and U.S. presidential candidate Donald Trump?,None,None,True Negative,0.9380,0.4042
-457,Which are the best classified websites?,None,None,True Negative,1.2053,0.4902
-458,Who are the best tattoo artists in Bangalore?,None,None,True Negative,1.1552,0.6132
-459,Why are you looking for a new opportunity?,None,None,True Negative,1.1663,0.4483
-460,Is astrology true? Should we believe it or not?,None,None,True Negative,1.1660,0.4475
-461,How can I withdraw money from neteller as I got some real money in the account?,None,None,True Negative,1.2650,0.4551
-462,"What is the Sahara, and how do the average temperatures there compare to the ones in the Taklamakan ...",None,ID_215,False Positive,0.3177,0.4914
-463,Should people over 95 not be allowed to vote?,None,None,True Negative,1.3734,0.4476
-464,How is B. Tech Biotechnology at SRM University?,None,None,True Negative,1.3220,0.4830
-465,How do I remove dandruff permanently?,None,None,True Negative,0.8209,0.5047
-466,What steps can I take to improve my writing skills?,None,ID_241,False Positive,0.5809,0.5294
-467,Are there people who had successful long distance relationships? Can you tell me about your successf...,None,None,True Negative,0.7727,0.4656
-468,"What was the significance of the battle of Somme, and how did this battle compare and contrast to th...",None,ID_104,False Positive,0.5240,0.5024
-469,What are the specialities of this new 2000 rs note?,None,None,True Negative,0.9482,0.5443
-470,How do I reduce my weight?,None,ID_268,False Positive,0.6880,0.4651
-471,What are the best success motivation books?,None,None,True Negative,0.9823,0.4448
-472,Did Hitler personally kill anyone?,None,None,True Negative,1.1733,0.4240
-473,I want to improve my English?,None,ID_188,False Positive,0.4099,0.5319
-474,Why do most people after war have PTSD?,None,None,True Negative,1.3744,0.4871
-475,How can I build traffic for my website?,None,None,True Negative,1.1966,0.4160
-476,"How come traffic from Quora comes up as """"direct / none"""" in my Google Analytics reports?",None,None,True Negative,0.9805,0.5747
-477,What is the easiest and painless way to commit suicide?,None,None,True Negative,1.0995,0.4796
-478,What are the safety precautions on handling shotguns proposed by the NRA in Alaska?,None,None,True Negative,1.5979,0.5272
-479,"Do you believe in an afterlife? If so, why?",None,None,True Negative,0.8399,0.5451
-480,Why are there so many anonymous questions on Quora?,None,ID_15,False Positive,0.6146,0.7499
-481,Are REITS a good long-term investment and why?,None,None,True Negative,1.0897,0.6206
-482,"Why do people say """"God bless you""""?",None,None,True Negative,1.3485,0.4377
-483,What does an obsession feel like?,None,None,True Negative,1.0355,0.5068
-484,Is the traditional VC model broken?,None,None,True Negative,0.9441,0.4395
-485,Is there any human that can fly?,None,None,True Negative,1.2607,0.4412
-486,What makes the GoPro so popular and versatile when there are thousands of other camera models?,None,None,True Negative,1.2937,0.5193
-487,What is the difference between PHP and Node.js?,None,None,True Negative,1.1612,0.4304
-488,"Are business cards effective, why or why not?",None,None,True Negative,1.2911,0.4839
-489,"I wanna start preparing for ias exam, how should I proceed?",None,None,True Negative,0.8579,0.4516
-490,How do you determine the mass number of an isotope?,None,None,True Negative,1.4383,0.4653
-491,What should you check before purchase domain and hosting?,None,None,True Negative,1.3919,0.4596
-492,"Where can I get best flavors, designs and decorations for cupcakes at Gold Coast?",None,None,True Negative,1.3936,0.4881
-493,What is the worst thing ever to happen to you?,None,None,True Negative,0.9740,0.6771
-494,What are the top books every writer should read (any genre)?,None,None,True Negative,1.0716,0.4625
-495,Is reservation necessary in jobs and other educational competitive exams in India?,None,None,True Negative,1.1560,0.5077
-496,Is NIIT Delhi good for a digital marketing course?,None,None,True Negative,1.1487,0.4143
-497,Which are the best earphones to buy under Rs.200?,None,None,True Negative,1.0980,0.4865
-498,How do I get an internship at Google india?,None,None,True Negative,1.0409,0.5799
-499,"What were the major effects of the cambodia earthquake, and how do these effects compare to the Valp...",None,ID_281,False Positive,0.3184,0.5469
-500,Why are flags on US combat uniforms reversed?,None,None,True Negative,1.5012,0.4564
-501,Did the universe have a beginning? And will it have an end?,None,None,True Negative,1.2900,0.6295
-502,Why is there separate emigration/immigration counter on Indian airports? Does every airport around t...,None,None,True Negative,1.4321,0.5057
-503,"Was Lal Bahadur Shastri poisoned in Tashkent,Uzbekistan,U.S.S.R?",None,None,True Negative,1.4756,0.4318
-504,Are we heading toward World War 3?,None,None,True Negative,0.7533,0.4821
-505,What are the ideal growth stocks to invest in right now?,None,ID_80,False Positive,0.7192,0.4586
-506,Does everything happen for a reason?,None,None,True Negative,0.8403,0.5292
-507,What is the best bicycle to buy in the range of 10k?,None,None,True Negative,1.0229,0.9197
-508,What are some mind blowing facts about the Indian Air Force?,None,None,True Negative,1.2130,0.4626
-509,Where and how did surrealism start? Why did it start?,None,None,True Negative,1.3192,0.4482
-510,What is the hierarchy at McKinsey and Company?,None,None,True Negative,1.4231,0.5242
-511,How do I learn accounting on my own?,None,None,True Negative,0.9934,0.4871
-512,What I should do to manipulate others?,None,None,True Negative,1.2112,0.6594
-513,How do I escape from depression without going to therapists?,None,None,True Negative,0.9917,0.5003
-514,How do I start conversation with a girl at my workspace?,None,None,True Negative,0.8953,0.5012
-515,Why are there no ISIS attacks on Israel?,None,None,True Negative,1.2536,0.4468
-516,Can neutrinos travel faster than the speed of light?,None,None,True Negative,1.3441,0.4883
-517,Why did the US attack Iraq?,None,None,True Negative,1.3974,0.4805
-518,What is the last random act of kindness you did?,None,None,True Negative,1.1289,0.4622
-519,Is Donald trump intelligent?,None,None,True Negative,0.8013,0.4652
-520,What is exact reason for the conflict between Israel and Palestine?,None,None,True Negative,1.3112,0.4604
-521,Which are the great examples of presence of mind?,None,None,True Negative,1.1738,0.4509
-522,What are some of the best books to prepare for ntse?,None,None,True Negative,1.0071,0.4419
-523,How can one stop masturbating for good?,None,ID_153,False Positive,0.6009,0.7414
-524,Where can I learn C language online with nice user interface?,None,None,True Negative,0.8523,0.7302
-525,Does McDonald's have a secret menu?,None,None,True Negative,1.4110,0.5189
-526,What is the best way to deal with the boss?,None,None,True Negative,1.1722,0.5008
-527,What should I do if my dog tried to bite me?,None,None,True Negative,0.9625,0.5929
-528,Can white hair turn into black hair?,None,None,True Negative,1.3032,0.5446
-529,How should I start my preparation for the IAS exam?,None,None,True Negative,0.7517,0.5216
-530,"What is the difference between the word, """"grey"""" and """"gray""""?",None,None,True Negative,1.1618,0.5590
-531,What is the name of a good web design company in Delhi?,None,ID_35,False Positive,0.6956,0.5081
-532,"How do I retrieve my IRCTC username and password, without having to confirm my email?",None,None,True Negative,1.0189,0.6323
-533,What is the difference between a connotation and a denotation?,None,None,True Negative,1.2598,0.5438
-534,What are the possible implications of Demonetization of 500 and 1000 rupee notes?,None,ID_76,False Positive,0.2718,0.5728
-535,Why do we feel jealous when our loved ones be with other person why are we possessive of them?,None,None,True Negative,1.1775,0.3963
-536,What are some of the best places to visit in Kerala in a span of 5 days?,None,None,True Negative,1.2479,0.4260
-537,What are the craziest things you have ever done on your trips?,None,ID_201,False Positive,0.4820,0.4585
-538,How can I stop procrastination?,None,None,True Negative,0.9354,0.4960
-539,What is the best porn site on the Internet? Why?,None,None,True Negative,1.1709,0.7406
-540,Which are the best books on self help and human psychology?,None,ID_44,False Positive,0.5295,0.4982
-541,Can a state court overrule a decision by the federal court?,None,None,True Negative,1.2074,0.5485
-542,Who are conspiracy theorists?,None,None,True Negative,1.4261,0.4935
-543,What is the main reason for headache?,None,None,True Negative,1.4905,0.6327
-544,How do I get rid of a pimple and its dark spot?,None,None,True Negative,1.1417,0.5007
-545,How do you find purpose in life?,None,None,True Negative,0.9667,0.4905
-546,Why do most people become sad when it rains?,None,None,True Negative,1.3279,0.4447
-547,Do gemstones or Rashi stones really work?,None,None,True Negative,1.2995,0.4569
-548,Are/were mermaids/mermen real?,None,None,True Negative,1.2681,0.7130
-549,What are the embarrassing moment of your life?,None,None,True Negative,1.0286,0.5727
-550,What are benefits of rooting Android phone?,None,None,True Negative,1.1205,0.3976
-551,"What was the scariest moment ever, in your life?",None,None,True Negative,0.9026,0.4739
-552,What steps should I take to become a good game designer?,None,None,True Negative,1.0843,0.4988
-553,How do I lose weight without stopping?,None,None,True Negative,0.7780,0.4847
-554,Which are some of your favourite TV series?,None,None,True Negative,0.9021,0.4528
-555,Why does India have huge population?,None,None,True Negative,1.2692,0.4838
-556,How do I get good marks in exam?,None,None,True Negative,0.8042,0.4507
-557,Is it easier to push or pull?,None,None,True Negative,1.1311,0.5967
-558,"What does it mean men say """"need to take some time"""" in a relationship?",None,None,True Negative,1.3311,0.4350
-559,What is Godrej Emerald thane?,None,None,True Negative,1.3704,0.4778
-560,Can receiving end current be greater than sending end current in medium transmission lines?,None,None,True Negative,1.5752,0.4548
-561,Is Crimea part of Russia now?,None,None,True Negative,1.4794,0.5868
-562,How can I learn English from the beginning?,None,ID_188,False Positive,0.7007,0.5317
-563,Are vacuum fluctuations an energy in a vacuum? Are these virtual particles? How do we know there is ...,None,None,True Negative,1.3079,0.4779
-564,How do you make easy money online?,None,ID_138,False Positive,0.2702,0.4950
-565,What is your favourite historical movie?,None,None,True Negative,1.0889,0.4481
-566,I want to write a book - where should I start?,None,None,True Negative,0.9727,0.5080
-567,Can earth survive?,None,None,True Negative,1.3138,0.4681
-568,Is Narendra Modi Donald Trump of India?,None,None,True Negative,0.8598,0.5613
-569,Why do people use Quora instead of Google to find answers to questions?,None,ID_256,False Positive,0.3819,0.4384
-570,How can I contact Jay Carney?,None,None,True Negative,1.4451,0.5162
-571,What is the funniest joke you've ever heard or read?,None,ID_174,False Positive,0.3080,0.4730
-572,Which reference books are best to crack IIT chemistry?,None,None,True Negative,1.0108,0.4670
-573,What are some good ideas to make a YouTube video about?,None,None,True Negative,0.8741,0.4543
-574,"What is the Sahara, and how do the average temperatures there compare to the ones in the Kalahari De...",None,ID_215,False Positive,0.3220,0.7494
-575,Are the wwe fights scripted and fake?,None,None,True Negative,1.4493,0.4711
-576,Should I buy the IPhone 6s or Samsung Galaxy s7?,None,None,True Negative,1.2991,0.4792
-577,What is the best spell in Harry Potter?,None,None,True Negative,1.2441,0.4577
-578,What are the best laptops around 50k?,None,ID_91,False Positive,0.5856,0.5012
-579,What is the difference between python coding and scripting?,None,None,True Negative,1.2213,0.4867
-580,Why does discrimination exist?,None,None,True Negative,1.2295,0.5010
-581,How can I increase the traffic to a website?,None,None,True Negative,1.1920,0.4151
-582,What are some mind-blowing Car tools that exist that most people don't know about?,None,ID_122,False Positive,0.3702,0.5483
-583,How can I find out if my wife is cheating on me?,None,None,True Negative,1.1404,0.5097
-584,Why is that the news channels broadcast advertisements all at the same time?,None,None,True Negative,1.2418,0.5081
-585,Who is the next Michael Jackson?,None,None,True Negative,1.3391,0.4572
-586,What are the applications of surface area in real life?,None,None,True Negative,1.0443,0.5287
-587,How do I find the PUK code my LG TacFone?,None,None,True Negative,1.3654,0.5443
-588,How will the PM of India bring the black money from Swiss bank accounts?,None,None,True Negative,1.0165,0.4539
-589,Why is ISRO very successful?,None,None,True Negative,0.8444,0.4350
-590,Which is the best field in engineering in future?,None,None,True Negative,1.0330,0.4854
-591,What can I learn from your life?,None,None,True Negative,1.0133,0.4643
-592,What are some ideas of a new business with low investment to start in India?,None,None,True Negative,1.1276,0.4635
-593,Are there really holes at the geographic north and south poles?,None,None,True Negative,1.2668,0.4864
-594,Why is Spontaneous Human Combustion considered to be a supernatural phenomenon rather than a biologi...,None,None,True Negative,1.2776,0.5411
-595,Is there infinite energy in zero point energy and infinite virtual particles in vacuum energy? Is th...,None,None,True Negative,1.2340,0.5510
-596,What dog breed has the strongest bite pressure? How is this determined?,None,None,True Negative,1.1902,0.4985
-597,Was the Egyptian god Horus really born on December 25?,None,None,True Negative,1.3937,0.4555
-598,What are the safety precautions on handling shotguns proposed by the NRA in Alaska?,None,None,True Negative,1.5978,0.4699
-599,What do you think about the Indian Government policy of not circulating INR 500 and INR 1000?,None,ID_298,False Positive,0.5418,0.4886
-600,How will real estate prices be affected in India after banning of 500 and 1000 rupees notes?,None,ID_76,False Positive,0.5030,0.5464
-601,How should I improve my English speaking and writing skills?,None,ID_188,False Positive,0.4620,0.4568
-602,Can you buy a car safely from eBay or Craigslist? How would you go about doing it?,None,None,True Negative,1.3849,0.4321
-603,How do I create own search engine?,None,None,True Negative,1.2498,0.5130
-604,What should I do to reduce weight?,None,ID_265,False Positive,0.6665,0.5705
-605,What's your New Year 2017 resolution?,None,ID_115,False Positive,0.4043,0.4698
-606,What are the best programming languages to learn today?,None,ID_246,False Positive,0.6813,0.4942
-607,How can one earn money online without investment?,None,ID_138,False Positive,0.5359,0.4414
-608,How did Corridor Digital make their stop motion videos?,None,None,True Negative,1.2506,0.5136
-609,What do you think of the decision by the Indian Government to demonetize 500 and 1000 rupee notes?,None,ID_298,False Positive,0.0518,0.5834
-610,How do I add an image to a question on Quora?,None,ID_12,False Positive,0.6710,0.4966
-611,Which are the top Digital marketing agences in India?,None,None,True Negative,0.9899,0.4745
-612,What is the fastest way to get a PAN card?,None,ID_239,False Positive,0.5458,0.5051
-613,How is GST beneficial for a common man?,None,ID_134,False Positive,0.4313,0.5667
-614,How do you know if someone is a psychopath? I am feeling like I am a psychopath of some sort? I don'...,None,None,True Negative,1.1340,0.4695
-615,What is the difference between scripting language and web technology?,None,None,True Negative,1.0680,0.4943
-616,What is the best way to lose calories fast?,None,None,True Negative,0.8193,0.4695
-617,Instagram (product): How can I know who visits my Instagram profile?,None,ID_222,False Positive,0.6770,1.0770
-618,How I can I logout from Quora?,None,ID_111,False Positive,0.5321,0.5242
-619,How can I recover data on a broken iPhone?,None,None,True Negative,1.2973,0.5048
-620,"As a novice writer, what are some tips to get beyond writer's block?",None,None,True Negative,0.8415,0.4129
-621,Why do people ask questions on Quora that are easily answerable via a quick internet search?,None,ID_15,False Positive,0.3067,0.5345
-622,Why do people ask questions on Quora that are easily to find answers too on Google?,ID_256,ID_256,True Positive,0.2085,0.4465
-623,What are the easy ways to earn money online?,ID_234,ID_138,False Positive,0.2652,0.4693
-624,What is your favorite Prabhas movie and why?,None,None,True Negative,1.1322,0.4210
-625,What is/are your New Year resolutions for 2017?,None,ID_115,False Positive,0.4385,0.5266
-626,How do I reduce my anger?,None,ID_89,False Positive,0.5887,0.4998
-627,What is your worst birthday memory? Why?,None,None,True Negative,1.0106,0.4273
-628,Do you believe in free will?,None,None,True Negative,0.8618,0.4496
-629,Can skipping increase my height?,None,None,True Negative,0.9661,0.4384
-630,"Physically, how does it feel to be old?",None,None,True Negative,1.0925,0.5045
-631,What does it feel like to have a miscarriage?,None,None,True Negative,1.1103,0.6255
-632,What is main difference between synchronous machine and induction motor?,None,None,True Negative,1.2857,0.4357
-633,How can I boost the sale on my E-commerce website?,None,None,True Negative,1.1236,0.4529
-634,What keeps all the 8 planets in a planer orbit? How come the planets not loose their plane?,None,None,True Negative,1.3949,0.4418
-635,What is the best way to prepare for any competitive exam?,None,ID_36,False Positive,0.6335,0.4883
-636,What is the best Hollywood movie of 2016 and why?,None,ID_189,False Positive,0.3932,0.4987
-637,What is the best historical novel?,None,None,True Negative,1.1370,0.5024
-638,What are the best car accessories?,None,None,True Negative,1.2327,0.5767
-639,Which is the best laptop under 40000 INR?,None,ID_91,False Positive,0.3728,0.4976
-640,What's the difference in a wedding between western country and Chinese country?,None,ID_272,False Positive,0.6588,0.5447
-641,Which are the best places in hauz khas?,None,None,True Negative,1.2531,0.5557
-642,"What is the primary, principle purpose of life?",None,None,True Negative,1.0870,1.5543
-643,Who is your favorite musician or band and why?,None,None,True Negative,1.0157,0.4301
-644,How is being transgender not a mental illness?,None,None,True Negative,1.5113,0.4396
-645,Where is the wildest place you ever had sex?,None,ID_95,False Positive,0.6693,0.4780
-646,Why are my logical questions marked as needing clarification?,ID_146,ID_146,True Positive,0.4593,0.5171
-647,What are the remedies of equity?,None,None,True Negative,1.5457,0.4430
-648,How can I speak English more fluently?,None,ID_149,False Positive,0.4920,0.7660
-649,What is the best way to teach children the alphabet?,None,None,True Negative,0.8535,0.4277
-650,Which is the best phone under 15000 Rs.?,None,None,True Negative,0.8482,0.4613
-651,What purpose do you find in life?,None,None,True Negative,0.9441,0.5092
-652,How did you attract your ex to come back?,None,None,True Negative,1.2313,0.5689
-653,"If gay marriage is legal, then what's to stop people who want to reintroduce polygamy?",None,None,True Negative,1.0341,0.4557
-654,What is India's relationship with Bangladesh?,None,None,True Negative,1.0949,0.4947
-655,Why did the Universe get created ?,None,None,True Negative,1.2616,0.4274
-656,How can I Transfer Music from iPhone to Mac without iTunes?,None,None,True Negative,1.4238,0.4529
-657,What are some of the things that make you angry?,None,None,True Negative,1.3898,0.4523
-658,Are there Quorans who ask a question and answer it themselves?,None,None,True Negative,0.9774,0.4937
-659,How does the HP OfficeJet 4620 Airprint compare to the HP DesignJet T795 44-in Printer?,ID_99,ID_99,True Positive,0.3038,0.4760
-660,What are some of the best music albums ever?,None,None,True Negative,1.0158,0.4511
-661,I want to buy the best Android phone. Which one should I buy?,None,None,True Negative,1.1086,0.4537
-662,What ways will you suggest to curb air pollution in delhi? How will they be implemented also?,None,None,True Negative,1.2881,0.4845
-663,What is the current scientific thinking on the cause of homosexuality?,None,None,True Negative,1.2800,0.4692
-664,Are people born smart or do they learn to be smart?,None,None,True Negative,0.9700,0.4567
-665,Is there any way I can contact Keanu Reeves?,None,None,True Negative,1.4041,0.4350
-666,Which book should I start with for the GATE preparation?,None,None,True Negative,1.0556,0.4862
-667,How easily could the US invade the UK?,None,None,True Negative,1.1535,0.4511
-668,How are Kerala and Keralites different from other states in India? What are some achievements unique...,None,None,True Negative,1.2741,0.4658
-669,What is the best way to get rid of acne?,None,None,True Negative,1.1232,0.4382
-670,Have you been scammed? What happened and what did you lose?,None,None,True Negative,1.2612,0.4084
-671,What do you think about ban on Rs. 500 and Rs. 1000 currency notes?,None,ID_298,False Positive,0.3744,0.4643
-672,How do we control our own thoughts?,None,None,True Negative,1.1979,0.4853
-673,What is equilibrium constant?,None,None,True Negative,1.6344,0.4996
-674,How do social work and sociology differ?,None,None,True Negative,1.2675,0.4702
-675,What the best way to improve English?,None,ID_188,False Positive,0.0682,0.4850
-676,Which are the best Bollywood songs ever?,None,None,True Negative,1.1599,0.4691
-677,"What is Delta Charting Group in Tucson, Arizona?",None,None,True Negative,1.5434,0.4685
-678,How does Flipkart make profits?,None,None,True Negative,1.3998,0.4698
-679,Why are Youtube videos not playing? How can I fix this?,None,None,True Negative,1.0548,0.4232
-680,Does green tea really reduces weight?,None,None,True Negative,1.1686,0.4475
-681,"In the end, what seems to be the most important things in life?",None,None,True Negative,1.0298,0.4876
-682,What are some ways to negotiate a higher salary?,None,None,True Negative,1.2856,0.5005
-683,What are some effective study and exam-testing habits or tricks that you would recommend?,None,ID_2,False Positive,0.6547,0.4929
-684,Is it possible to prepare IAS and BANK exam at the same time?,None,None,True Negative,0.9897,0.4423
-685,"With the terrorist attack in Uri, is going to war with Pakistan is the only option left with India ?",None,ID_132,False Positive,0.6177,0.5241
-686,How can I increase my height I am 5'2 and 13 years old?,None,ID_260,False Positive,0.7206,0.5352
-687,What is the most difficult lesson to teach?,None,None,True Negative,1.2150,0.4426
-688,Which are some of the best web series to watch?,None,None,True Negative,1.0145,0.4376
-689,Will the Supreme Court's decision of playing the National Anthem before movie screenings affect your...,None,None,True Negative,1.4361,0.6290
-690,How do Imake huge profits in Nifty?,None,None,True Negative,1.2104,0.6313
-691,What is the expected cutoff for the KVPY 2016?,None,None,True Negative,1.3316,0.4808
-692,What is your favourite painting?,None,None,True Negative,0.9051,0.4691
-693,"Is Federer unlucky that Nadal, the son of the gun was born in the same era?",None,None,True Negative,1.5234,0.4820
-694,Why does airbnb disable accounts?,None,None,True Negative,1.2844,0.4410
-695,What's the quickest way to get rid of belly fat?,None,None,True Negative,0.9980,0.4108
-696,Can trump get elected?,None,None,True Negative,0.7690,0.4314
-697,What's your New Year's resolution for 2017?,None,ID_115,False Positive,0.2625,0.4740
-698,"What is the best, and the shortest way to happiness?",None,None,True Negative,1.1393,0.4301
-699,How do prepare the prelims exam of IBPS PO?,None,None,True Negative,0.9679,0.4700
-700,What is the difference between Jainism and Buddhism?,None,None,True Negative,1.1770,0.4950
-701,Does long distance relationships actually work?,None,ID_14,False Positive,0.1991,0.4737
-702,What are some other movies like Lucy?,None,None,True Negative,1.2051,1.7248
-703,Can i get pregnant the day after my period ends?,None,None,True Negative,1.3816,0.6170
-704,How waves are formed?,None,None,True Negative,1.3892,0.4317
-705,What are the pros and cons of the new GST bill in India?,None,ID_134,False Positive,0.7077,0.6189
-706,How can I get rank in IPCC MAY 2017?,None,None,True Negative,1.1133,0.4922
-707,What are your reasons for voting for Trump?,None,None,True Negative,0.8620,0.4846
-708,What is the scientific evidence to support macro evolution?,None,None,True Negative,1.0191,0.4214
-709,"If Hitler’s Germany hadn’t attacked the Soviet Union, would the Allies have won WW2?",None,None,True Negative,1.3224,0.4534
-710,Who will win the US presidential elections 2016: Hillary Clinton or Donald Trump?,None,ID_194,False Positive,0.3560,0.5215
-711,What is the agenda of isis?,None,None,True Negative,1.3110,0.5068
-712,Do deaf people 'hear' a voice in their head when reading words?,None,None,True Negative,1.3000,0.5849
-713,Does it make sense to ask commercial airline passengers to switchoff cellphones during take-off and ...,None,None,True Negative,1.3777,0.4341
-714,What are the best programming languages to learn today?,None,ID_246,False Positive,0.6813,0.5596
-715,How can I earn money online or have an online job?,None,ID_138,False Positive,0.5064,0.8711
-716,How do I possibly dress like it's the year called 1990 if I'm a guy?,None,None,True Negative,1.4236,0.4711
-717,How you make money?,None,None,True Negative,0.8644,0.4831
-718,What do you feel is the purpose of life?,None,None,True Negative,0.9564,0.4571
-719,Does it turn off a guy to drink 2 4lokos in his car before going into a bar?,None,None,True Negative,1.3140,0.5895
-720,What are the best ways to improve my writing skills in English?,None,ID_188,False Positive,0.3753,0.4672
-721,What are some inspiring short films?,None,None,True Negative,1.1093,0.4385
-722,There are brilliant minds out there who change the whole context of one's questions. How can I avoid...,None,None,True Negative,0.8153,0.5986
-723,How do I know if I got a panic attack?,None,None,True Negative,1.1570,0.4700
-724,How do I draw realistic hair with pencil?,None,None,True Negative,1.4185,0.4657
-725,What is the best way to inprove my English writing ability?,None,ID_188,False Positive,0.3628,0.4268
-726,How is it to not want kids but have one anyways?,None,None,True Negative,0.8965,0.4417
-727,How can you get Hulu free for two months?,None,None,True Negative,1.2734,0.4164
-728,What is the QuickBooks Hosting Support Number?,None,ID_212,False Positive,0.4658,0.4935
-729,What are examples of a rational choice theory?,None,None,True Negative,1.2514,0.4565
-730,"What is the difference between democratic socialism, and social democracy?",None,None,True Negative,1.4152,0.6279
-731,How do I earn money through a blog?,None,None,True Negative,0.7690,0.4564
-732,Where can I learn data structures and algorithms online?,None,None,True Negative,0.9065,0.4474
-733,What are three habits that highly productive people have on a daily basis?,None,None,True Negative,1.2515,0.4950
-734,What are the risks associated with mutual funds? How to reduce such risk?,None,None,True Negative,1.2718,0.4712
-735,Is there any treatment for lactose intolerance?,None,None,True Negative,1.3975,0.5194
-736,What are some of the famous conspiracy theories that came true?,None,None,True Negative,1.2026,0.4694
-737,Why do some people think the Earth is flat?,None,None,True Negative,1.2480,0.4616
-738,What is the best imaginary world in entertainment or literature? ,None,None,True Negative,1.1953,0.7645
-739,How do I deal with conservative parents?,None,None,True Negative,1.3282,0.4947
-740,What are some mind-blowing iPhone/Android gadgets that most people don't know about?,ID_218,ID_122,False Positive,0.4004,0.4794
-741,When I get paid by Paytm by someone how do I transfer it to my bank account?,None,None,True Negative,1.2628,1.0794
-742,What are some tips for getting into a final club at Harvard?,None,None,True Negative,1.0957,0.4685
-743,What are the effects of long term sleep deprivation?,None,None,True Negative,1.4739,0.4289
-744,Who made over 10 million dollars playing poker?,None,None,True Negative,1.2447,0.4231
-745,How one can crack any interview?,None,None,True Negative,1.2188,0.4649
-746,Why did Napoleon invade Russia?,None,None,True Negative,0.9798,0.4546
-747,Will cannabis be legal in California this year?,None,None,True Negative,1.3555,0.4350
-748,What are some good old songs?,None,None,True Negative,0.9159,0.6068
-749,Why do people drive so slowly on the left lane in Hawaii?,None,ID_169,False Positive,0.4471,0.5894
-750,Is it the right time to buy Welspun India for long term?,None,None,True Negative,1.2701,0.4608
-751,What do recruiters value in candidates?,None,None,True Negative,1.2892,0.4867
-752,Is there any scientific proof for the existence of aliens?,None,ID_41,False Positive,0.3723,0.5201
-753,Is there a U.S. public pension fund database?,None,None,True Negative,1.0371,0.4588
-754,How can you delete your Yahoo mail account?,None,None,True Negative,0.9391,1.1717
-755,Why do you waer makeup?,None,None,True Negative,1.2375,0.5034
-756,What is the best way to make a suicide look like an accident?,None,None,True Negative,1.3171,0.5643
-757,Who were the greatest heroes of the Trojan War? How did they became heroes?,None,None,True Negative,1.3319,0.5505
-758,How can I improve my fluency in English to face a more confortable job interview?,None,None,True Negative,0.8119,0.4512
-759,How can I check mobile battery capacity?,None,None,True Negative,1.2951,0.4555
-760,How did you feel when you had sex for the first time?,None,None,True Negative,1.1669,0.5436
-761,How can a person become interesting?,None,None,True Negative,1.1281,0.4863
-762,What are some good unknown computer hacks?,None,None,True Negative,0.8046,0.4502
-763,What is your favorite thing about your life?,None,None,True Negative,0.9802,0.5620
-764,Is required 2000 Rs notes?,None,None,True Negative,0.9372,0.4372
-765,How do I make money flying my drone?,None,None,True Negative,0.9706,0.5096
-766,How much money do I need to live comfortably in New York City?,None,None,True Negative,1.3000,0.4521
-767,Which is the best programming language for a beginner to learn?,None,ID_246,False Positive,0.6737,0.5398
-768,What is GST bill and how it is going to benefit middle class people?,None,ID_134,False Positive,0.6807,0.4536
-769,What's the best online resource to learn C?,None,ID_120,False Positive,0.7076,0.4996
-770,What's the best earphones in India under 2000?,None,None,True Negative,1.0185,0.5459
-771,How do I know someone blocked me on Facebook?,None,None,True Negative,0.8301,0.6645
-772,What are some good Telugu movies?,None,None,True Negative,1.1545,1.1467
-773,Can I become a good doctor with an average IQ?,None,None,True Negative,1.1445,0.7817
-774,How can I create multiple streams of income?,None,None,True Negative,0.9658,0.5559
-775,What do guys find most attractive about a girl?,None,None,True Negative,1.1635,0.4616
-776,How can I be a better person and improve my questions on Quora?,None,ID_12,False Positive,0.6745,0.4935
-777,What is the chance that Trump will become president?,None,None,True Negative,0.8932,0.4970
-778,How can I make money with memes?,None,None,True Negative,0.9881,0.5413
-779,What's Stephen King's writing style?,None,None,True Negative,1.2244,0.4969
-780,What should I do to improve my English ?,None,ID_188,False Positive,0.3024,0.4910
-781,How much money can I earn from the internet?,None,None,True Negative,0.7749,0.5402
-782,What is the solution to control anger?,None,None,True Negative,1.1460,0.5078
-783,Can the sum of two vectors be equal to either vector?,None,None,True Negative,1.4892,0.4650
-784,"Why Central Govt banned old 500 and 1000 Rs note, but issued new 500 and 2000 Rs note?",None,ID_298,False Positive,0.6671,0.7525
-785,What would be the effect on India if Donald Trump really becomes the president of US?,None,None,True Negative,0.9844,0.5253
-786,What is the best online coach for medical post-graduate entrance exam preparation?,None,None,True Negative,0.8954,0.5347
-787,What is triangle law of vector addition?,None,None,True Negative,1.6448,0.9168
-788,How do I getting outsource projects from us?,None,None,True Negative,1.3368,0.5023
-789,Who is the greatest traitor in India?,None,None,True Negative,1.1804,0.4717
-790,Examples for Newtons second law?,None,None,True Negative,1.1100,0.7254
-791,"In English, which sentence has all letters of the alphabet?",None,None,True Negative,1.1658,0.4795
-792,How do I stop being such a racist?,None,None,True Negative,1.1044,0.4773
-793,Is robot a machine or mechanisms?,None,None,True Negative,1.1649,0.4969
-794,How can someone invent a time machine?,None,None,True Negative,0.9735,0.5567
-795,Is a brain transplant theoretically possible?,None,None,True Negative,1.1538,0.5352
-796,What are some secrets which you have never told anybody?,None,None,True Negative,1.1264,0.4676
-797,"In HTML, how do you start a new line?",None,None,True Negative,1.3546,0.5459
-798,What is the best book to read on how to become rich?,None,None,True Negative,1.0090,0.4754
-799,What does it mean when you have your menstrual cycle for two weeks?,None,None,True Negative,1.3434,0.4469
-800,How can I feel love?,None,ID_121,False Positive,0.5795,0.4857
-801,Why was the cross product defined to give a perpendicular vector?,None,None,True Negative,1.5930,0.4943
-802,What is the use of a RS-232 cable?,None,None,True Negative,1.4718,0.4868
-803,How can I get admission in the IITs?,None,ID_180,False Positive,0.5434,0.4738
-804,What are some things about Quora that most of the people don't know?,None,ID_266,False Positive,0.6818,0.7916
-805,What is actual meaning of life?,None,None,True Negative,0.7991,2.6561
-806,How should I loose weight?,None,ID_268,False Positive,0.5336,0.5061
-807,How difficult is it for the average person to become a computer programmer?,None,None,True Negative,1.1707,0.4487
-808,How can I lose 4kg weight?,ID_268,ID_268,True Positive,0.0000,0.4863
-809,What are pi and sigma bonds?,None,None,True Negative,1.5581,0.4157
-810,Can you save money by shopping wisely?,None,None,True Negative,1.3788,0.4694
-811,"Why in your opinion were certain cities able to profit during the industrial era, but not during the...",None,None,True Negative,1.3960,0.4215
-812,Why did you join ISIS?,None,None,True Negative,1.3536,0.4614
-813,What is best way for earning money?,None,ID_64,False Positive,0.5861,0.5141
-814,What is surgical strike by India?,None,None,True Negative,1.0052,0.5085
-815,Is a heavy cricket bat helpful while playing with tennis cricket bat?,None,None,True Negative,1.4641,0.4482
-816,How do you find the percent of two numbers?,None,None,True Negative,1.4626,0.4739
-817,How do I know the person's name seated next to me in flight?,None,None,True Negative,1.4217,0.4637
-818,What would be the best programming language to DIY learn today?,None,ID_246,False Positive,0.7465,0.4933
-819,Can you find someone's name from his photo?,None,None,True Negative,1.0739,0.4948
-820,What is the greatest Christmas song of all time?,None,None,True Negative,1.1728,0.4456
-821,Where can I get best assistance in Sydney for any property purchasing?,None,None,True Negative,1.3882,0.4374
-822,How do I build traffic to my website?,None,None,True Negative,1.2339,0.4377
-823,"Which is better, Coke or Pepsi?",None,None,True Negative,1.3328,0.5455
-824,What are some ways that a Donald Trump presidency may actually be good for America?,None,ID_220,False Positive,0.6106,0.5002
-825,What does receiving anal sex feel like?,None,None,True Negative,1.1838,0.4421
-826,What is the difference between distilled water and purified water?,None,None,True Negative,1.3877,0.4632
-827,How can I stop caring about a girl who doesn't care about me?,None,None,True Negative,0.9793,0.4829
-828,What is the best way to download a movie?,None,None,True Negative,0.8320,0.4553
-829,Why moving iron instruments work on AC and DC supply both but moving coil instruments work only in D...,None,None,True Negative,1.4859,0.4538
-830,Does iPhone 5 sound better than iPod classic?,None,None,True Negative,1.4958,0.5340
-831,How will it affect poor people by banning rs 500 & 1000?,None,ID_76,False Positive,0.6341,0.4887
-832,What was one of your life changing experiences?,None,None,True Negative,0.8155,0.4670
-833,How can I apply to join Accenture?,None,None,True Negative,1.1068,0.4847
-834,"If we had a good first date and he tried to kiss me and texted me right after to say he had fun, why...",None,ID_39,False Positive,0.0733,0.4892
-835,How is everyone doing?,None,None,True Negative,1.3962,0.4446
-836,Is it rude to call Jewish people Jews?,None,None,True Negative,1.2005,0.5055
-837,How is Donald Trump going to make America great again?,None,None,True Negative,0.7993,0.4743
-838,How can I find a good graphic designer?,None,None,True Negative,1.1492,0.4212
-839,How fast do we believe the universe is expanding?,None,None,True Negative,1.3756,0.5115
-840,Why do I want to sleep immediately after an orgasm?,None,None,True Negative,1.2472,0.4128
-841,Why are Republicans against Climate Change evidence?,None,None,True Negative,1.3828,0.5014
-842,Can I play wynk music files in another player?,None,None,True Negative,1.1501,0.5299
-843,Who is the most inspirational person ever?,None,ID_209,False Positive,0.1927,0.4177
-844,How can I dress for a foam party?,None,None,True Negative,1.3204,0.5885
-845,How has Quora improved your life?,None,ID_266,False Positive,0.6315,0.4744
-846,Does love always hurt?,None,None,True Negative,1.1960,0.4552
-847,What are the safety precautions on handling shotguns proposed by the NRA in South Carolina?,None,None,True Negative,1.5209,0.4922
-848,Can India become a developed country from a developing one? Do we really get that day?,None,None,True Negative,1.1205,0.4440
-849,What foods and drinks are widely believed to be aphrodisiacs?,None,None,True Negative,1.2739,0.5555
-850,What are some tools of critical thinking for ethics?,None,None,True Negative,1.1583,0.4570
-851,Which is the best dancing academy in pune?,None,None,True Negative,1.0348,0.4708
-852,How harmful is it if a dog eats a chocolate bar? What should be done?,None,None,True Negative,1.0943,0.7013
-853,What are the safety precautions on handling shotguns proposed by the NRA in Alaska?,None,None,True Negative,1.5978,0.4679
-854,Who would play you in a movie of your life?,None,None,True Negative,1.3120,0.4638
-855,When will you know the result of US 2016 presidential election?,None,ID_290,False Positive,0.6357,0.4968
-856,Do you have any regrets in your life?,None,None,True Negative,0.9596,0.4881
-857,When is the world going to the end?,None,None,True Negative,1.0019,0.5210
-858,How can I go to Google Summer of Code?,None,None,True Negative,1.2936,0.4798
-859,What is the truth behind the Bermuda Triangle?,None,None,True Negative,1.3287,0.5821
-860,How can I locate a person using a cell phone number?,None,None,True Negative,1.1096,0.4674
-861,What is the easiest way to earn money using internet?,None,ID_138,False Positive,0.3607,0.5186
-862,How can you delete your Yahoo Mail ID?,None,None,True Negative,0.9645,0.5176
-863,Meshing in hypermesh?,None,None,True Negative,1.4342,0.4688
-864,Which was the best film of 2016?,None,ID_189,False Positive,0.2904,0.5251
-865,What dog food brand is best for yorkie puppies?,None,ID_233,False Positive,0.5593,0.5259
-866,Which came first: chicken or the egg?,None,None,True Negative,1.4416,0.4505
-867,Why are people on Quora so obsessed with people's high IQs?,None,None,True Negative,0.9585,0.4663
-868,How can you determine the variable cost ratio formula?,None,None,True Negative,1.4663,0.5267
-869,How can I gain weight but also eat healthy?,None,None,True Negative,1.0845,0.5816
-870,What is the best way to avoid procrastination?,None,None,True Negative,0.8939,0.5654
-871,Is it cheaper to buy tickets at the airport or online?,None,None,True Negative,1.0120,0.4703
-872,Reservations is good?,None,None,True Negative,1.4700,0.5014
-873,What is the best book for JEE Mains?,None,ID_87,False Positive,0.6258,0.6376
-874,What was the most embarassing moment because of your clothes?,None,None,True Negative,1.2010,0.4367
-875,Who Invented the internet and how was it first used?,None,None,True Negative,1.3840,0.4885
-876,"What were your experiences when you had """"roll no.1""""?",None,None,True Negative,1.2087,0.5999
-877,How do I contact someone on Quora?,None,ID_111,False Positive,0.6623,0.5176
-878,What are the consequences of ingesting dish soap?,None,None,True Negative,1.1825,0.4626
-879,How reliable are PS3 slims?,None,None,True Negative,1.0781,0.5002
-880,When can we expect rbi assistant 2016 notification?,None,None,True Negative,1.2611,0.4560
-881,How would utilitarianism evaluate the banality of evil (eichmann poses)?,None,None,True Negative,1.3775,0.4275
-882,How can the Big Bang be created by vacuum fluctuations if time didn't exist before the Big Bang?,None,None,True Negative,1.2464,0.4388
-883,What are some interesting things to do when bored?,None,None,True Negative,1.0189,0.4895
-884,How can I train my mind to forget someone I love?,None,None,True Negative,0.7529,0.6949
-885,What is that good logical reason behind scrapping the 1000 Rs. note and introducing the 2000 Rs. not...,None,ID_298,False Positive,0.6791,0.5900
-886,What is the meaning of our life?,None,ID_130,False Positive,0.7074,0.4814
-887,What are adverbs? What are some kind of adverbs?,None,None,True Negative,1.5453,0.6528
-888,What is the purpose of a mail merge and why are they used?,None,None,True Negative,1.4283,0.5799
-889,What did you enjoy most in your undergraduate academic experience?,None,None,True Negative,1.0717,0.4961
-890,How do I cook manchurian?,None,None,True Negative,1.3002,0.5131
-891,How is life like a surgeon?,None,None,True Negative,1.1135,0.5399
-892,How do prepare for IAS for a fresher?,None,ID_283,False Positive,0.7408,0.4905
-893,What is the most beautiful place you have visited?,None,None,True Negative,0.9644,1.0022
-894,What is the difference between rational no. And fractions?,None,None,True Negative,1.5077,0.4012
-895,How do I lose weight?,None,ID_268,False Positive,0.5595,0.5314
-896,Is there an easy way to transfer Google Authenticator codes to a new device?,None,None,True Negative,1.1714,0.5396
-897,Have you ever met a celebrity? Who were they and what were they like?,None,None,True Negative,1.1671,0.5660
-898,Why do most of the developers in Silicon Valley prefer OS X over Linux or Windows?,None,None,True Negative,1.2348,0.4766
-899,How do I know If I'm really in love?,None,ID_121,False Positive,0.1340,0.4543
-900,Why is the suicide rate high in Japan?,None,None,True Negative,1.4034,0.5813
-901,Is there any conspiracy theory proven true?,None,None,True Negative,0.8990,0.7618
-902,What is the derivative of x! (X factorial)?,None,None,True Negative,1.6096,0.4690
-903,How fast does hair grow?,None,None,True Negative,1.3515,0.4904
-904,What must I do to have good handwriting?,None,None,True Negative,0.8322,0.5146
-905,Does DNA change during the life?,None,None,True Negative,1.4074,0.5664
-906,Which book changed your life the most?,None,None,True Negative,1.1091,0.4866
-907,Who are the youngest billionaires in the world?,None,None,True Negative,0.8928,0.4518
-908,Why did MS Dhoni give up captaincy?,None,None,True Negative,1.3347,0.5176
-909,What Quora means?,None,ID_266,False Positive,0.6421,0.4845
-910,Why doesn't anyone here answer my questions?,None,None,True Negative,0.7873,0.4947
-911,How do I improve my guitar skills?,None,None,True Negative,1.0209,0.4457
-912,What is the best beginner coding language?,None,None,True Negative,0.8384,0.5668
-913,How can I slowly lose weight?,None,ID_268,False Positive,0.6324,0.8147
-914,What are the skills required to be a successful entrepreneur?,None,None,True Negative,1.2577,0.4490
-915,Should men wear makeup?,None,None,True Negative,1.2749,0.5125
-916,What is happiness?,None,None,True Negative,1.3486,0.5353
-917,How do you turn someone down?,None,None,True Negative,1.0694,0.4525
-918,Why atom is neutral?,None,None,True Negative,0.9823,0.4506
-919,"What are the best ways to lose weight, especially around your core?",None,None,True Negative,0.9764,0.4597
-920,Who is the biggest love marriage astrologer?,None,None,True Negative,1.3043,0.4620
-921,How can I get rid of a pimple on the bridge of my nose?,None,None,True Negative,1.1418,0.5040
-922,How do I earn money through a blog?,None,None,True Negative,0.7690,0.5402
-923,Why did China again object to India's bid at UN to ban JeM chief Masood Azhar?,None,None,True Negative,1.2109,0.5027
-924,How does one prepare for a ServiceNow interview?,None,None,True Negative,1.3523,0.4452
-925,What are the ten best short stories written by Isaac Asimov?,None,None,True Negative,1.2626,0.4891
-926,Should we actually believe in astrologers?,None,None,True Negative,0.9898,0.4645
-927,How can I make women smile at me in a flirting way?,None,None,True Negative,1.0774,0.5168
-928,How do you tell the difference between a crush and a love?,None,ID_121,False Positive,0.6960,0.4506
-929,What is dark matter and should it exist?,None,None,True Negative,1.2806,0.6422
-930,How do I increase the vocabulary?,None,ID_158,False Positive,0.7136,0.4653
-931,If vacuum gravitational and dark energy is created without limit as universe expands?,None,None,True Negative,1.2380,0.6045
-932,What are the most efficient methods for me to improve my English?,None,ID_188,False Positive,0.2485,0.5633
-933,What are some common misconceptions about asexuality?,None,None,True Negative,0.9598,0.5360
-934,How can I earn money by writing a blog?,None,None,True Negative,0.9098,0.4282
-935,What is that one thing you would want to change in your society?,None,None,True Negative,0.9434,0.4421
-936,What's the reason India fails in Olympics?,None,None,True Negative,1.2841,0.4882
-937,How do I get a boy to stop following me?,None,None,True Negative,1.1526,0.5017
-938,If the printing of 2000 Rs notes were ongoing before six months then how can Urjit Patel's signature...,None,None,True Negative,1.1617,0.5017
-939,How do you find who a cell phone number belongs to for free?,None,None,True Negative,1.1712,0.5658
-940,What do men wish women knew without having to say it?,None,None,True Negative,1.2777,0.4679
-941,What is the best question asked on Quora? What was the best answer?,None,None,True Negative,0.8743,0.5332
-942,Is Quora liberal or conservative?,None,None,True Negative,1.0814,0.4134
-943,What are the similarities between Narendra Modi and Donald Trump?,None,None,True Negative,0.7882,0.5170
-944,What are the good human being qualities?,None,None,True Negative,1.1960,0.4768
-945,How do I start learning Python Socket Programming?,None,None,True Negative,0.8720,0.4513
-946,How can I hack other's Whatsapp account remotely?,None,ID_213,False Positive,0.7352,0.7051
-947,How do you potty train large puppies?,None,None,True Negative,1.0773,0.5098
-948,How can I improve my writing skills for blogs?,None,ID_241,False Positive,0.7266,0.5851
-949,How can I keep my natural hair curly when it dries?,None,None,True Negative,1.3547,0.4386
-950,Is it safe to give a cat Benadryl?,None,None,True Negative,1.5133,0.4915
-951,Does masturbation really reduce the sperm count?,None,None,True Negative,1.3571,0.4704
-952,Is it likely to get pregnant during day 3 of my period with unprotected sex?,None,None,True Negative,1.4443,0.6669
-953,Are you against the two party political system?,None,None,True Negative,1.3831,0.6629
-954,What is the principle behind chromatography?,None,None,True Negative,1.3656,0.4841
-955,Where can I find trustworthy backpack manufacturers?,None,None,True Negative,1.4438,0.5040
-956,What are the effects of demonitization of 500 and 1000 rupees notes on real estate sector?,None,ID_76,False Positive,0.5094,0.4944
-957,"What is the Sahara, and how do the average temperatures there compare to the ones in the Great Basin...",None,ID_215,False Positive,0.3008,0.4734
-958,Can we apply all Newton laws on projectile motion?,None,None,True Negative,1.4915,0.4360
-959,How can I explain to a 16 year old about the 2008 financial crisis?,None,None,True Negative,1.1149,0.7786
-960,Can India regain control in PoK areas?,None,None,True Negative,0.9230,0.4802
-961,What would happen if you submerged your arm in fresh water for a month?,None,None,True Negative,1.2897,0.4516
-962,What is the human body?,None,None,True Negative,1.3182,0.4703
-963,"Why do dogs get """"stuck"""" together after mating?",None,None,True Negative,1.2020,0.5011
-964,What is the difference between the Scripting language and programming languages?,None,None,True Negative,1.1046,0.4856
-965,Is PM Narendra Modi the brand ambassador of Reliance Jio?,None,None,True Negative,1.0938,0.4494
-966,Before the Big Bang was it in complete darkness?,None,None,True Negative,1.2477,0.4645
-967,Where can I find a surf (Speeded Up Robust Features) MATLAB Code for Keypoint detector and keypoint ...,None,None,True Negative,1.3574,0.5305
-968,How did Donald Trump win the Presidential election?,None,ID_1,False Positive,0.6753,0.5426
-969,How does a 21 year old man loose an erection and or ejaculates quickly?,None,None,True Negative,1.2159,0.4141
-970,What are things that make Indians sad?,None,None,True Negative,1.1578,0.5955
-971,How do I hack my wife's phone?,None,ID_213,False Positive,0.4657,0.4501
-972,"If we all evolved from monkeys, then how come monkeys still exist?",None,None,True Negative,1.3515,0.5005
-973,What is the solution to control anger?,None,None,True Negative,1.1460,0.4896
-974,Which is the best joke you have ever heard?,None,ID_174,False Positive,0.2952,0.4938
-975,Why do still people using their caste names at the end of their names though the caste is bullshit c...,None,None,True Negative,1.3380,0.4230
-976,Can people having tattoos donate blood?,None,None,True Negative,1.4919,0.5112
-977,Where and how did you meet your spouse?,None,None,True Negative,1.3507,0.5317
-978,Biswapati Sarkar: When will the music of Pitchers be released?,None,None,True Negative,1.2392,0.4908
-979,There are always people who say that they don't trust Wikipedia sources. What does Jimmy Wales have ...,None,None,True Negative,1.3629,0.5025
-980,How can I get AIR 1 in the IIT-JEE exam?,None,ID_87,False Positive,0.7212,0.5004
-981,"How cold can the Gobi Desert get, and how do its average temperatures compare to the ones in the Gre...",None,None,True Negative,0.8454,0.5621
-982,What would happen if Donald Trump were assassinated after the election?,None,None,True Negative,1.0298,0.5224
-983,Which is the best college for BBA?,None,None,True Negative,1.1889,0.5077
-984,Is Russia really planning on starting a war with America?,None,None,True Negative,1.1587,0.6691
-985,How much does it cost to file a patent application?,None,None,True Negative,1.3534,0.4925
-986,What are you tired of?,None,None,True Negative,1.3388,0.4834
-987,What are some best ways to earn money without monetary investment or fixed regular job?,None,ID_64,False Positive,0.6995,0.5615
-988,How can I study for CFA level 1? And what is the best material?,None,None,True Negative,0.9196,0.4951
-989,What country has the best cuisine and why?,None,None,True Negative,1.2039,0.5961
-990,What kind of car did Steve jobs drive?,None,None,True Negative,1.4661,0.4861
-991,How can I make an extra $2000 this month?,None,None,True Negative,0.9402,0.5453
-992,How can I use WhatsApp on PC?,None,None,True Negative,1.3829,0.6248
-993,How do I recover my lost Gmail password if I don't have the same number and don't remember the recov...,None,ID_223,False Positive,0.3013,0.5682
-994,What causes addiction?,None,None,True Negative,1.2021,0.6623
-995,Will foreign students studying in the USA be unwelcomed after Donald Trump is elected as president?,None,None,True Negative,1.0197,0.5596
-996,How do I enhance my English?,None,ID_188,False Positive,0.3965,0.4689
-997,What is SAT?,None,None,True Negative,1.3662,0.6744
-998,What is disease? What is epidemic?,None,None,True Negative,1.4550,0.5456
-999,Who is going to win the presidential election?,None,ID_290,False Positive,0.3538,0.4682
-1000,Was Lee Kuan Yew a dictator?,None,None,True Negative,1.4642,0.4317
+Test #,Origin Question,Expected ID,Returned ID,Result Type,Cosine Sim,Time(s)
+1,Can you pass a urine test for meth in 4 days?,ID_0,None,False Negative,0.7278,0.7097
+2,Why is Donald Trump nasty and why do people actually like him?,ID_1,None,False Negative,0.6972,0.7541
+3,What are some good tips for self study?,ID_2,ID_2,True Positive,0.8714,0.4279
+4,Is the concept of backpropagation in neural networks a phenomenon actually obser,ID_3,None,False Negative,0.7317,0.4251
+5,Is talcum powder cancerous?,ID_4,ID_4,True Positive,0.8798,0.4036
+6,Is there any hard proof of life after death?,ID_5,None,False Negative,0.7093,0.4026
+7,What is rice puller metal?,ID_6,ID_6,True Positive,0.9095,0.4964
+8,What is the best social media analysis tool and why?,ID_7,ID_7,True Positive,0.8120,0.6257
+9,"What is the food you can eat every day for breakfast, lunch and dinner?",ID_8,None,False Negative,0.6254,0.4184
+10,Which football team has the biggest fan base?,ID_9,ID_9,True Positive,0.9385,0.4053
+11,"What does apathy feel like? Looking for detail, ed answers?",ID_10,ID_10,True Positive,0.8878,0.5033
+12,What are the effective ways to increase the willpower?,ID_11,ID_11,True Positive,0.8596,0.8665
+13,What is your writing process on Quora?,ID_12,None,False Negative,0.6638,0.5005
+14,When will Dribbble release a write API?,ID_13,ID_13,True Positive,0.8964,0.4444
+15,Do long distance relationships work?,ID_14,ID_14,True Positive,0.9190,0.4281
+16,Why do people ask question on Quora that can be easily and definitively answered,ID_15,ID_15,True Positive,0.8934,0.4627
+17,How important is education?,ID_16,ID_16,True Positive,0.9496,0.4984
+18,In what ways is it possible to disprove the theory of evolution?,ID_17,None,False Negative,0.7652,0.3995
+19,What are the best institutions to learn Python in Hyderabad?,ID_18,ID_18,True Positive,0.9282,0.4626
+20,What's the best way to learn python on my own?,ID_19,None,False Negative,0.7549,0.5989
+21,What happen if we drink liquid oxygen?,ID_20,ID_20,True Positive,0.9127,0.4462
+22,How can I learn from my failures?,ID_21,ID_21,True Positive,0.8922,0.4082
+23,Why do you love her?,ID_22,None,False Negative,0.7979,0.4689
+24,How do they make a hydrogen bomb?,ID_23,ID_23,True Positive,0.8791,0.5847
+25,Will Rs. 2000 currency note really come with A GPS chip? Or it is just a rumor?,ID_24,ID_24,True Positive,0.9039,0.6332
+26,"Do you dream in color, or black and white?",ID_25,ID_25,True Positive,0.8672,0.5453
+27,Where will the next major war be fought in the next half century?,ID_26,None,False Negative,0.7700,0.4289
+28,What is the average package of mechanical engineers in PSUs?,ID_27,ID_27,True Positive,0.9517,0.3964
+29,How Latent Semantic Analysis can be used for text document clustering?,ID_28,None,False Negative,0.7040,0.4079
+30,What are a wolverine's predators?,ID_29,ID_29,True Positive,0.8989,0.7722
+31,How do you stop a German Shepherd/Golden Retriever mix puppy from chewing your s,ID_30,ID_30,True Positive,0.8016,0.4617
+32,What should you do with really old computers?,ID_31,ID_31,True Positive,0.8703,0.4671
+33,What will you do if I run away with your sister?,ID_32,ID_32,True Positive,0.9613,0.5501
+34,How should we react on Uri camp terror attack?,ID_33,None,False Negative,0.6701,0.4949
+35,How do you get a book published?,ID_34,None,False Negative,0.6691,0.5195
+36,What is the best website Design company in Hyderabad?,ID_35,ID_35,True Positive,0.9457,0.4139
+37,What should I do one day before an exam?,ID_36,ID_36,True Positive,0.8201,0.4586
+38,Is Modi ruining India?,ID_37,ID_37,True Positive,0.9438,0.6042
+39,How do I download a complete playlist from YouTube?,ID_38,None,False Negative,0.7907,0.6909
+40,"After our 1st date that lasted only 90 mins for dinner, he tried to kiss me and ",ID_39,None,False Negative,0.6445,1.5436
+41,"Can the European Union survive Brexit, or will it break up?",ID_40,ID_40,True Positive,0.8462,0.4413
+42,Is there any evidence that extraterrestrial beings exist?,ID_41,ID_41,True Positive,0.8270,0.4535
+43,"How do you drive from Edmonton to Auckland, and how do notable features of the r",ID_42,ID_42,True Positive,0.8016,0.5148
+44,Who really is the richest man in the world?,ID_43,ID_43,True Positive,0.8064,0.4010
+45,What is the best book to learn about human behaviour?,ID_44,ID_44,True Positive,0.9265,0.4496
+46,"Have you worn an unused plastic garbage, trash, bin bag/liner as clothing?",ID_45,ID_45,True Positive,0.8892,0.3907
+47,What is the aim of religions?,ID_46,ID_46,True Positive,0.9525,0.4195
+48,Someone blocked me on Instagram. How do I unblock myself from their account?,ID_47,ID_47,True Positive,0.8882,0.4547
+49,Can you get high in the slightest bit if you accidentally ingest a few microscop,ID_48,ID_48,True Positive,0.9330,0.5182
+50,What is John von Neumann famous for?,ID_49,ID_49,True Positive,0.9118,0.4929
+51,What are some really delicious vegetarian recipes?,ID_50,ID_50,True Positive,0.9006,0.3997
+52,What is rape culture?,ID_51,None,False Negative,0.7918,0.4023
+53,How can I get the funding for my startup without revealing my idea?,ID_52,None,False Negative,0.6933,0.4236
+54,How can I learn math?,ID_53,ID_53,True Positive,0.8143,0.6648
+55,Why do dogs pee on vehicle tyres?,ID_54,ID_54,True Positive,0.9504,0.3996
+56,Why is Aamir Khan not attending any awards functions?,ID_55,ID_55,True Positive,0.8571,0.4097
+57,What language is iOS built on?,ID_56,ID_56,True Positive,0.9525,0.4680
+58,What are some ways to guarantee a lucid dream?,ID_57,None,False Negative,0.6859,0.3945
+59,Where can I get a database of family offices in the U.S.?,ID_58,ID_58,True Positive,0.9776,0.7137
+60,How do Burmese and Siamese cats look like?,ID_59,ID_59,True Positive,0.8150,0.4186
+61,Is Donald Trump the 666 Antichrist?,ID_60,ID_60,True Positive,0.8260,0.3980
+62,What are the features of a good laptop?,ID_61,ID_61,True Positive,0.8808,0.4706
+63,What are some unknown facts of Jayalalitha(Amma)?,ID_62,ID_62,True Positive,0.8907,0.4047
+64,How many days are needed to learn JavaScript?,ID_63,ID_63,True Positive,0.8630,0.4694
+65,How should I earn money online working from home?,ID_64,None,False Negative,0.7344,0.4519
+66,How winning money from YouTube?,ID_65,None,False Negative,0.6709,0.5057
+67,Why does Quora mark so many questions as needing improvement?,ID_66,ID_66,True Positive,0.9742,0.4541
+68,What is a j2ee?,ID_67,None,False Negative,0.6846,0.3986
+69,How do I make my girlfriend happy on her birthday?,ID_68,ID_68,True Positive,0.8305,0.4926
+70,What are some of the biggest misconceptions of all times?,ID_69,None,False Negative,0.7903,0.4220
+71,What are the best hip-hop songs?,ID_70,ID_70,True Positive,0.8176,0.4204
+72,Is it okay to marry a man two months younger than you?,ID_71,None,False Negative,0.6162,0.4516
+73,What's your favourite anime? And why?,ID_72,ID_72,True Positive,0.8918,0.4098
+74,How can I learn machine learning?,ID_73,ID_73,True Positive,0.8973,0.4692
+75,What was the best movie of the 20th century?,ID_74,ID_74,True Positive,0.8526,0.4185
+76,How do Optical Image Stabilization and Digital Image Stabilization differ?,ID_75,ID_75,True Positive,0.8718,0.5810
+77,"How does economy of India get affected by bannig 500,1000 rupee notes?",ID_76,ID_76,True Positive,0.8393,0.5458
+78,Who do you think will win the 2016 Presidential Election?,ID_77,None,False Negative,0.7140,0.5328
+79,What is the best method to learn language?,ID_78,ID_97,False Positive,0.8459,0.4751
+80,What are the best sites for learn English for beginners..?,ID_79,None,False Negative,0.7683,0.4495
+81,Which are the best stocks for trading in 2017?,ID_80,ID_80,True Positive,0.8432,1.3794
+82,Who are the best photographers of all time?,ID_81,ID_81,True Positive,0.9314,0.4381
+83,What advice would you give to 16 year old you?,ID_82,ID_82,True Positive,0.9685,0.6206
+84,What are the main differences between amino acids and proteins?,ID_83,ID_83,True Positive,0.9021,0.5118
+85,What is the salary of software engineer in India per month?,ID_84,ID_84,True Positive,0.8139,0.4448
+86,How do I know when a girl is interested in me?,ID_85,ID_85,True Positive,0.8787,0.4913
+87,What are best job portals in india?,ID_86,ID_86,True Positive,0.8875,0.4633
+88,How do I prepare for JEE Advanced?,ID_87,ID_87,True Positive,0.8653,0.5152
+89,How do I fix a PS3 controller?,ID_88,ID_88,True Positive,0.8561,0.4018
+90,How do I reduce anxiety?,ID_89,ID_89,True Positive,0.9285,0.4947
+91,How will a boy know whether a girl likes him or not?,ID_90,None,False Negative,0.7047,0.4354
+92,What are the best laptops within 30000?,ID_91,ID_91,True Positive,0.9129,0.4933
+93,What's credit card fraud?,ID_92,ID_92,True Positive,0.8042,0.4053
+94,How much storage does the human brain have?,ID_93,ID_93,True Positive,0.9186,0.4107
+95,I'm an American citizen. Can I help my niece get the US citizenship?,ID_94,ID_94,True Positive,0.8626,0.9738
+96,What is the wildest thing you have ever done in life?,ID_95,ID_95,True Positive,0.8581,0.4176
+97,What is the best marketing automation tool for small and mid-size companies?,ID_96,ID_96,True Positive,0.9945,0.4233
+98,What's the most efficient way to learn any language?,ID_97,ID_97,True Positive,0.9072,0.4471
+99,What is the strangest food you have ever eaten and did you enjoy it?,ID_98,ID_98,True Positive,0.8461,0.5008
+100,How does the HP OfficeJet 4620 Airprint compare to the HP DesignJet T795 44-in P,ID_99,ID_99,True Positive,0.9149,0.4168
+101,Which is the best online test series for banking exams?,ID_100,ID_100,True Positive,0.9599,0.4972
+102,What are the benefits of one sided love?,ID_101,ID_101,True Positive,0.9911,0.4069
+103,How is Tom Hanks in person? What type of person is he?,ID_102,ID_102,True Positive,0.9179,0.4690
+104,What are the culture differences between Chinese and Western?,ID_103,ID_272,False Positive,0.9021,0.4744
+105,"What was the significance of the battle of Somme, and how did this battle compar",ID_104,None,False Negative,0.7047,0.4201
+106,Which are some of the interesting facts about Antarctica and what are the resear,ID_105,None,False Negative,0.7178,0.4742
+107,Can I restore my deleted emails from a Gmail account?,ID_106,None,False Negative,0.7364,0.4013
+108,Which is the best social media for business?,ID_107,ID_107,True Positive,0.8534,0.4232
+109,"What is that one thing you would change in your life, if you could travel back i",ID_108,ID_108,True Positive,0.8457,0.4430
+110,Are Jews descended from the Israelites?,ID_109,ID_109,True Positive,0.8000,0.4688
+111,What is your favorite movie to watch on Halloween night?,ID_110,None,False Negative,0.6870,0.4972
+112,How do you delete a question on Quora?,ID_111,ID_111,True Positive,0.9543,0.5251
+113,Why doesn't anyone reply to my questions on Quora?,ID_112,ID_112,True Positive,0.8004,0.5940
+114,Do bad things happen to good people? Or do bad things create good people?,ID_113,None,False Negative,0.7039,0.5018
+115,My friend told me he loves me. He does have a girlfriend. I love him. What shoul,ID_114,ID_114,True Positive,0.8966,0.6977
+116,What is your New Year Resolution for 2017?,ID_115,ID_115,True Positive,0.8979,0.5519
+117,Why did the Nazis want to wipe out the Jews?,ID_116,ID_116,True Positive,0.8638,0.5764
+118,Are there any legitimate psychics?,ID_117,ID_117,True Positive,0.9664,0.4757
+119,What should I do when I have nothing to do at the office?,ID_118,ID_118,True Positive,0.9252,0.4098
+120,How do subsistence and commercial farming compare and contrast?,ID_119,ID_119,True Positive,0.8435,0.5502
+121,What are the good websites to learn C programming for begineer?,ID_120,None,False Negative,0.6721,0.4631
+122,How do I know when I'm in love?,ID_121,ID_121,True Positive,0.9266,0.4726
+123,What are some mind-blowing technologies things that exist that most people don't,ID_122,ID_122,True Positive,0.8010,0.7436
+124,When is too late for a career change?,ID_123,ID_123,True Positive,0.9685,0.7090
+125,What are some tricks to book cheap air tickets in India?,ID_124,ID_124,True Positive,0.8611,0.5032
+126,How can I lose weight effectively?,ID_125,None,False Negative,0.6151,0.4260
+127,How I can speak English with fluency?,ID_126,None,False Negative,0.6290,0.4478
+128,How can I find my career goal and dream career?,ID_127,ID_127,True Positive,0.8557,0.5580
+129,Why Spotify is not available in India?,ID_128,ID_267,False Positive,0.9178,0.5240
+130,What is the best rap song ever made?,ID_129,None,False Negative,0.6248,0.4959
+131,How can you define life in 2 words?,ID_130,ID_130,True Positive,0.8253,0.4447
+132,Where can I read old Superman comic books?,ID_131,ID_131,True Positive,0.9733,0.4903
+133,Should India go for war with Pakistan?,ID_132,ID_132,True Positive,0.9548,0.4957
+134,What does it feel like to be a detective?,ID_133,ID_133,True Positive,0.9036,0.4614
+135,How exactly is the proposed GST bill beneficial for our economy?,ID_134,None,False Negative,0.7886,0.4297
+136,What is the funnies name you have ever heard?,ID_135,None,False Negative,0.7331,0.4067
+137,Which eCommerce platform allows multiple vendors?,ID_136,ID_136,True Positive,0.8593,0.4543
+138,"Why did J.D. Salinger write """"The Catcher in the Rye""""?",ID_137,None,False Negative,0.6066,0.5340
+139,What is best way to make money online?,ID_138,None,False Negative,0.6929,0.4886
+140,Why is the theme of the time travel so fascinating?,ID_139,ID_139,True Positive,0.8142,0.3974
+141,How do engines work?,ID_140,None,False Negative,0.6637,0.5594
+142,How good is IRNSS against GPS?,ID_141,ID_141,True Positive,0.8315,0.6647
+143,Do most women enjoy sex?,ID_142,ID_142,True Positive,0.8426,0.4753
+144,What is the best book title you've ever come across?,ID_143,None,False Negative,0.6929,0.7644
+145,How do I prepare for CAT 2017 from now?,ID_144,ID_144,True Positive,0.8791,0.8144
+146,What si it really like to have a child?,ID_145,ID_145,True Positive,0.9078,0.4420
+147,Why are my logical questions marked as needing clarification?,ID_146,None,False Negative,0.7316,0.4052
+148,Is there any scientific evidence of life extending after death?,ID_147,None,False Negative,0.7559,0.4445
+149,What is the future of the Aam Aadmi Party?,ID_148,ID_148,True Positive,0.9644,0.4181
+150,How I can speak English fluently?,ID_149,None,False Negative,0.6397,0.8444
+151,What is the best TV series and why?,ID_150,ID_150,True Positive,0.8789,0.3890
+152,How can Sanskrit language be developed as a programming language for computer?,ID_151,None,False Negative,0.7778,0.4727
+153,Why should I not hire you?,ID_152,ID_152,True Positive,0.9450,0.3943
+154,How can I stop myself from watching porn?,ID_153,ID_153,True Positive,0.8927,0.5427
+155,What is the origin of the Sanskrit language?,ID_154,ID_154,True Positive,0.9646,0.4313
+156,How can I ask out a girl who works at the grocery store?,ID_155,None,False Negative,0.7433,0.4871
+157,"Is there any science behind the rule """"Add Pasta to boiling water""""?",ID_156,None,False Negative,0.7588,0.4818
+158,How do I ask question on Quora anonymously?,ID_157,ID_157,True Positive,0.8446,0.4172
+159,Which books are the best to improve vocabulary skills?,ID_158,ID_158,True Positive,0.8699,0.4837
+160,How do I get into University of Toronto?,ID_159,ID_159,True Positive,0.8337,0.4385
+161,Is there a black hole in the center of our galaxy?,ID_160,None,False Negative,0.7361,0.6705
+162,How is the epicentre of an earthquake determined?,ID_161,None,False Negative,0.7346,0.4854
+163,How do I break up with my girlfriend?,ID_162,ID_162,True Positive,0.9503,0.3993
+164,What are the different parts that make up your leg? What function do they serve?,ID_163,ID_163,True Positive,0.8349,0.4213
+165,Why do parents want their kids to become a doctor?,ID_164,ID_164,True Positive,0.8574,0.4207
+166,Is Zee news a BJP owned channel?,ID_165,None,False Negative,0.6423,0.4332
+167,"If Trump becomes president, he said he will overturn the same sex marriage decis",ID_166,None,False Negative,0.7137,0.7118
+168,Why is Manaphy always panicking in Pokemon ranger and the temple of the sea?,ID_167,ID_167,True Positive,0.8636,0.4687
+169,How do I pass an ETG test?,ID_168,ID_168,True Positive,0.8624,0.4130
+170,Why do Americans often drive slowly in the left lane?,ID_169,None,False Negative,0.7511,0.4051
+171,Are soulmates real? If so when will I know that I found her?,ID_170,None,False Negative,0.7920,1.2390
+172,How can we make our life simpler?,ID_171,None,False Negative,0.7206,0.4200
+173,Is there proof that alien life exists?,ID_172,ID_41,False Positive,0.8487,0.4972
+174,How do you get rid of 'super lice'?,ID_173,None,False Negative,0.7389,0.4347
+175,What is the funniest joke you have ever read heard or listened?,ID_174,ID_174,True Positive,0.8244,0.4812
+176,Is unifunds.com legit?,ID_175,ID_175,True Positive,0.9543,0.4142
+177,What is the best way to imagine extra dimensions?,ID_176,None,False Negative,0.6102,0.4896
+178,How do vinegar and baking soda react?,ID_177,ID_177,True Positive,0.8255,0.4028
+179,Which is the best website to download TV shows?,ID_178,None,False Negative,0.7721,0.6396
+180,Why doesn't the Indian government ban Chinese products & services permanently in,ID_179,None,False Negative,0.6218,0.4454
+181,What are the requirements for selection into MIT?,ID_180,None,False Negative,0.7558,0.4449
+182,What is Hillary Clinton's view towards China's expanding ambition in the South C,ID_181,ID_181,True Positive,0.9050,0.4983
+183,Can you make your penis larger at the age of 27?,ID_182,None,False Negative,0.6079,0.5775
+184,What is Reddit and how do I use it?,ID_183,None,False Negative,0.6962,0.4813
+185,What is the name of England's cricket team?,ID_184,ID_184,True Positive,0.9762,0.4145
+186,"If I want to learn more about philosophy, which books should I read?",ID_185,ID_185,True Positive,0.8795,0.5082
+187,Are twin flames real?,ID_186,ID_186,True Positive,0.8092,0.5232
+188,What are the components required to build a mobile jammer? Request,ID_187,ID_187,True Positive,0.9468,0.4343
+189,How can learn English?,ID_188,None,False Negative,0.6998,0.4616
+190,Which is your favourite film in 2016?,ID_189,None,False Negative,0.7967,0.4533
+191,What are the most interesting tech startups in New York City?,ID_190,ID_190,True Positive,0.8627,0.5090
+192,What is the most beautiful word in the English language and why?,ID_191,ID_191,True Positive,0.8303,0.4847
+193,"Which single fact, made public before the inauguration, could potentially lead t",ID_192,ID_192,True Positive,0.8360,0.4236
+194,Why am I blocked from asking questions under anonymous basis on Quora?,ID_193,ID_193,True Positive,0.8224,0.4263
+195,Who is the better candidate for being the President of the United States of Amer,ID_194,ID_194,True Positive,0.8179,0.3845
+196,How is it that the hubble space telescope can see something 13.4 billion light y,ID_195,None,False Negative,0.7744,0.4077
+197,What is the best science documentary you have ever watched?,ID_196,ID_196,True Positive,0.9085,0.4963
+198,What is the best book to read to learn Java?,ID_197,ID_197,True Positive,0.8648,0.5163
+199,What are smelling salts and how do they work?,ID_198,ID_198,True Positive,0.8312,0.3901
+200,Is God white?,ID_199,ID_199,True Positive,0.8623,0.4826
+201,Why did Arnab Goswami Resigned?,ID_200,ID_200,True Positive,0.8195,0.5540
+202,What is the craziest thing you have ever done in your lifetime?,ID_201,ID_201,True Positive,0.8947,0.4786
+203,Why are all flamingos pink?,ID_202,ID_202,True Positive,0.9554,0.8608
+204,Which is the best bike in Royal Enfield series?,ID_203,ID_203,True Positive,0.9403,0.5209
+205,How did you make the world a better place today?,ID_204,None,False Negative,0.5286,0.4191
+206,How can I become a Nascar driver?,ID_205,ID_205,True Positive,0.8909,0.4003
+207,What are some examples of an inclined plane that help explain what it is?,ID_206,ID_206,True Positive,0.8308,0.6558
+208,Why my life sucks?,ID_207,ID_207,True Positive,0.8098,0.4387
+209,Why isn't Mark Zuckerberg active in Quora?,ID_208,ID_208,True Positive,0.8795,0.5108
+210,Who is the most inspirational person to you?,ID_209,ID_209,True Positive,0.8408,0.4395
+211,Why do sports people drink out of shoes?,ID_210,None,False Negative,0.7821,0.5286
+212,What are the best one-minute life hacks?,ID_211,ID_211,True Positive,0.9734,0.4763
+213,"Which is the best QuickBooks Tech Support Number in New York, USA?",ID_212,ID_212,True Positive,0.8037,0.4790
+214,How can I Remotely hack a mobile phone?,ID_213,None,False Negative,0.7496,0.4586
+215,What is it like to be a homosexual in India?,ID_214,ID_214,True Positive,0.9480,0.5376
+216,"What is the Sahara, and how do the average temperatures there compare to the one",ID_215,ID_215,True Positive,0.8363,0.4249
+217,What were the main causes behind the start of World War 2 and how did the world ,ID_216,None,False Negative,0.6461,0.4202
+218,What is the working principle of a cloth washing machine?,ID_217,ID_217,True Positive,0.8720,0.4431
+219,What are some mind-blowing iPhone/Android gadgets that most people don't know ab,ID_218,None,False Negative,0.7408,0.4967
+220,How did military tactics work during the Seven Years War and Napoleonic Wars?,ID_219,None,False Negative,0.7313,0.4773
+221,"As I begin to take in that Donald Trump has been elected President, do you think",ID_220,None,False Negative,0.5953,0.6171
+222,What are the the best ways of learning about artificial Intelligence?,ID_221,ID_221,True Positive,0.8017,0.4144
+223,If you follow someone on Instagram can they see how many times you have viewed t,ID_222,ID_222,True Positive,0.8138,0.4681
+224,How do I reset my gmail password when I forgot without phone number and recovery,ID_223,None,False Negative,0.7760,0.4453
+225,What is Volkswagen doing with all the TDI cars it buys back?,ID_224,ID_224,True Positive,0.8879,0.3760
+226,Is there any list of Hackathons in Bay Area for 2016?,ID_225,ID_225,True Positive,0.8379,0.3989
+227,Is Hillary Clinton’s lead in the popular vote totally represented by her overwhe,ID_226,None,False Negative,0.7802,0.4063
+228,What is the Modi's values?,ID_227,ID_227,True Positive,0.9120,0.4116
+229,CALL@@@@@### US Talk@AVG^! |! ^1800*@251*@4919 AVG Antivirus Tech Support phone ,ID_228,ID_228,True Positive,0.8679,0.5584
+230,Who is Napoleon?,ID_229,ID_229,True Positive,0.8907,0.4046
+231,Can we live and enjoy life without our beloved and dangerous absolutes (for exam,ID_230,ID_230,True Positive,0.9331,0.7656
+232,"My friend says that """"the European Union is going down in flames"""". How much tru",ID_231,None,False Negative,0.5440,0.3987
+233,What does Hillary Clinton plan to do to prevent illegal immigrants from entering,ID_232,None,False Negative,0.7318,0.6049
+234,What food do I give a pitweiler puppy?,ID_233,None,False Negative,0.5860,0.4832
+235,What are the easy ways to earn money online?,ID_234,ID_138,False Positive,0.8658,0.4238
+236,Is there any way to stop terrorism?,ID_235,None,False Negative,0.7705,0.7501
+237,Why is Saltwater Taffy candy imported in Spain?,ID_236,None,False Negative,0.7749,0.5238
+238,How does a trebuchet work?,ID_237,ID_237,True Positive,0.8435,0.5421
+239,Which is the most developed country in Latin America?,ID_238,ID_238,True Positive,0.8576,0.5355
+240,"I don't have a proof of address, how do I apply for pan card?",ID_239,None,False Negative,0.6271,0.5877
+241,What does it mean if a dog vomits white foam?,ID_240,ID_240,True Positive,0.8134,0.4008
+242,How do you become a very good writer?,ID_241,ID_241,True Positive,0.8611,0.4254
+243,How many people are in the USA?,ID_242,ID_242,True Positive,0.8809,0.7814
+244,Are there any ancient civilizations that still exist in the world?,ID_243,ID_243,True Positive,0.8299,0.5441
+245,What is the brief comparison of KMC in Manipal and Mangalore?,ID_244,ID_244,True Positive,0.8521,0.5898
+246,What are some of the best substitutes for wine in cooking?,ID_245,ID_245,True Positive,0.8707,0.4890
+247,Which language should I learn after I learned Python?,ID_246,ID_246,True Positive,0.9427,0.4094
+248,Would you rather be book smart or street smart?,ID_247,ID_247,True Positive,0.8696,0.4096
+249,How does magnesium oxide react with water?,ID_248,ID_248,True Positive,0.9380,0.7836
+250,What is your favourite movie quote and why?,ID_249,None,False Negative,0.7044,0.4171
+251,How do I get call girls in hyderabad?,ID_250,ID_250,True Positive,0.9497,0.4024
+252,How people learn to hack?,ID_251,None,False Negative,0.7433,0.7436
+253,Are robots taking over all of our jobs?,ID_252,None,False Negative,0.7131,0.6549
+254,What is that one thing you wanted to do?,ID_253,None,False Negative,0.7949,0.4102
+255,Is dog really a best friend to humans?,ID_254,ID_254,True Positive,0.8565,0.4366
+256,"I am a student of Electrical engineering,what are career options after B.tech ex",ID_255,None,False Negative,0.7543,0.4563
+257,Why do people ask questions on Quora that are easily to find answers too on Goog,ID_256,ID_15,False Positive,0.8966,0.4589
+258,Can someone download a whole playlist from YouTube?,ID_257,None,False Negative,0.7712,0.3804
+259,How did we end up with probably two most disliked presidential candidates in the,ID_258,None,False Negative,0.7335,0.5412
+260,What is marketing strategy?,ID_259,ID_259,True Positive,0.8087,0.5031
+261,How do I stop growing taller?,ID_260,ID_260,True Positive,0.9642,0.4541
+262,How do you know you are in love with someone?,ID_261,ID_121,False Positive,0.8386,0.4162
+263,Just how small is an atom?,ID_262,ID_262,True Positive,0.9233,0.4889
+264,What is the difference between backend and frontend development?,ID_263,ID_263,True Positive,0.8430,0.5589
+265,What's the dumbest thing you believed as a kid?,ID_264,ID_264,True Positive,0.9394,0.4893
+266,How do I lose weight in 1 months?,ID_265,ID_265,True Positive,0.8173,0.4559
+267,Why did you join Quora? What are some good reasons to join?,ID_266,ID_266,True Positive,0.8913,0.4415
+268,Is Spotify available in India?,ID_267,ID_267,True Positive,0.9078,0.5230
+269,Can you offer me any advice on how to lose weight?,ID_268,None,False Negative,0.5307,0.5256
+270,Why does Quora keep deleting my answers which include a link?,ID_269,ID_269,True Positive,0.9764,0.4204
+271,What are the cons of sweatshops?,ID_270,ID_270,True Positive,0.8157,0.4365
+272,How does modern Greek language differ from ancient Greek?,ID_271,ID_271,True Positive,0.8324,0.4110
+273,What is biggest difference between Chinese and Western cultures?,ID_272,ID_272,True Positive,0.8758,0.5804
+274,How do we observe planets with radio telescopes?,ID_273,ID_273,True Positive,0.8461,0.4287
+275,Why do Rottweiler/Boxer mixes bark at mirrors?,ID_274,ID_274,True Positive,0.8655,0.5255
+276,Will banning Rs.500 and Rs.1000 notes help to solve black money and corruption?,ID_275,ID_275,True Positive,0.8211,1.1628
+277,How do I overcome smartphone addiction?,ID_276,ID_276,True Positive,0.8297,0.4906
+278,How do I get over someone?,ID_277,None,False Negative,0.7952,0.5316
+279,Why is Achanakmar Wildlife Sanctuary so famous in Chhattisgarh?,ID_278,ID_278,True Positive,0.9545,0.4137
+280,Are we near World War 3?,ID_279,None,False Negative,0.6054,3.4041
+281,What are the pros and cons of the German Shepherd dog?,ID_280,ID_280,True Positive,0.9294,0.4506
+282,"What were the major effects of the cambodia earthquake, and how do these effects",ID_281,ID_281,True Positive,0.8391,0.4227
+283,What are some of your favourite poems?,ID_282,None,False Negative,0.7496,0.3895
+284,What are the functions of an IAS officer?,ID_283,ID_283,True Positive,0.9516,0.4907
+285,Which are the best methods to learn a language?,ID_284,ID_97,False Positive,0.8068,0.3919
+286,How can you calculate your total annual income?,ID_285,ID_285,True Positive,0.8402,0.4909
+287,How did you teach your children to read?,ID_286,None,False Negative,0.6979,0.4984
+288,Are Web developers also considered software developers?,ID_287,ID_287,True Positive,0.9780,2.7571
+289,Where does get mica used in buildings?,ID_288,ID_288,True Positive,0.9300,0.5379
+290,Find the equation of a circle which touches the coordinate axes and whose centre,ID_289,ID_289,True Positive,0.9874,0.6126
+291,Who will win the 2016 presidential election?,ID_290,None,False Negative,0.7450,0.5451
+292,How does the concept of free will contradict the concept of time travel?,ID_291,ID_291,True Positive,0.8397,0.4876
+293,What was the best day of your life?,ID_292,ID_292,True Positive,0.8609,0.5069
+294,Which is the best cosmetic brand in India?,ID_293,ID_293,True Positive,0.9743,0.4754
+295,Is it possible to have black hole inside a black hole?,ID_294,ID_294,True Positive,0.9312,0.5115
+296,Is it too late to say sorry?,ID_295,ID_295,True Positive,0.8112,0.6492
+297,"Which language is """"The Universal Language""""?",ID_296,ID_296,True Positive,0.8313,0.5085
+298,What is the best method to remove old stretch marks?,ID_297,ID_297,True Positive,0.8024,0.4459
+299,What do you think about Modi government banning 500 & 1000 currency note from 9t,ID_298,ID_298,True Positive,0.8417,0.4814
+300,Who will win upcoming USA election?,ID_299,ID_299,True Positive,0.9542,0.4956
+301,How do I learn python online?,None,None,True Negative,0.7004,0.4565
+302,How do you fix a broken iPhone 4 external speaker?,None,None,True Negative,0.3937,0.5131
+303,How can I immigrate to the US?,None,None,True Negative,0.4844,0.5167
+304,Why doesn't food without table salt in it taste good?,None,None,True Negative,0.2770,0.5120
+305,What would happen if every human on earth jumped at the same time?,None,None,True Negative,0.2571,0.5651
+306,Which tech companies give out the best bonuses?,None,None,True Negative,0.4674,0.4636
+307,"If the universe starts shrinking, would the time go backwards or would it just b",None,None,True Negative,0.3276,0.4233
+308,Creative Commons: Where can I find good CC-licensed music?,None,None,True Negative,0.2930,0.5069
+309,Which method is most effective to drive traffic to webpage? And why? (in 150-160,None,None,True Negative,0.3834,0.4574
+310,What does a dopamine reuptake inhibitor do? How is it used?,None,None,True Negative,0.2261,0.4279
+311,"Is it appropriate for my kids to watch """"Pewdiepie""""?",None,None,True Negative,0.2857,0.6409
+312,What are the most embarrassing moments in life?,None,None,True Negative,0.3731,1.5554
+313,Why is Saltwater Taffy candy imported in Hong Kong?,None,ID_236,False Positive,0.8092,0.4106
+314,Is Toronto a safe city?,None,None,True Negative,0.3220,0.5096
+315,How can we earn money online without investment?,None,None,True Negative,0.7334,0.4836
+316,What are the major movie blogs?,None,None,True Negative,0.3299,0.6338
+317,How do 2-way speakers work?,None,None,True Negative,0.2421,0.4963
+318,What is an easy way make money online?,None,ID_138,False Positive,0.8295,0.5196
+319,What are the best MBA coaching institutes in Delhi?,None,None,True Negative,0.4397,0.4752
+320,In what ways is Hillary Clinton corrupt?,None,None,True Negative,0.4230,0.4918
+321,How can I make friends in middle school?,None,None,True Negative,0.5050,0.5030
+322,What some useful cmd commands in Windows?,None,None,True Negative,0.2998,0.4607
+323,Can I lose 25 pounds in 3 months?,None,None,True Negative,0.5251,0.6003
+324,Why did Quora add little icons to the home feed (October 2016)?,None,None,True Negative,0.4396,0.4361
+325,How can one find a Mentor in life?,None,None,True Negative,0.4369,0.5124
+326,What are some of the best or most effective self-help books on building self-est,None,None,True Negative,0.4441,0.5530
+327,"How do we say """"thank you"""" in your language?",None,None,True Negative,0.2855,0.4229
+328,Have you ever seen any ghost?,None,None,True Negative,0.3330,0.5081
+329,Narendra Modi government's performance is good or bad?,None,None,True Negative,0.6518,0.4147
+330,What is the difference between an extrovert and an introvert?,None,None,True Negative,0.3659,0.4968
+331,What are some examples of companies with interesting business models?,None,None,True Negative,0.4113,0.4147
+332,Is it the right time to invest in the Indian stock market via mutual funds? I ha,None,None,True Negative,0.3757,0.4449
+333,Which is best time to visit Kanyakumari?,None,None,True Negative,0.2723,0.4670
+334,How do I prepare for ecet?,None,None,True Negative,0.4726,0.4680
+335,What are the best ways to retain the content of the non-fiction books that you r,None,None,True Negative,0.3884,0.4603
+336,"What is sociological imagination, and who developed this concept?",None,None,True Negative,0.2116,0.4275
+337,Should Hillary Clinton be in prison?,None,None,True Negative,0.4368,0.9399
+338,How do I concentrate better in my studies?,None,None,True Negative,0.5441,0.4777
+339,Why can't we produce oxygen like trees from CO2 and reduce global warming?,None,None,True Negative,0.2621,0.4756
+340,What's your favorite TV series?,None,None,True Negative,0.5347,0.5695
+341,What is the best way to get funding for a startup?,None,None,True Negative,0.5937,0.3869
+342,How can you get rid of stretch marks created by losing weight?,None,None,True Negative,0.6692,0.4107
+343,How is linear algebra applied in computer science?,None,None,True Negative,0.3280,0.5200
+344,How do you cook frozen tilapia fillets?,None,None,True Negative,0.2240,0.4236
+345,Do aliens even exist?,None,None,True Negative,0.5930,0.4654
+346,"Where can I get best assistance in Sydney for lighting repairs, installation & d",None,None,True Negative,0.3246,0.4591
+347,What are some good books one should read in their 20's?,None,None,True Negative,0.4392,0.3880
+348,What time is good for gym workout? Morning or evening?,None,None,True Negative,0.2227,1.4961
+349,Why did Mulayam Singh Yadav sack his son Akhilesh Yadav from his party Samajwadi,None,None,True Negative,0.2854,0.5403
+350,What happen when we die?,None,None,True Negative,0.4173,0.4432
+351,How do porn stars get paid?,None,None,True Negative,0.3254,0.4955
+352,Can I see my video viewers on Instagram?,None,None,True Negative,0.6998,0.4323
+353,Will you marry a non-virgin girl?,None,None,True Negative,0.2538,0.4401
+354,Is it possible to have a dream in a dream?,None,None,True Negative,0.5079,0.4742
+355,How does it feel when the teacher asks one to leave the class ?,None,None,True Negative,0.3126,0.6403
+356,Is it difficult for a foreigner to use chopsticks?,None,None,True Negative,0.3463,0.4151
+357,When did you first think you were gay?,None,None,True Negative,0.3571,0.9157
+358,How can I write a private message to one of the users of Quora?,None,None,True Negative,0.5603,0.4056
+359,Is it possible to get over depression without medicine or therapy?,None,None,True Negative,0.3313,0.4096
+360,How do I lose 30 pounds?,None,None,True Negative,0.5957,0.5446
+361,How can I expand my IQ?,None,None,True Negative,0.4172,0.4544
+362,Did you know that even Werewolves have Sensory Overload?,None,None,True Negative,0.2898,0.9646
+363,Which was the best Bollywood movie of 2016 so far?,None,None,True Negative,0.6847,0.6222
+364,Which is the best API for generating term document matrix in Java?,None,None,True Negative,0.5972,0.7964
+365,What are some reasons caffeine might make you tired?,None,None,True Negative,0.2459,0.5064
+366,How can I learn how to play violin?,None,None,True Negative,0.3824,0.5217
+367,Can I lose 25 pounds in 3 months?,None,None,True Negative,0.5250,0.5086
+368,What is the best way to commit suicide in India?,None,None,True Negative,0.4460,0.4732
+369,If I take Amphetamines drugs prescribed by a doctor for my ADHD will that cause ,None,None,True Negative,0.2706,0.5626
+370,How do I get rid off from porn addiction?,None,None,True Negative,0.7620,0.5289
+371,What's the difference between the iPhone 6 and the iPhone 6s?,None,None,True Negative,0.2522,0.5153
+372,How one can write answers anonymously on Quora?,None,ID_157,False Positive,0.8444,0.4921
+373,Can I see who viewed my videos on Instagram?,None,None,True Negative,0.7357,0.4752
+374,Who's your favourite anime character?,None,None,True Negative,0.5967,0.4370
+375,Why did Trump win the election?,None,None,True Negative,0.5713,0.4243
+376,What will be the best SEO strategies in 2017?,None,None,True Negative,0.4599,0.4716
+377,"How will introduction of new INR 500,1000,2000 in place of old Rs 500 & 1000 cur",None,None,True Negative,0.7837,0.4503
+378,Daniel Ek: When is Spotify coming to india?,None,None,True Negative,0.7715,0.4851
+379,What charges require a grand jury to bring indictment?,None,None,True Negative,0.2606,0.4385
+380,What is the best gift you are ever received?,None,None,True Negative,0.4334,0.6824
+381,Is there really a cure for all cancer?,None,None,True Negative,0.3525,0.4773
+382,What is the EM drive? How does it work?,None,None,True Negative,0.2931,0.4533
+383,Is creatine a safe supplement?,None,None,True Negative,0.2069,1.1918
+384,What are some additional important courses to do for a mechanical engineer?,None,None,True Negative,0.3603,0.4650
+385,Is there no life on other planets?,None,None,True Negative,0.5453,0.4511
+386,As a student how can you be restorer?,None,None,True Negative,0.3442,0.4167
+387,How can I learn how to play the piano?,None,None,True Negative,0.4520,0.4107
+388,What posting will I get if I clear the SSC exams?,None,None,True Negative,0.3371,0.4366
+389,"Does it hurt to have sex for the first time? If so, why?",None,None,True Negative,0.4207,0.5066
+390,How do I get refund of advance token money paid against resale property deal?,None,None,True Negative,0.2294,1.5797
+391,What are the best horror movies on Netflix right now?,None,None,True Negative,0.4550,0.4944
+392,Who will win the 2016 presidential election?,ID_290,None,False Negative,0.7450,0.5069
+393,Which video call app is good?,None,None,True Negative,0.2600,0.4750
+394,What qualities make for a good cup of coffee?,None,None,True Negative,0.3210,0.4547
+395,Which places should I visit in Andaman and Nicobar island?,None,None,True Negative,0.3132,0.4711
+396,How can we protect the environment?,None,None,True Negative,0.5305,0.3791
+397,Should india remove its embassy from Nepal?,None,None,True Negative,0.4241,0.6309
+398,Can I see who viewed my profile on WhatsApp?,None,None,True Negative,0.6173,0.4321
+399,What is the easiest and painless way to commit suicide?,None,None,True Negative,0.3993,0.4882
+400,How do I repair a cracked Apple iPad screen?,None,None,True Negative,0.3419,0.4458
+401,Is there life on other planets? Are there recent studies that support your answe,None,None,True Negative,0.5442,0.4459
+402,What if I don’t join Accenture after accepting offer letter?,None,None,True Negative,0.3466,0.4925
+403,Which is better for me: whey protein or mass gainer?,None,None,True Negative,0.2894,0.4393
+404,What measures are taken by pornstars to ensure they well not get pregnant?,None,None,True Negative,0.3111,0.5104
+405,What is the best book for gate preparation?,None,None,True Negative,0.4604,0.4588
+406,Is it possible to die from too much coffee?,None,None,True Negative,0.2769,0.4007
+407,How do I not feel discouraged that there are so many people better than me in se,None,None,True Negative,0.3170,0.6519
+408,Is there any chance to increase height in between 20-25 years of age?,None,None,True Negative,0.4811,0.4189
+409,What's the difference between nite and night?,None,None,True Negative,0.2616,0.4235
+410,What are some of the funniest names ever heard?,None,None,True Negative,0.7039,0.5176
+411,What was it like to write for Seinfeld?,None,None,True Negative,0.3101,0.3987
+412,How are computer games made?,None,None,True Negative,0.3331,0.4207
+413,what would happen if it rotates in the opposite direction?,None,None,True Negative,0.2412,0.4719
+414,How can I gain thousands of Twitter followers?,None,None,True Negative,0.3313,0.3974
+415,Why is Saltwater taffy candy imported in Switzerland?,None,None,True Negative,0.7926,0.3807
+416,How can I delete my Quora account in one minute?,None,None,True Negative,0.6389,0.4669
+417,Why are people on Quora so obsessed by IQ and intelligence?,None,None,True Negative,0.5192,0.4519
+418,Will there really be any war between India and Pakistan over the Uri attack? Wha,None,None,True Negative,0.6259,0.3824
+419,"If everyone over 18 died, what would happen?",None,None,True Negative,0.2547,0.4738
+420,What is salary of IBPS PO?,None,None,True Negative,0.4110,0.4486
+421,Why is manaphy whining?,None,None,True Negative,0.7428,0.4055
+422,Will there always be web hosting that will support php?,None,None,True Negative,0.3097,0.4081
+423,How come there are so many stupid questions on Quora?,None,None,True Negative,0.6601,0.4934
+424,What should anyone do to increase their presence of mind?,None,None,True Negative,0.4885,0.4722
+425,How do I earn from Quora?,None,None,True Negative,0.6327,0.4918
+426,How can I make High quality video with small file size?,None,None,True Negative,0.2951,0.4913
+427,What is a CPU's main function and use?,None,None,True Negative,0.2403,0.5637
+428,Which are the best fiction books to be read?,None,None,True Negative,0.5133,0.4542
+429,How do I stop feeling guilty for something I did a while ago?,None,None,True Negative,0.3857,0.5056
+430,How can I trim my cat's mustache?,None,None,True Negative,0.3068,0.5118
+431,Who is your favorite Star Trek character and why?,None,None,True Negative,0.4688,1.1348
+432,Why do Quorans ask simple factual questions that can be answered with a single s,None,None,True Negative,0.7738,2.6480
+433,How many scientists believe in Evolution?,None,None,True Negative,0.3430,0.9486
+434,Has anyone used sendmoney24.com to transfer money before?,None,None,True Negative,0.3361,0.8321
+435,What software do people at Pixar use for design and animation?,None,None,True Negative,0.2841,0.4183
+436,I don't know anything about coding. Where should I start?,None,None,True Negative,0.4685,0.5926
+437,How do I concentrate better on my studies?,None,None,True Negative,0.5498,0.4175
+438,What are some of the best metal songs?,None,None,True Negative,0.4707,0.4845
+439,Can I recover my email if I forgot the password?,None,None,True Negative,0.6142,0.4242
+440,What is the best laptop in 50000 in India?,None,None,True Negative,0.7361,0.4354
+441,"What is the most """"illegal"""" thing you've done and gotten away with?",None,None,True Negative,0.5295,0.4145
+442,What do you think about Modi government banning 500 & 1000 currency note from 9t,ID_298,ID_298,True Positive,0.8417,0.4009
+443,Can I learn martial arts on my own?,None,None,True Negative,0.4160,0.4707
+444,How do I find angel investors?,None,None,True Negative,0.5451,0.5056
+445,Why should one celebrate birthdays?,None,None,True Negative,0.3619,0.5606
+446,Why is sex before marriage a sin?,None,None,True Negative,0.2920,0.3925
+447,"What is the Sahara, and how do the average temperatures there compare to the one",None,ID_215,False Positive,0.8295,0.4622
+448,What is the best movie of all time? (In your opinion),None,None,True Negative,0.5367,0.5720
+449,Why do people ask questions on Quora that are easily to find answers too on Goog,ID_256,ID_15,False Positive,0.8966,0.9453
+450,What are the best arguments against suicide for a person that feels there is no ,None,None,True Negative,0.3741,0.5193
+451,Can I earn money on Quora?,None,None,True Negative,0.5591,0.5530
+452,Is there a working emulator for nintendo 2ds?,None,None,True Negative,0.1975,0.4749
+453,What are your new year resolutions’2017?,None,None,True Negative,0.7747,0.4397
+454,Has there ever been a guy who cums glass?,None,None,True Negative,0.2567,0.5589
+455,What is light made up of?,None,None,True Negative,0.2281,0.4106
+456,How similar are Philippine President Rodrigo Duterte and U.S. presidential candi,None,None,True Negative,0.4532,0.5454
+457,Which are the best classified websites?,None,None,True Negative,0.4995,0.4103
+458,Who are the best tattoo artists in Bangalore?,None,None,True Negative,0.4148,0.4652
+459,Why are you looking for a new opportunity?,None,None,True Negative,0.4095,0.4248
+460,Is astrology true? Should we believe it or not?,None,None,True Negative,0.3549,0.4543
+461,How can I withdraw money from neteller as I got some real money in the account?,None,None,True Negative,0.3687,0.5018
+462,"What is the Sahara, and how do the average temperatures there compare to the one",None,ID_215,False Positive,0.8538,0.5710
+463,Should people over 95 not be allowed to vote?,None,None,True Negative,0.2141,0.6710
+464,How is B. Tech Biotechnology at SRM University?,None,None,True Negative,0.2994,0.7797
+465,How do I remove dandruff permanently?,None,None,True Negative,0.5175,0.4295
+466,What steps can I take to improve my writing skills?,None,None,True Negative,0.6997,0.4888
+467,Are there people who had successful long distance relationships? Can you tell me,None,None,True Negative,0.6272,0.4240
+468,"What was the significance of the battle of Somme, and how did this battle compar",None,None,True Negative,0.7301,2.8867
+469,What are the specialities of this new 2000 rs note?,None,None,True Negative,0.5523,0.6910
+470,How do I reduce my weight?,None,None,True Negative,0.6006,0.4779
+471,What are the best success motivation books?,None,None,True Negative,0.4659,0.4871
+472,Did Hitler personally kill anyone?,None,None,True Negative,0.3603,0.5290
+473,I want to improve my English?,None,None,True Negative,0.7410,0.4556
+474,Why do most people after war have PTSD?,None,None,True Negative,0.2891,0.5087
+475,How can I build traffic for my website?,None,None,True Negative,0.3614,0.4135
+476,"How come traffic from Quora comes up as """"direct / none"""" in my Google Analytics",None,None,True Negative,0.3870,0.4456
+477,What is the easiest and painless way to commit suicide?,None,None,True Negative,0.3993,0.4030
+478,What are the safety precautions on handling shotguns proposed by the NRA in Alas,None,None,True Negative,0.1737,0.4897
+479,"Do you believe in an afterlife? If so, why?",None,None,True Negative,0.5265,0.4113
+480,Why are there so many anonymous questions on Quora?,None,None,True Negative,0.6123,0.4872
+481,Are REITS a good long-term investment and why?,None,None,True Negative,0.4795,0.4795
+482,"Why do people say """"God bless you""""?",None,None,True Negative,0.3076,0.6254
+483,What does an obsession feel like?,None,None,True Negative,0.3932,0.4590
+484,Is the traditional VC model broken?,None,None,True Negative,0.4636,0.4031
+485,Is there any human that can fly?,None,None,True Negative,0.3301,0.4367
+486,What makes the GoPro so popular and versatile when there are thousands of other ,None,None,True Negative,0.3169,0.4527
+487,What is the difference between PHP and Node.js?,None,None,True Negative,0.4303,0.4889
+488,"Are business cards effective, why or why not?",None,None,True Negative,0.3002,0.4726
+489,"I wanna start preparing for ias exam, how should I proceed?",None,None,True Negative,0.4686,1.4510
+490,How do you determine the mass number of an isotope?,None,None,True Negative,0.2568,0.4205
+491,What should you check before purchase domain and hosting?,None,None,True Negative,0.2658,0.4619
+492,"Where can I get best flavors, designs and decorations for cupcakes at Gold Coast",None,None,True Negative,0.2459,0.4545
+493,What is the worst thing ever to happen to you?,None,None,True Negative,0.4572,0.5232
+494,What are the top books every writer should read (any genre)?,None,None,True Negative,0.4677,0.4080
+495,Is reservation necessary in jobs and other educational competitive exams in Indi,None,None,True Negative,0.3539,0.4196
+496,Is NIIT Delhi good for a digital marketing course?,None,None,True Negative,0.4171,0.4129
+497,Which are the best earphones to buy under Rs.200?,None,None,True Negative,0.4286,0.5914
+498,How do I get an internship at Google india?,None,None,True Negative,0.4606,0.4522
+499,"What were the major effects of the cambodia earthquake, and how do these effects",None,ID_281,False Positive,0.8608,0.6458
+500,Why are flags on US combat uniforms reversed?,None,None,True Negative,0.2562,0.3986
+501,Did the universe have a beginning? And will it have an end?,None,None,True Negative,0.2757,0.5532
+502,Why is there separate emigration/immigration counter on Indian airports? Does ev,None,None,True Negative,0.2503,0.4047
+503,"Was Lal Bahadur Shastri poisoned in Tashkent,Uzbekistan,U.S.S.R?",None,None,True Negative,0.2739,0.4565
+504,Are we heading toward World War 3?,None,None,True Negative,0.6043,0.6248
+505,What are the ideal growth stocks to invest in right now?,None,None,True Negative,0.6381,0.4621
+506,Does everything happen for a reason?,None,None,True Negative,0.4910,0.7141
+507,What is the best bicycle to buy in the range of 10k?,None,None,True Negative,0.4636,0.5201
+508,What are some mind blowing facts about the Indian Air Force?,None,None,True Negative,0.3536,0.4838
+509,Where and how did surrealism start? Why did it start?,None,None,True Negative,0.3561,0.4300
+510,What is the hierarchy at McKinsey and Company?,None,None,True Negative,0.2090,0.7037
+511,How do I learn accounting on my own?,None,None,True Negative,0.5213,0.4155
+512,What I should do to manipulate others?,None,None,True Negative,0.3811,0.4044
+513,How do I escape from depression without going to therapists?,None,None,True Negative,0.4148,0.4756
+514,How do I start conversation with a girl at my workspace?,None,None,True Negative,0.5698,0.9170
+515,Why are there no ISIS attacks on Israel?,None,None,True Negative,0.3111,0.4324
+516,Can neutrinos travel faster than the speed of light?,None,None,True Negative,0.3179,0.4254
+517,Why did the US attack Iraq?,None,None,True Negative,0.2648,0.5041
+518,What is the last random act of kindness you did?,None,None,True Negative,0.3507,0.3697
+519,Is Donald trump intelligent?,None,None,True Negative,0.5205,0.5473
+520,What is exact reason for the conflict between Israel and Palestine?,None,None,True Negative,0.2911,0.6181
+521,Which are the great examples of presence of mind?,None,None,True Negative,0.3787,0.4462
+522,What are some of the best books to prepare for ntse?,None,None,True Negative,0.4624,0.4098
+523,How can one stop masturbating for good?,None,None,True Negative,0.6467,0.4490
+524,Where can I learn C language online with nice user interface?,None,None,True Negative,0.6329,0.4545
+525,Does McDonald's have a secret menu?,None,None,True Negative,0.2233,0.4048
+526,What is the best way to deal with the boss?,None,None,True Negative,0.4052,0.4483
+527,What should I do if my dog tried to bite me?,None,None,True Negative,0.4533,0.5637
+528,Can white hair turn into black hair?,None,None,True Negative,0.3048,0.4131
+529,How should I start my preparation for the IAS exam?,None,None,True Negative,0.4845,0.4177
+530,"What is the difference between the word, """"grey"""" and """"gray""""?",None,None,True Negative,0.2959,0.6388
+531,What is the name of a good web design company in Delhi?,None,None,True Negative,0.7048,0.5338
+532,"How do I retrieve my IRCTC username and password, without having to confirm my e",None,None,True Negative,0.5150,0.4945
+533,What is the difference between a connotation and a denotation?,None,None,True Negative,0.2852,0.4829
+534,What are the possible implications of Demonetization of 500 and 1000 rupee notes,None,None,True Negative,0.7734,0.5319
+535,Why do we feel jealous when our loved ones be with other person why are we posse,None,None,True Negative,0.4253,0.4622
+536,What are some of the best places to visit in Kerala in a span of 5 days?,None,None,True Negative,0.2936,0.6470
+537,What are the craziest things you have ever done on your trips?,None,None,True Negative,0.7163,1.2051
+538,How can I stop procrastination?,None,None,True Negative,0.4846,0.4381
+539,What is the best porn site on the Internet? Why?,None,None,True Negative,0.4169,0.4460
+540,Which are the best books on self help and human psychology?,None,None,True Negative,0.7229,0.4521
+541,Can a state court overrule a decision by the federal court?,None,None,True Negative,0.2693,0.4687
+542,Who are conspiracy theorists?,None,None,True Negative,0.2225,0.5055
+543,What is the main reason for headache?,None,None,True Negative,0.2221,0.4416
+544,How do I get rid of a pimple and its dark spot?,None,None,True Negative,0.3546,1.0303
+545,How do you find purpose in life?,None,None,True Negative,0.5032,0.4988
+546,Why do most people become sad when it rains?,None,None,True Negative,0.3064,0.4265
+547,Do gemstones or Rashi stones really work?,None,None,True Negative,0.3383,0.4362
+548,Are/were mermaids/mermen real?,None,None,True Negative,0.3597,0.4822
+549,What are the embarrassing moment of your life?,None,None,True Negative,0.4279,0.4259
+550,What are benefits of rooting Android phone?,None,None,True Negative,0.3636,0.4816
+551,"What was the scariest moment ever, in your life?",None,None,True Negative,0.4849,0.4212
+552,What steps should I take to become a good game designer?,None,None,True Negative,0.4801,0.6512
+553,How do I lose weight without stopping?,None,None,True Negative,0.5298,0.3897
+554,Which are some of your favourite TV series?,None,None,True Negative,0.5270,0.4271
+555,Why does India have huge population?,None,None,True Negative,0.3253,0.4014
+556,How do I get good marks in exam?,None,None,True Negative,0.5760,0.4663
+557,Is it easier to push or pull?,None,None,True Negative,0.3363,0.4954
+558,"What does it mean men say """"need to take some time"""" in a relationship?",None,None,True Negative,0.2546,0.6194
+559,What is Godrej Emerald thane?,None,None,True Negative,0.2360,0.4251
+560,Can receiving end current be greater than sending end current in medium transmis,None,None,True Negative,0.1924,0.4199
+561,Is Crimea part of Russia now?,None,None,True Negative,0.2300,0.3977
+562,How can I learn English from the beginning?,None,None,True Negative,0.5781,0.5616
+563,Are vacuum fluctuations an energy in a vacuum? Are these virtual particles? How ,None,None,True Negative,0.2483,0.9012
+564,How do you make easy money online?,None,ID_138,False Positive,0.8462,0.8322
+565,What is your favourite historical movie?,None,None,True Negative,0.4086,0.4442
+566,I want to write a book - where should I start?,None,None,True Negative,0.4812,0.4664
+567,Can earth survive?,None,None,True Negative,0.3429,0.4541
+568,Is Narendra Modi Donald Trump of India?,None,None,True Negative,0.5732,0.4814
+569,Why do people use Quora instead of Google to find answers to questions?,None,ID_15,False Positive,0.8090,0.6376
+570,How can I contact Jay Carney?,None,None,True Negative,0.2643,0.5301
+571,What is the funniest joke you've ever heard or read?,None,ID_174,False Positive,0.8132,0.4122
+572,Which reference books are best to crack IIT chemistry?,None,None,True Negative,0.4696,0.3886
+573,What are some good ideas to make a YouTube video about?,None,None,True Negative,0.4696,0.5198
+574,"What is the Sahara, and how do the average temperatures there compare to the one",None,ID_215,False Positive,0.8626,0.4686
+575,Are the wwe fights scripted and fake?,None,None,True Negative,0.2323,0.4748
+576,Should I buy the IPhone 6s or Samsung Galaxy s7?,None,None,True Negative,0.3092,0.4839
+577,What is the best spell in Harry Potter?,None,None,True Negative,0.2843,0.4813
+578,What are the best laptops around 50k?,None,None,True Negative,0.6957,0.4830
+579,What is the difference between python coding and scripting?,None,None,True Negative,0.3659,0.3905
+580,Why does discrimination exist?,None,None,True Negative,0.3495,0.5007
+581,How can I increase the traffic to a website?,None,None,True Negative,0.3534,0.6276
+582,What are some mind-blowing Car tools that exist that most people don't know abou,None,None,True Negative,0.7497,0.4962
+583,How can I find out if my wife is cheating on me?,None,None,True Negative,0.3878,0.3973
+584,Why is that the news channels broadcast advertisements all at the same time?,None,None,True Negative,0.4134,0.4973
+585,Who is the next Michael Jackson?,None,None,True Negative,0.2535,0.7038
+586,What are the applications of surface area in real life?,None,None,True Negative,0.3479,0.4217
+587,How do I find the PUK code my LG TacFone?,None,None,True Negative,0.3216,0.4859
+588,How will the PM of India bring the black money from Swiss bank accounts?,None,None,True Negative,0.4824,0.5692
+589,Why is ISRO very successful?,None,None,True Negative,0.4687,0.6084
+590,Which is the best field in engineering in future?,None,None,True Negative,0.4488,0.5085
+591,What can I learn from your life?,None,None,True Negative,0.4582,0.4206
+592,What are some ideas of a new business with low investment to start in India?,None,None,True Negative,0.3940,0.4139
+593,Are there really holes at the geographic north and south poles?,None,None,True Negative,0.3715,0.4927
+594,Why is Spontaneous Human Combustion considered to be a supernatural phenomenon r,None,None,True Negative,0.2782,0.4736
+595,Is there infinite energy in zero point energy and infinite virtual particles in ,None,None,True Negative,0.3011,0.5103
+596,What dog breed has the strongest bite pressure? How is this determined?,None,None,True Negative,0.3245,0.5044
+597,Was the Egyptian god Horus really born on December 25?,None,None,True Negative,0.2729,0.4660
+598,What are the safety precautions on handling shotguns proposed by the NRA in Alas,None,None,True Negative,0.1737,0.6389
+599,What do you think about the Indian Government policy of not circulating INR 500 ,None,ID_298,False Positive,0.8363,0.4822
+600,How will real estate prices be affected in India after banning of 500 and 1000 r,None,None,True Negative,0.7315,0.4377
+601,How should I improve my English speaking and writing skills?,None,None,True Negative,0.7461,0.6797
+602,Can you buy a car safely from eBay or Craigslist? How would you go about doing i,None,None,True Negative,0.2830,0.4325
+603,How do I create own search engine?,None,None,True Negative,0.3211,0.5581
+604,What should I do to reduce weight?,None,None,True Negative,0.6952,0.4289
+605,What's your New Year 2017 resolution?,None,ID_115,False Positive,0.8343,0.5574
+606,What are the best programming languages to learn today?,None,None,True Negative,0.6074,0.7296
+607,How can one earn money online without investment?,None,None,True Negative,0.7472,0.4991
+608,How did Corridor Digital make their stop motion videos?,None,None,True Negative,0.2576,0.6712
+609,What do you think of the decision by the Indian Government to demonetize 500 and,None,ID_298,False Positive,0.9699,0.5928
+610,How do I add an image to a question on Quora?,None,None,True Negative,0.5425,0.4441
+611,Which are the top Digital marketing agences in India?,None,None,True Negative,0.5122,0.6739
+612,What is the fastest way to get a PAN card?,None,None,True Negative,0.7208,0.5519
+613,How is GST beneficial for a common man?,None,None,True Negative,0.7290,0.4267
+614,How do you know if someone is a psychopath? I am feeling like I am a psychopath ,None,None,True Negative,0.4302,0.5325
+615,What is the difference between scripting language and web technology?,None,None,True Negative,0.4219,0.5689
+616,What is the best way to lose calories fast?,None,None,True Negative,0.5140,0.5091
+617,Instagram (product): How can I know who visits my Instagram profile?,None,None,True Negative,0.6527,0.4546
+618,How I can I logout from Quora?,None,None,True Negative,0.5592,0.4614
+619,How can I recover data on a broken iPhone?,None,None,True Negative,0.3714,0.4121
+620,"As a novice writer, what are some tips to get beyond writer's block?",None,None,True Negative,0.5407,0.4491
+621,Why do people ask questions on Quora that are easily answerable via a quick inte,None,ID_15,False Positive,0.8509,0.4014
+622,Why do people ask questions on Quora that are easily to find answers too on Goog,ID_256,ID_15,False Positive,0.8966,0.4718
+623,What are the easy ways to earn money online?,ID_234,ID_138,False Positive,0.8658,0.4945
+624,What is your favorite Prabhas movie and why?,None,None,True Negative,0.4260,0.4155
+625,What is/are your New Year resolutions for 2017?,None,ID_115,False Positive,0.8327,0.4566
+626,How do I reduce my anger?,None,None,True Negative,0.6666,0.5248
+627,What is your worst birthday memory? Why?,None,None,True Negative,0.4277,0.4915
+628,Do you believe in free will?,None,None,True Negative,0.5510,0.4676
+629,Can skipping increase my height?,None,None,True Negative,0.4421,0.4015
+630,"Physically, how does it feel to be old?",None,None,True Negative,0.3416,0.5438
+631,What does it feel like to have a miscarriage?,None,None,True Negative,0.4176,0.4401
+632,What is main difference between synchronous machine and induction motor?,None,None,True Negative,0.3285,0.4617
+633,How can I boost the sale on my E-commerce website?,None,None,True Negative,0.3853,0.4252
+634,What keeps all the 8 planets in a planer orbit? How come the planets not loose t,None,None,True Negative,0.2789,0.4055
+635,What is the best way to prepare for any competitive exam?,None,None,True Negative,0.6245,0.5226
+636,What is the best Hollywood movie of 2016 and why?,None,None,True Negative,0.7797,0.4737
+637,What is the best historical novel?,None,None,True Negative,0.3610,0.3996
+638,What are the best car accessories?,None,None,True Negative,0.4110,0.4232
+639,Which is the best laptop under 40000 INR?,None,None,True Negative,0.7959,0.5136
+640,What's the difference in a wedding between western country and Chinese country?,None,None,True Negative,0.6959,0.4783
+641,Which are the best places in hauz khas?,None,None,True Negative,0.3073,0.5716
+642,"What is the primary, principle purpose of life?",None,None,True Negative,0.4881,0.4181
+643,Who is your favorite musician or band and why?,None,None,True Negative,0.4583,0.4897
+644,How is being transgender not a mental illness?,None,None,True Negative,0.2479,0.6158
+645,Where is the wildest place you ever had sex?,None,None,True Negative,0.6134,0.6379
+646,Why are my logical questions marked as needing clarification?,ID_146,None,False Negative,0.7316,0.4749
+647,What are the remedies of equity?,None,None,True Negative,0.1868,0.4230
+648,How can I speak English more fluently?,None,None,True Negative,0.6994,0.4593
+649,What is the best way to teach children the alphabet?,None,None,True Negative,0.5892,0.3922
+650,Which is the best phone under 15000 Rs.?,None,None,True Negative,0.5362,0.4455
+651,What purpose do you find in life?,None,None,True Negative,0.4707,0.4900
+652,How did you attract your ex to come back?,None,None,True Negative,0.2951,0.4406
+653,"If gay marriage is legal, then what's to stop people who want to reintroduce pol",None,None,True Negative,0.4676,0.4506
+654,What is India's relationship with Bangladesh?,None,None,True Negative,0.4351,1.2382
+655,Why did the Universe get created ?,None,None,True Negative,0.3165,1.7636
+656,How can I Transfer Music from iPhone to Mac without iTunes?,None,None,True Negative,0.2436,0.4816
+657,What are some of the things that make you angry?,None,None,True Negative,0.2749,0.4478
+658,Are there Quorans who ask a question and answer it themselves?,None,None,True Negative,0.4379,0.5776
+659,How does the HP OfficeJet 4620 Airprint compare to the HP DesignJet T795 44-in P,ID_99,ID_99,True Positive,0.9149,0.4908
+660,What are some of the best music albums ever?,None,None,True Negative,0.4376,0.4751
+661,I want to buy the best Android phone. Which one should I buy?,None,None,True Negative,0.3425,0.5082
+662,What ways will you suggest to curb air pollution in delhi? How will they be impl,None,None,True Negative,0.3067,0.3925
+663,What is the current scientific thinking on the cause of homosexuality?,None,None,True Negative,0.3437,0.3911
+664,Are people born smart or do they learn to be smart?,None,None,True Negative,0.4994,0.4479
+665,Is there any way I can contact Keanu Reeves?,None,None,True Negative,0.2744,0.4082
+666,Which book should I start with for the GATE preparation?,None,None,True Negative,0.4625,0.4019
+667,How easily could the US invade the UK?,None,None,True Negative,0.3037,0.5021
+668,How are Kerala and Keralites different from other states in India? What are some,None,None,True Negative,0.2600,0.5594
+669,What is the best way to get rid of acne?,None,None,True Negative,0.4128,0.4426
+670,Have you been scammed? What happened and what did you lose?,None,None,True Negative,0.3547,0.5796
+671,What do you think about ban on Rs. 500 and Rs. 1000 currency notes?,None,ID_298,False Positive,0.8533,0.4990
+672,How do we control our own thoughts?,None,None,True Negative,0.3967,0.5660
+673,What is equilibrium constant?,None,None,True Negative,0.1828,0.4757
+674,How do social work and sociology differ?,None,None,True Negative,0.2783,0.5361
+675,What the best way to improve English?,None,ID_188,False Positive,0.9410,0.4588
+676,Which are the best Bollywood songs ever?,None,None,True Negative,0.3838,0.4401
+677,"What is Delta Charting Group in Tucson, Arizona?",None,None,True Negative,0.1911,0.4273
+678,How does Flipkart make profits?,None,None,True Negative,0.2860,0.5024
+679,Why are Youtube videos not playing? How can I fix this?,None,None,True Negative,0.3723,0.3912
+680,Does green tea really reduces weight?,None,None,True Negative,0.3638,1.5796
+681,"In the end, what seems to be the most important things in life?",None,None,True Negative,0.4414,0.4928
+682,What are some ways to negotiate a higher salary?,None,None,True Negative,0.3620,0.4406
+683,What are some effective study and exam-testing habits or tricks that you would r,None,None,True Negative,0.5823,0.4122
+684,Is it possible to prepare IAS and BANK exam at the same time?,None,None,True Negative,0.4837,0.4045
+685,"With the terrorist attack in Uri, is going to war with Pakistan is the only opti",None,None,True Negative,0.6947,0.3916
+686,How can I increase my height I am 5'2 and 13 years old?,None,None,True Negative,0.5692,0.4314
+687,What is the most difficult lesson to teach?,None,None,True Negative,0.3254,0.3992
+688,Which are some of the best web series to watch?,None,None,True Negative,0.4778,0.3922
+689,Will the Supreme Court's decision of playing the National Anthem before movie sc,None,None,True Negative,0.3202,0.7677
+690,How do Imake huge profits in Nifty?,None,None,True Negative,0.3360,0.5072
+691,What is the expected cutoff for the KVPY 2016?,None,None,True Negative,0.2873,0.4833
+692,What is your favourite painting?,None,None,True Negative,0.4437,0.5494
+693,"Is Federer unlucky that Nadal, the son of the gun was born in the same era?",None,None,True Negative,0.1972,0.5370
+694,Why does airbnb disable accounts?,None,None,True Negative,0.3420,0.4530
+695,What's the quickest way to get rid of belly fat?,None,None,True Negative,0.4364,0.7247
+696,Can trump get elected?,None,None,True Negative,0.5116,0.4544
+697,What's your New Year's resolution for 2017?,None,ID_115,False Positive,0.8389,0.4289
+698,"What is the best, and the shortest way to happiness?",None,None,True Negative,0.4397,0.4041
+699,How do prepare the prelims exam of IBPS PO?,None,None,True Negative,0.4813,0.4812
+700,What is the difference between Jainism and Buddhism?,None,None,True Negative,0.4091,5.8110
+701,Does long distance relationships actually work?,None,ID_14,False Positive,0.8786,0.4948
+702,What are some other movies like Lucy?,None,None,True Negative,0.3887,0.4751
+703,Can i get pregnant the day after my period ends?,None,None,True Negative,0.2200,1.0885
+704,How waves are formed?,None,None,True Negative,0.2563,0.4135
+705,What are the pros and cons of the new GST bill in India?,None,None,True Negative,0.6401,0.4614
+706,How can I get rank in IPCC MAY 2017?,None,None,True Negative,0.4246,0.5595
+707,What are your reasons for voting for Trump?,None,None,True Negative,0.5324,0.5008
+708,What is the scientific evidence to support macro evolution?,None,None,True Negative,0.4685,0.5096
+709,"If Hitler’s Germany hadn’t attacked the Soviet Union, would the Allies have won ",None,None,True Negative,0.3164,0.4575
+710,Who will win the US presidential elections 2016: Hillary Clinton or Donald Trump,None,None,True Negative,0.7490,0.4425
+711,What is the agenda of isis?,None,None,True Negative,0.3059,0.8808
+712,Do deaf people 'hear' a voice in their head when reading words?,None,None,True Negative,0.3074,1.2426
+713,Does it make sense to ask commercial airline passengers to switchoff cellphones ,None,None,True Negative,0.2740,0.9847
+714,What are the best programming languages to learn today?,None,None,True Negative,0.6074,0.5417
+715,How can I earn money online or have an online job?,None,None,True Negative,0.7728,0.4827
+716,How do I possibly dress like it's the year called 1990 if I'm a guy?,None,None,True Negative,0.2840,0.8474
+717,How you make money?,None,None,True Negative,0.5292,0.4090
+718,What do you feel is the purpose of life?,None,None,True Negative,0.4975,0.4581
+719,Does it turn off a guy to drink 2 4lokos in his car before going into a bar?,None,None,True Negative,0.2961,0.5278
+720,What are the best ways to improve my writing skills in English?,None,ID_188,False Positive,0.8460,0.6312
+721,What are some inspiring short films?,None,None,True Negative,0.4001,0.4936
+722,There are brilliant minds out there who change the whole context of one's questi,None,None,True Negative,0.4906,0.5319
+723,How do I know if I got a panic attack?,None,None,True Negative,0.4492,2.1896
+724,How do I draw realistic hair with pencil?,None,None,True Negative,0.2778,0.4394
+725,What is the best way to inprove my English writing ability?,None,None,True Negative,0.7701,0.4731
+726,How is it to not want kids but have one anyways?,None,None,True Negative,0.5780,0.4390
+727,How can you get Hulu free for two months?,None,None,True Negative,0.3296,0.4382
+728,What is the QuickBooks Hosting Support Number?,None,None,True Negative,0.7753,0.3858
+729,What are examples of a rational choice theory?,None,None,True Negative,0.2717,0.5121
+730,"What is the difference between democratic socialism, and social democracy?",None,None,True Negative,0.2783,0.4875
+731,How do I earn money through a blog?,None,None,True Negative,0.6071,0.5241
+732,Where can I learn data structures and algorithms online?,None,None,True Negative,0.5358,0.5355
+733,What are three habits that highly productive people have on a daily basis?,None,None,True Negative,0.3136,0.4152
+734,What are the risks associated with mutual funds? How to reduce such risk?,None,None,True Negative,0.3298,1.4836
+735,Is there any treatment for lactose intolerance?,None,None,True Negative,0.2478,0.4564
+736,What are some of the famous conspiracy theories that came true?,None,None,True Negative,0.3337,0.4664
+737,Why do some people think the Earth is flat?,None,None,True Negative,0.2959,0.4077
+738,What is the best imaginary world in entertainment or literature? ,None,None,True Negative,0.3450,0.4209
+739,How do I deal with conservative parents?,None,None,True Negative,0.3152,0.4362
+740,What are some mind-blowing iPhone/Android gadgets that most people don't know ab,ID_218,None,False Negative,0.7408,0.5325
+741,When I get paid by Paytm by someone how do I transfer it to my bank account?,None,None,True Negative,0.2766,0.5767
+742,What are some tips for getting into a final club at Harvard?,None,None,True Negative,0.4205,0.4326
+743,What are the effects of long term sleep deprivation?,None,None,True Negative,0.2273,0.6920
+744,Who made over 10 million dollars playing poker?,None,None,True Negative,0.3464,0.4414
+745,How one can crack any interview?,None,None,True Negative,0.3586,0.4015
+746,Why did Napoleon invade Russia?,None,None,True Negative,0.4230,0.4084
+747,Will cannabis be legal in California this year?,None,None,True Negative,0.3353,0.4233
+748,What are some good old songs?,None,None,True Negative,0.5475,0.4288
+749,Why do people drive so slowly on the left lane in Hawaii?,None,None,True Negative,0.7385,0.5389
+750,Is it the right time to buy Welspun India for long term?,None,None,True Negative,0.3323,0.3985
+751,What do recruiters value in candidates?,None,None,True Negative,0.3304,0.5427
+752,Is there any scientific proof for the existence of aliens?,None,ID_41,False Positive,0.8100,0.4460
+753,Is there a U.S. public pension fund database?,None,None,True Negative,0.4983,0.4690
+754,How can you delete your Yahoo mail account?,None,None,True Negative,0.4371,0.4195
+755,Why do you waer makeup?,None,None,True Negative,0.3119,0.4588
+756,What is the best way to make a suicide look like an accident?,None,None,True Negative,0.3007,0.4757
+757,Who were the greatest heroes of the Trojan War? How did they became heroes?,None,None,True Negative,0.2635,0.5198
+758,How can I improve my fluency in English to face a more confortable job interview,None,None,True Negative,0.5882,0.4195
+759,How can I check mobile battery capacity?,None,None,True Negative,0.2935,0.4875
+760,How did you feel when you had sex for the first time?,None,None,True Negative,0.4109,0.5259
+761,How can a person become interesting?,None,None,True Negative,0.4591,0.4470
+762,What are some good unknown computer hacks?,None,None,True Negative,0.5318,0.4331
+763,What is your favorite thing about your life?,None,None,True Negative,0.4125,0.4351
+764,Is required 2000 Rs notes?,None,None,True Negative,0.5368,0.4882
+765,How do I make money flying my drone?,None,None,True Negative,0.5121,0.4583
+766,How much money do I need to live comfortably in New York City?,None,None,True Negative,0.3403,0.4076
+767,Which is the best programming language for a beginner to learn?,None,None,True Negative,0.5911,0.4090
+768,What is GST bill and how it is going to benefit middle class people?,None,None,True Negative,0.6516,0.5027
+769,What's the best online resource to learn C?,None,None,True Negative,0.7209,0.4156
+770,What's the best earphones in India under 2000?,None,None,True Negative,0.4200,0.5175
+771,How do I know someone blocked me on Facebook?,None,None,True Negative,0.5345,1.7838
+772,What are some good Telugu movies?,None,None,True Negative,0.4182,0.4100
+773,Can I become a good doctor with an average IQ?,None,None,True Negative,0.3642,0.4922
+774,How can I create multiple streams of income?,None,None,True Negative,0.4877,0.4246
+775,What do guys find most attractive about a girl?,None,None,True Negative,0.3024,0.4034
+776,How can I be a better person and improve my questions on Quora?,None,None,True Negative,0.5369,0.5237
+777,What is the chance that Trump will become president?,None,None,True Negative,0.5180,0.4486
+778,How can I make money with memes?,None,None,True Negative,0.5805,0.5150
+779,What's Stephen King's writing style?,None,None,True Negative,0.3426,0.4514
+780,What should I do to improve my English ?,None,None,True Negative,0.7981,0.4500
+781,How much money can I earn from the internet?,None,None,True Negative,0.6206,0.7482
+782,What is the solution to control anger?,None,None,True Negative,0.4109,0.5022
+783,Can the sum of two vectors be equal to either vector?,None,None,True Negative,0.2627,0.4233
+784,"Why Central Govt banned old 500 and 1000 Rs note, but issued new 500 and 2000 Rs",None,None,True Negative,0.6444,0.5246
+785,What would be the effect on India if Donald Trump really becomes the president o,None,None,True Negative,0.4894,0.7824
+786,What is the best online coach for medical post-graduate entrance exam preparatio,None,None,True Negative,0.5169,0.5499
+787,What is triangle law of vector addition?,None,None,True Negative,0.1995,1.9097
+788,How do I getting outsource projects from us?,None,None,True Negative,0.3703,0.4768
+789,Who is the greatest traitor in India?,None,None,True Negative,0.3416,0.4240
+790,Examples for Newtons second law?,None,None,True Negative,0.4422,0.4853
+791,"In English, which sentence has all letters of the alphabet?",None,None,True Negative,0.3339,0.5375
+792,How do I stop being such a racist?,None,None,True Negative,0.4162,0.4282
+793,Is robot a machine or mechanisms?,None,None,True Negative,0.3575,0.4815
+794,How can someone invent a time machine?,None,None,True Negative,0.4488,0.5337
+795,Is a brain transplant theoretically possible?,None,None,True Negative,0.3588,0.4922
+796,What are some secrets which you have never told anybody?,None,None,True Negative,0.3451,0.4972
+797,"In HTML, how do you start a new line?",None,None,True Negative,0.2951,0.4175
+798,What is the best book to read on how to become rich?,None,None,True Negative,0.4738,0.5294
+799,What does it mean when you have your menstrual cycle for two weeks?,None,None,True Negative,0.1764,0.4776
+800,How can I feel love?,None,None,True Negative,0.5761,0.6129
+801,Why was the cross product defined to give a perpendicular vector?,None,None,True Negative,0.2161,1.9776
+802,What is the use of a RS-232 cable?,None,None,True Negative,0.2168,0.4253
+803,How can I get admission in the IITs?,None,None,True Negative,0.6832,0.4455
+804,What are some things about Quora that most of the people don't know?,None,None,True Negative,0.6253,0.4866
+805,What is actual meaning of life?,None,None,True Negative,0.5666,0.4478
+806,How should I loose weight?,None,None,True Negative,0.6617,0.3932
+807,How difficult is it for the average person to become a computer programmer?,None,None,True Negative,0.4229,0.9892
+808,How can I lose 4kg weight?,ID_268,ID_268,True Positive,1.0000,0.5461
+809,What are pi and sigma bonds?,None,None,True Negative,0.2019,0.7029
+810,Can you save money by shopping wisely?,None,None,True Negative,0.2673,0.5053
+811,Why in your opinion were certain cities able to profit during the industrial era,None,None,True Negative,0.2693,1.1354
+812,Why did you join ISIS?,None,None,True Negative,0.3354,0.4532
+813,What is best way for earning money?,None,None,True Negative,0.6714,0.4905
+814,What is surgical strike by India?,None,None,True Negative,0.5285,1.7952
+815,Is a heavy cricket bat helpful while playing with tennis cricket bat?,None,None,True Negative,0.2519,0.4016
+816,How do you find the percent of two numbers?,None,None,True Negative,0.2589,0.7290
+817,How do I know the person's name seated next to me in flight?,None,None,True Negative,0.2811,0.4215
+818,What would be the best programming language to DIY learn today?,None,None,True Negative,0.5987,0.5165
+819,Can you find someone's name from his photo?,None,None,True Negative,0.3180,2.1892
+820,What is the greatest Christmas song of all time?,None,None,True Negative,0.3131,0.4265
+821,Where can I get best assistance in Sydney for any property purchasing?,None,None,True Negative,0.2609,0.4340
+822,How do I build traffic to my website?,None,None,True Negative,0.3279,0.5132
+823,"Which is better, Coke or Pepsi?",None,None,True Negative,0.3196,0.5223
+824,What are some ways that a Donald Trump presidency may actually be good for Ameri,None,None,True Negative,0.6955,0.4251
+825,What does receiving anal sex feel like?,None,None,True Negative,0.3819,0.4956
+826,What is the difference between distilled water and purified water?,None,None,True Negative,0.3074,0.5564
+827,How can I stop caring about a girl who doesn't care about me?,None,None,True Negative,0.4771,0.5249
+828,What is the best way to download a movie?,None,None,True Negative,0.5312,0.4666
+829,Why moving iron instruments work on AC and DC supply both but moving coil instru,None,None,True Negative,0.2255,0.4939
+830,Does iPhone 5 sound better than iPod classic?,None,None,True Negative,0.2887,1.0248
+831,How will it affect poor people by banning rs 500 & 1000?,None,None,True Negative,0.7082,0.5142
+832,What was one of your life changing experiences?,None,None,True Negative,0.5193,0.4350
+833,How can I apply to join Accenture?,None,None,True Negative,0.3746,0.4339
+834,If we had a good first date and he tried to kiss me and texted me right after to,None,ID_39,False Positive,0.9616,0.4340
+835,How is everyone doing?,None,None,True Negative,0.2455,0.4111
+836,Is it rude to call Jewish people Jews?,None,None,True Negative,0.3866,0.4395
+837,How is Donald Trump going to make America great again?,None,None,True Negative,0.6236,0.4407
+838,How can I find a good graphic designer?,None,None,True Negative,0.4053,0.4762
+839,How fast do we believe the universe is expanding?,None,None,True Negative,0.2496,0.5404
+840,Why do I want to sleep immediately after an orgasm?,None,None,True Negative,0.3199,0.5450
+841,Why are Republicans against Climate Change evidence?,None,None,True Negative,0.2895,0.6012
+842,Can I play wynk music files in another player?,None,None,True Negative,0.3844,0.5241
+843,Who is the most inspirational person ever?,None,ID_209,False Positive,0.8358,0.4713
+844,How can I dress for a foam party?,None,None,True Negative,0.3113,0.4337
+845,How has Quora improved your life?,None,None,True Negative,0.6077,0.4857
+846,Does love always hurt?,None,None,True Negative,0.3926,0.4385
+847,What are the safety precautions on handling shotguns proposed by the NRA in Sout,None,None,True Negative,0.2015,0.4888
+848,Can India become a developed country from a developing one? Do we really get tha,None,None,True Negative,0.4023,0.8075
+849,What foods and drinks are widely believed to be aphrodisiacs?,None,None,True Negative,0.3366,0.6348
+850,What are some tools of critical thinking for ethics?,None,None,True Negative,0.3229,0.4884
+851,Which is the best dancing academy in pune?,None,None,True Negative,0.4547,0.4581
+852,How harmful is it if a dog eats a chocolate bar? What should be done?,None,None,True Negative,0.4315,0.5157
+853,What are the safety precautions on handling shotguns proposed by the NRA in Alas,None,None,True Negative,0.1737,0.5737
+854,Who would play you in a movie of your life?,None,None,True Negative,0.2997,0.4213
+855,When will you know the result of US 2016 presidential election?,None,None,True Negative,0.6067,0.6177
+856,Do you have any regrets in your life?,None,None,True Negative,0.5464,0.4434
+857,When is the world going to the end?,None,None,True Negative,0.4011,0.4860
+858,How can I go to Google Summer of Code?,None,None,True Negative,0.4379,0.4334
+859,What is the truth behind the Bermuda Triangle?,None,None,True Negative,0.3439,0.4654
+860,How can I locate a person using a cell phone number?,None,None,True Negative,0.4049,0.4250
+861,What is the easiest way to earn money using internet?,None,ID_138,False Positive,0.8108,0.4167
+862,How can you delete your Yahoo Mail ID?,None,None,True Negative,0.4404,0.4312
+863,Meshing in hypermesh?,None,None,True Negative,0.1897,0.4732
+864,Which was the best film of 2016?,None,ID_189,False Positive,0.8335,0.5155
+865,What dog food brand is best for yorkie puppies?,None,None,True Negative,0.6813,0.5874
+866,Which came first: chicken or the egg?,None,None,True Negative,0.2124,0.3917
+867,Why are people on Quora so obsessed with people's high IQs?,None,None,True Negative,0.4771,0.4692
+868,How can you determine the variable cost ratio formula?,None,None,True Negative,0.2141,0.4359
+869,How can I gain weight but also eat healthy?,None,None,True Negative,0.4504,0.4392
+870,What is the best way to avoid procrastination?,None,None,True Negative,0.5062,0.9832
+871,Is it cheaper to buy tickets at the airport or online?,None,None,True Negative,0.5349,0.5922
+872,Reservations is good?,None,None,True Negative,0.2534,0.7100
+873,What is the best book for JEE Mains?,None,None,True Negative,0.6270,0.4026
+874,What was the most embarassing moment because of your clothes?,None,None,True Negative,0.3196,0.4254
+875,Who Invented the internet and how was it first used?,None,None,True Negative,0.2321,0.5374
+876,"What were your experiences when you had """"roll no.1""""?",None,None,True Negative,0.3104,0.4436
+877,How do I contact someone on Quora?,None,None,True Negative,0.5923,0.4575
+878,What are the consequences of ingesting dish soap?,None,None,True Negative,0.3906,0.4557
+879,How reliable are PS3 slims?,None,None,True Negative,0.3423,0.5526
+880,When can we expect rbi assistant 2016 notification?,None,None,True Negative,0.3069,0.4164
+881,How would utilitarianism evaluate the banality of evil (eichmann poses)?,None,None,True Negative,0.2941,0.4527
+882,How can the Big Bang be created by vacuum fluctuations if time didn't exist befo,None,None,True Negative,0.3506,0.6508
+883,What are some interesting things to do when bored?,None,None,True Negative,0.4857,0.4344
+884,How can I train my mind to forget someone I love?,None,None,True Negative,0.5717,0.4910
+885,What is that good logical reason behind scrapping the 1000 Rs. note and introduc,None,None,True Negative,0.5969,0.4587
+886,What is the meaning of our life?,None,None,True Negative,0.5885,0.5176
+887,What are adverbs? What are some kind of adverbs?,None,None,True Negative,0.2246,0.4729
+888,What is the purpose of a mail merge and why are they used?,None,None,True Negative,0.2431,0.5646
+889,What did you enjoy most in your undergraduate academic experience?,None,None,True Negative,0.3808,0.5175
+890,How do I cook manchurian?,None,None,True Negative,0.3091,0.4683
+891,How is life like a surgeon?,None,None,True Negative,0.3677,0.4473
+892,How do prepare for IAS for a fresher?,None,None,True Negative,0.5440,0.4308
+893,What is the most beautiful place you have visited?,None,None,True Negative,0.4115,0.6054
+894,What is the difference between rational no. And fractions?,None,None,True Negative,0.2157,0.5187
+895,How do I lose weight?,None,None,True Negative,0.6327,0.5771
+896,Is there an easy way to transfer Google Authenticator codes to a new device?,None,None,True Negative,0.3237,0.4556
+897,Have you ever met a celebrity? Who were they and what were they like?,None,None,True Negative,0.4385,0.4626
+898,Why do most of the developers in Silicon Valley prefer OS X over Linux or Window,None,None,True Negative,0.3673,0.3825
+899,How do I know If I'm really in love?,None,ID_121,False Positive,0.8627,0.5653
+900,Why is the suicide rate high in Japan?,None,None,True Negative,0.3118,0.4929
+901,Is there any conspiracy theory proven true?,None,None,True Negative,0.4946,0.4097
+902,What is the derivative of x! (X factorial)?,None,None,True Negative,0.1923,0.6551
+903,How fast does hair grow?,None,None,True Negative,0.2230,0.4651
+904,What must I do to have good handwriting?,None,None,True Negative,0.6129,0.8424
+905,Does DNA change during the life?,None,None,True Negative,0.2610,0.5825
+906,Which book changed your life the most?,None,None,True Negative,0.4138,0.4581
+907,Who are the youngest billionaires in the world?,None,None,True Negative,0.4443,0.7590
+908,Why did MS Dhoni give up captaincy?,None,None,True Negative,0.3756,0.5380
+909,What Quora means?,None,None,True Negative,0.5302,0.4723
+910,Why doesn't anyone here answer my questions?,None,None,True Negative,0.6434,0.6100
+911,How do I improve my guitar skills?,None,None,True Negative,0.4709,0.4781
+912,What is the best beginner coding language?,None,None,True Negative,0.5223,0.8741
+913,How can I slowly lose weight?,None,None,True Negative,0.5823,0.4288
+914,What are the skills required to be a successful entrepreneur?,None,None,True Negative,0.3082,0.5156
+915,Should men wear makeup?,None,None,True Negative,0.2965,0.8024
+916,What is happiness?,None,None,True Negative,0.3122,0.4864
+917,How do you turn someone down?,None,None,True Negative,0.4584,0.4337
+918,Why atom is neutral?,None,None,True Negative,0.4279,0.4322
+919,"What are the best ways to lose weight, especially around your core?",None,None,True Negative,0.4645,0.5286
+920,Who is the biggest love marriage astrologer?,None,None,True Negative,0.3043,0.4800
+921,How can I get rid of a pimple on the bridge of my nose?,None,None,True Negative,0.3622,0.5198
+922,How do I earn money through a blog?,None,None,True Negative,0.6071,0.4180
+923,Why did China again object to India's bid at UN to ban JeM chief Masood Azhar?,None,None,True Negative,0.4009,0.5387
+924,How does one prepare for a ServiceNow interview?,None,None,True Negative,0.2960,0.5681
+925,What are the ten best short stories written by Isaac Asimov?,None,None,True Negative,0.3838,0.6489
+926,Should we actually believe in astrologers?,None,None,True Negative,0.4545,0.4849
+927,How can I make women smile at me in a flirting way?,None,None,True Negative,0.4505,0.4468
+928,How do you tell the difference between a crush and a love?,None,None,True Negative,0.6539,0.4229
+929,What is dark matter and should it exist?,None,None,True Negative,0.3690,0.5595
+930,How do I increase the vocabulary?,None,None,True Negative,0.6076,0.4428
+931,If vacuum gravitational and dark energy is created without limit as universe exp,None,None,True Negative,0.3519,0.3856
+932,What are the most efficient methods for me to improve my English?,None,ID_188,False Positive,0.8163,0.5037
+933,What are some common misconceptions about asexuality?,None,None,True Negative,0.4638,0.4731
+934,How can I earn money by writing a blog?,None,None,True Negative,0.5899,0.5356
+935,What is that one thing you would want to change in your society?,None,None,True Negative,0.4719,0.4819
+936,What's the reason India fails in Olympics?,None,None,True Negative,0.3540,0.4331
+937,How do I get a boy to stop following me?,None,None,True Negative,0.3414,0.7296
+938,If the printing of 2000 Rs notes were ongoing before six months then how can Urj,None,None,True Negative,0.4144,0.4320
+939,How do you find who a cell phone number belongs to for free?,None,None,True Negative,0.3546,1.0259
+940,What do men wish women knew without having to say it?,None,None,True Negative,0.3274,0.5130
+941,What is the best question asked on Quora? What was the best answer?,None,None,True Negative,0.4661,0.7747
+942,Is Quora liberal or conservative?,None,None,True Negative,0.4611,0.4557
+943,What are the similarities between Narendra Modi and Donald Trump?,None,None,True Negative,0.5706,0.4551
+944,What are the good human being qualities?,None,None,True Negative,0.3630,0.4754
+945,How do I start learning Python Socket Programming?,None,None,True Negative,0.5598,0.4063
+946,How can I hack other's Whatsapp account remotely?,None,None,True Negative,0.6282,0.5433
+947,How do you potty train large puppies?,None,None,True Negative,0.4062,0.5167
+948,How can I improve my writing skills for blogs?,None,None,True Negative,0.6303,0.4889
+949,How can I keep my natural hair curly when it dries?,None,None,True Negative,0.2368,0.4926
+950,Is it safe to give a cat Benadryl?,None,None,True Negative,0.2481,0.4975
+951,Does masturbation really reduce the sperm count?,None,None,True Negative,0.2775,1.1703
+952,Is it likely to get pregnant during day 3 of my period with unprotected sex?,None,None,True Negative,0.2338,0.3928
+953,Are you against the two party political system?,None,None,True Negative,0.2748,0.4197
+954,What is the principle behind chromatography?,None,None,True Negative,0.3352,0.6420
+955,Where can I find trustworthy backpack manufacturers?,None,None,True Negative,0.2569,0.4924
+956,What are the effects of demonitization of 500 and 1000 rupees notes on real esta,None,None,True Negative,0.7173,0.4072
+957,"What is the Sahara, and how do the average temperatures there compare to the one",None,ID_215,False Positive,0.8344,0.4420
+958,Can we apply all Newton laws on projectile motion?,None,None,True Negative,0.2312,0.4368
+959,How can I explain to a 16 year old about the 2008 financial crisis?,None,None,True Negative,0.3906,0.4352
+960,Can India regain control in PoK areas?,None,None,True Negative,0.5245,0.4286
+961,What would happen if you submerged your arm in fresh water for a month?,None,None,True Negative,0.3349,0.4456
+962,What is the human body?,None,None,True Negative,0.3032,0.4350
+963,"Why do dogs get """"stuck"""" together after mating?",None,None,True Negative,0.3850,0.5742
+964,What is the difference between the Scripting language and programming languages?,None,None,True Negative,0.3999,0.4435
+965,Is PM Narendra Modi the brand ambassador of Reliance Jio?,None,None,True Negative,0.4658,0.5029
+966,Before the Big Bang was it in complete darkness?,None,None,True Negative,0.3554,0.5102
+967,Where can I find a surf (Speeded Up Robust Features) MATLAB Code for Keypoint de,None,None,True Negative,0.2898,0.4378
+968,How did Donald Trump win the Presidential election?,None,None,True Negative,0.5421,0.4569
+969,How does a 21 year old man loose an erection and or ejaculates quickly?,None,None,True Negative,0.3114,0.4230
+970,What are things that make Indians sad?,None,None,True Negative,0.3907,0.4414
+971,How do I hack my wife's phone?,None,None,True Negative,0.7598,0.3960
+972,"If we all evolved from monkeys, then how come monkeys still exist?",None,None,True Negative,0.3503,0.4387
+973,What is the solution to control anger?,None,None,True Negative,0.4109,0.4579
+974,Which is the best joke you have ever heard?,None,ID_174,False Positive,0.8143,0.6017
+975,Why do still people using their caste names at the end of their names though the,None,None,True Negative,0.2924,0.5610
+976,Can people having tattoos donate blood?,None,None,True Negative,0.1937,0.4648
+977,Where and how did you meet your spouse?,None,None,True Negative,0.3652,0.4963
+978,Biswapati Sarkar: When will the music of Pitchers be released?,None,None,True Negative,0.3317,0.4188
+979,There are always people who say that they don't trust Wikipedia sources. What do,None,None,True Negative,0.2464,0.4568
+980,How can I get AIR 1 in the IIT-JEE exam?,None,None,True Negative,0.6190,1.7931
+981,"How cold can the Gobi Desert get, and how do its average temperatures compare to",None,None,True Negative,0.5762,0.4063
+982,What would happen if Donald Trump were assassinated after the election?,None,None,True Negative,0.4275,0.4354
+983,Which is the best college for BBA?,None,None,True Negative,0.3815,0.7364
+984,Is Russia really planning on starting a war with America?,None,None,True Negative,0.4173,0.3952
+985,How much does it cost to file a patent application?,None,None,True Negative,0.2761,0.6793
+986,What are you tired of?,None,None,True Negative,0.2706,0.4828
+987,What are some best ways to earn money without monetary investment or fixed regul,None,None,True Negative,0.6620,0.4099
+988,How can I study for CFA level 1? And what is the best material?,None,None,True Negative,0.4626,0.4339
+989,What country has the best cuisine and why?,None,None,True Negative,0.3662,0.4732
+990,What kind of car did Steve jobs drive?,None,None,True Negative,0.2207,0.3691
+991,How can I make an extra $2000 this month?,None,None,True Negative,0.5028,0.4660
+992,How can I use WhatsApp on PC?,None,None,True Negative,0.3158,0.7370
+993,How do I recover my lost Gmail password if I don't have the same number and don',None,ID_223,False Positive,0.8197,0.4426
+994,What causes addiction?,None,None,True Negative,0.3375,0.4762
+995,Will foreign students studying in the USA be unwelcomed after Donald Trump is el,None,None,True Negative,0.4495,0.4084
+996,How do I enhance my English?,None,None,True Negative,0.7511,0.5033
+997,What is SAT?,None,None,True Negative,0.2343,0.5048
+998,What is disease? What is epidemic?,None,None,True Negative,0.2268,0.3936
+999,Who is going to win the presidential election?,None,None,True Negative,0.7911,0.4310
+1000,Was Lee Kuan Yew a dictator?,None,None,True Negative,0.2637,0.5098

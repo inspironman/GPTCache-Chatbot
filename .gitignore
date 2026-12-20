@@ -9,3 +9,8 @@ __pycache__/
 
 # Ignore environment files
 .env
+
+# Ignore local databases, vector indexes, and test caches
+*.db
+*.index
+.pytest_cache/

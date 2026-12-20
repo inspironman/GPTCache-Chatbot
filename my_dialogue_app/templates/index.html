@@ -2,58 +2,504 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>GPTCache Chat</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GRIPS — Smart Chat Assistant</title>
   <link rel="stylesheet" href="/static/style.css" />
-  <style>
-    .chat-box {
-      max-height: 70vh;
-      overflow-y: auto;
-      padding: 20px;
-      background: #fff;
-      border-radius: 8px;
-      box-shadow: 0 0 5px rgba(0,0,0,0.1);
-    }
-    .message.user {
-      text-align: right;
-    }
-    .message .bubble {
-      display: inline-block;
-      padding: 10px 15px;
-      border-radius: 15px;
-      margin-bottom: 5px;
-      max-width: 70%;
-    }
-    .message.user .bubble {
-      background: #d1e7dd;
-    }
-    .message.bot .bubble {
-      background: #e2e3e5;
-    }
-  </style>
 </head>
-<body class="bg-light">
-<div class="container py-5">
-  <h1 class="mb-4">💬 GPTCache Chatbot</h1>
-  <div class="chat-box mb-3">
-    {% for item in history %}
-      <div class="message user">
-        <div class="bubble">{{ item.question }}</div>
+<body>
+  <div class="page">
+    <header class="header">
+      <div class="header-left">
+        <div class="avatar" aria-hidden="true">G</div>
+        <div>
+          <h1>Smart Chat Assistant</h1>
+          <p class="subtitle">Remembers similar questions for instant answers</p>
+        </div>
       </div>
-      <div class="message bot">
-        <div class="bubble">{{ item.answer }}</div>
-        <small>
-          <span class="badge bg-info">Cached: {{ 'Yes' if item.cached else 'No' }}</span>
-          <span class="badge bg-secondary">Time: {{ item.time }}</span>
-        </small>
+      <div class="header-actions">
+        <button id="benchmarks-btn" class="btn-ghost" type="button">Benchmarks</button>
+        <button id="memory-btn" class="btn-ghost" type="button">Memory</button>
+        <button id="clear-btn" class="btn-ghost" type="button">New Chat</button>
       </div>
-    {% endfor %}
+    </header>
+
+    <section class="stats-bar" aria-label="Performance summary">
+      <div class="stat-pill">
+        <span class="stat-label">Instant Replies</span>
+        <strong id="stat-hits">{{ stats.cache_hits }} / {{ stats.total_queries }} ({{ stats.hit_rate }}%)</strong>
+      </div>
+      <div class="stat-pill">
+        <span class="stat-label">Avg Response</span>
+        <strong id="stat-latency">{{ stats.avg_latency_ms }} ms</strong>
+      </div>
+      <div class="stat-pill">
+        <span class="stat-label">Saved Knowledge</span>
+        <strong id="stat-entries">{{ stats.cached_entries }} topics</strong>
+      </div>
+      <div class="stat-pill">
+        <label class="stat-label" for="sensitivity-select">Sensitivity</label>
+        <select id="sensitivity-select" class="sensitivity-select" aria-label="Cache matching sensitivity">
+          <option value="0.85" {% if stats.similarity_threshold >= 0.80 %}selected{% endif %}>Strict (85%)</option>
+          <option value="0.72" {% if 0.65 <= stats.similarity_threshold < 0.80 %}selected{% endif %}>Balanced (72%)</option>
+          <option value="0.60" {% if stats.similarity_threshold < 0.65 %}selected{% endif %}>Flexible (60%)</option>
+        </select>
+      </div>
+    </section>
+
+    <main id="chat-box" class="chat-card">
+      {% if not history %}
+        <div id="empty-state" class="welcome">
+          <h2>How can I help you today?</h2>
+          <p>Ask anything below. If you ask something similar to a previous question, I'll answer instantly from memory.</p>
+          <div class="examples">
+            <button type="button" class="example-btn" data-prompt="How do I make crispy roasted potatoes?">
+              How do I make crispy roasted potatoes?
+            </button>
+            <button type="button" class="example-btn" data-prompt="Plan a relaxing 3-day weekend trip in Rome">
+              Plan a relaxing 3-day weekend trip in Rome
+            </button>
+            <button type="button" class="example-btn" data-prompt="Write a polite email to reschedule a meeting">
+              Write a polite email to reschedule a meeting
+            </button>
+            <button type="button" class="example-btn" data-prompt="What are 5 simple tips for sleeping better at night?">
+              5 simple tips for sleeping better at night
+            </button>
+          </div>
+          <div class="welcome-actions">
+            <button id="seed-demo-btn" class="btn-subtle" type="button">
+              Load 4 sample topics into Memory
+            </button>
+          </div>
+        </div>
+      {% endif %}
+
+      {% for item in history %}
+        <div class="msg-row user">
+          <div class="bubble">{{ item.question }}</div>
+        </div>
+        <div class="msg-row bot">
+          <div class="bubble markdown-body" data-raw="{{ item.answer }}">{{ item.answer }}</div>
+          <div class="msg-meta">
+            <span class="status-tag {{ 'tag-instant' if item.cached else 'tag-fresh' }}">
+              {{ '⚡ Instant Reply' if item.cached else '✨ Fresh Answer' }}
+            </span>
+            <span>{{ item.latency_ms }} ms</span>
+            {% if item.cached %}
+              <span>&middot; {{ (item.similarity * 100)|round(0)|int }}% match</span>
+            {% endif %}
+            {% if item.matched_question %}
+              <span class="matched-note" title="{{ item.matched_question }}">
+                &middot; Similar to: "{{ item.matched_question[:42] }}{% if item.matched_question|length > 42 %}...{% endif %}"
+              </span>
+            {% endif %}
+          </div>
+        </div>
+      {% endfor %}
+    </main>
+
+    <div id="error-banner" class="error-banner hidden" role="alert"></div>
+
+    <form id="chat-form" action="/chat" method="post" class="composer">
+      <input
+        id="user-input"
+        name="user_message"
+        type="text"
+        placeholder="Type a message..."
+        autocomplete="off"
+        required
+      />
+      <button id="send-btn" class="btn-send" type="submit">Send</button>
+    </form>
   </div>
 
-  <form action="/chat" method="post" class="d-flex">
-    <input name="user_message" type="text" class="form-control me-2" placeholder="Ask me anything..." required>
-    <button class="btn btn-primary">Send</button>
-  </form>
-</div>
+  <!-- Cached Memory Modal -->
+  <div id="memory-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="memory-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="memory-title">Saved Memory</h2>
+          <p class="subtitle">Questions cached locally in FAISS + SQLite</p>
+        </div>
+        <div class="modal-actions">
+          <button id="modal-seed-btn" class="btn-subtle" type="button">Load Sample Topics</button>
+          <button id="close-memory-btn" class="btn-ghost" type="button">Close</button>
+        </div>
+      </div>
+      <div id="memory-list" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Benchmarks Modal -->
+  <div id="benchmarks-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="bench-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="bench-title">18-Month Experiment Benchmarks</h2>
+          <p class="subtitle">Quora Question Pairs (1,000 queries): Local ALBERT vs. OpenAI Embeddings</p>
+        </div>
+        <button id="close-bench-btn" class="btn-ghost" type="button">Close</button>
+      </div>
+      <div id="benchmarks-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script>
+    const chatBox = document.getElementById("chat-box");
+    const chatForm = document.getElementById("chat-form");
+    const userInput = document.getElementById("user-input");
+    const sendBtn = document.getElementById("send-btn");
+    const clearBtn = document.getElementById("clear-btn");
+    const errorBanner = document.getElementById("error-banner");
+    const sensitivitySelect = document.getElementById("sensitivity-select");
+
+    const memoryModal = document.getElementById("memory-modal");
+    const memoryBtn = document.getElementById("memory-btn");
+    const closeMemoryBtn = document.getElementById("close-memory-btn");
+    const memoryList = document.getElementById("memory-list");
+    const modalSeedBtn = document.getElementById("modal-seed-btn");
+    const seedDemoBtn = document.getElementById("seed-demo-btn");
+
+    const benchModal = document.getElementById("benchmarks-modal");
+    const benchBtn = document.getElementById("benchmarks-btn");
+    const closeBenchBtn = document.getElementById("close-bench-btn");
+    const benchBody = document.getElementById("benchmarks-body");
+
+    function escapeHtml(str) {
+      return str
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function renderMarkdown(raw) {
+      const safe = escapeHtml(raw || "");
+      const lines = safe.split(/\r?\n/);
+      let html = "";
+      let inUl = false;
+      let inOl = false;
+
+      const closeLists = () => {
+        if (inUl) { html += "</ul>"; inUl = false; }
+        if (inOl) { html += "</ol>"; inOl = false; }
+      };
+
+      const inline = (t) => t
+        .replace(/`([^`]+)`/g, "<code>$1</code>")
+        .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+        .replace(/\*([^*]+)\*/g, "<em>$1</em>");
+
+      for (const line of lines) {
+        const trimmed = line.trim();
+        if (!trimmed) { closeLists(); continue; }
+        if (/^---+$/.test(trimmed)) { closeLists(); html += "<hr>"; continue; }
+        const hMatch = trimmed.match(/^(#{1,4})\s+(.*)$/);
+        if (hMatch) {
+          closeLists();
+          const level = Math.min(4, hMatch[1].length + 1);
+          html += `<h${level}>${inline(hMatch[2])}</h${level}>`;
+          continue;
+        }
+        const ulMatch = trimmed.match(/^[-*•]\s+(.*)$/);
+        if (ulMatch) {
+          if (inOl) { html += "</ol>"; inOl = false; }
+          if (!inUl) { html += "<ul>"; inUl = true; }
+          html += `<li>${inline(ulMatch[1])}</li>`;
+          continue;
+        }
+        const olMatch = trimmed.match(/^\d+\.\s+(.*)$/);
+        if (olMatch) {
+          if (inUl) { html += "</ul>"; inUl = false; }
+          if (!inOl) { html += "<ol>"; inOl = true; }
+          html += `<li>${inline(olMatch[1])}</li>`;
+          continue;
+        }
+        closeLists();
+        html += `<p>${inline(trimmed)}</p>`;
+      }
+      closeLists();
+      return html || safe;
+    }
+
+    document.querySelectorAll(".markdown-body[data-raw]").forEach((el) => {
+      el.innerHTML = renderMarkdown(el.dataset.raw);
+    });
+
+    function updateStats(stats) {
+      if (!stats) return;
+      document.getElementById("stat-hits").textContent =
+        `${stats.cache_hits} / ${stats.total_queries} (${stats.hit_rate}%)`;
+      document.getElementById("stat-latency").textContent = `${stats.avg_latency_ms} ms`;
+      document.getElementById("stat-entries").textContent = `${stats.cached_entries} topics`;
+    }
+
+    function showError(msg) {
+      errorBanner.textContent = msg;
+      errorBanner.classList.remove("hidden");
+    }
+
+    function clearError() {
+      errorBanner.textContent = "";
+      errorBanner.classList.add("hidden");
+    }
+
+    function createBotRow() {
+      const empty = document.getElementById("empty-state");
+      if (empty) empty.remove();
+
+      const row = document.createElement("div");
+      row.className = "msg-row bot";
+
+      const bubble = document.createElement("div");
+      bubble.className = "bubble markdown-body";
+      bubble.textContent = "Thinking...";
+      row.appendChild(bubble);
+
+      const metaEl = document.createElement("div");
+      metaEl.className = "msg-meta";
+      row.appendChild(metaEl);
+
+      chatBox.appendChild(row);
+      chatBox.scrollTop = chatBox.scrollHeight;
+      return { row, bubble, metaEl };
+    }
+
+    function appendUserMessage(text) {
+      const empty = document.getElementById("empty-state");
+      if (empty) empty.remove();
+
+      const row = document.createElement("div");
+      row.className = "msg-row user";
+      const bubble = document.createElement("div");
+      bubble.className = "bubble";
+      bubble.textContent = text;
+      row.appendChild(bubble);
+      chatBox.appendChild(row);
+      chatBox.scrollTop = chatBox.scrollHeight;
+    }
+
+    function renderMeta(metaEl, meta) {
+      metaEl.innerHTML = "";
+      const tag = document.createElement("span");
+      tag.className = `status-tag ${meta.cached ? "tag-instant" : "tag-fresh"}`;
+      tag.textContent = meta.cached ? "⚡ Instant Reply" : "✨ Fresh Answer";
+      metaEl.appendChild(tag);
+
+      const lat = document.createElement("span");
+      lat.textContent = `${meta.latency_ms} ms`;
+      metaEl.appendChild(lat);
+
+      if (meta.cached) {
+        const matchPct = document.createElement("span");
+        matchPct.textContent = `· ${Math.round(meta.similarity * 100)}% match`;
+        metaEl.appendChild(matchPct);
+      }
+
+      if (meta.matched_question) {
+        const matched = document.createElement("span");
+        matched.className = "matched-note";
+        matched.title = meta.matched_question;
+        const shortQ = meta.matched_question.length > 42
+          ? meta.matched_question.slice(0, 42) + "..."
+          : meta.matched_question;
+        matched.textContent = `· Similar to: "${shortQ}"`;
+        metaEl.appendChild(matched);
+      }
+    }
+
+    async function sendMessage(text) {
+      clearError();
+      const trimmed = text.trim();
+      if (!trimmed) return;
+
+      appendUserMessage(trimmed);
+      userInput.value = "";
+      sendBtn.disabled = true;
+      sendBtn.textContent = "Sending...";
+
+      const { row, bubble, metaEl } = createBotRow();
+      row.classList.add("typing");
+      let fullText = "";
+
+      try {
+        const res = await fetch("/api/chat/stream", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ message: trimmed }),
+        });
+
+        if (!res.ok) {
+          const err = await res.json();
+          row.remove();
+          showError(err.detail || "Something went wrong.");
+          return;
+        }
+
+        const reader = res.body.getReader();
+        const decoder = new TextDecoder();
+        let buffer = "";
+
+        while (true) {
+          const { value, done } = await reader.read();
+          if (done) break;
+          buffer += decoder.decode(value, { stream: true });
+
+          const parts = buffer.split("\n\n");
+          buffer = parts.pop() || "";
+
+          for (const part of parts) {
+            const lines = part.split("\n");
+            let eventName = "message";
+            let dataStr = "";
+            for (const line of lines) {
+              if (line.startsWith("event:")) eventName = line.slice(6).trim();
+              if (line.startsWith("data:")) dataStr += line.slice(5).trim();
+            }
+            if (!dataStr) continue;
+            const payload = JSON.parse(dataStr);
+
+            if (eventName === "chunk") {
+              row.classList.remove("typing");
+              fullText += payload.text;
+              bubble.innerHTML = renderMarkdown(fullText);
+              chatBox.scrollTop = chatBox.scrollHeight;
+            } else if (eventName === "done") {
+              renderMeta(metaEl, payload);
+              updateStats(payload.stats);
+            } else if (eventName === "error") {
+              row.remove();
+              showError(payload.detail || "Streaming error.");
+            }
+          }
+        }
+      } catch (err) {
+        row.remove();
+        showError(`Connection error: ${err.message}`);
+      } finally {
+        sendBtn.disabled = false;
+        sendBtn.textContent = "Send";
+        userInput.focus();
+      }
+    }
+
+    async function loadMemory() {
+      const res = await fetch("/api/cache");
+      const data = await res.json();
+      updateStats(data.stats);
+      memoryList.innerHTML = "";
+
+      if (!data.entries.length) {
+        memoryList.innerHTML = `<p class="empty-note">No saved topics yet. Ask a question or load sample topics!</p>`;
+        return;
+      }
+
+      for (const item of data.entries) {
+        const card = document.createElement("div");
+        card.className = "memory-item";
+
+        const info = document.createElement("div");
+        const q = document.createElement("div");
+        q.className = "memory-q";
+        q.textContent = item.question;
+        const a = document.createElement("div");
+        a.className = "memory-a";
+        a.textContent = item.answer_preview + (item.answer_preview.length >= 140 ? "..." : "");
+        info.appendChild(q);
+        info.appendChild(a);
+
+        const del = document.createElement("button");
+        del.className = "btn-del";
+        del.type = "button";
+        del.textContent = "Delete";
+        del.addEventListener("click", async () => {
+          await fetch(`/api/cache/${item.id}`, { method: "DELETE" });
+          loadMemory();
+        });
+
+        card.appendChild(info);
+        card.appendChild(del);
+        memoryList.appendChild(card);
+      }
+    }
+
+    async function seedDemo() {
+      const res = await fetch("/api/cache/seed", { method: "POST" });
+      const data = await res.json();
+      updateStats(data.stats);
+      if (!memoryModal.classList.contains("hidden")) {
+        loadMemory();
+      }
+    }
+
+    async function loadBenchmarks() {
+      const res = await fetch("/api/benchmarks");
+      const data = await res.json();
+      if (!data.benchmarks.length) {
+        benchBody.innerHTML = `<p class="empty-note">No benchmark CSV files found in Experiments/.</p>`;
+        return;
+      }
+      let html = `<table class="bench-table"><thead><tr>
+        <th>Experiment</th><th>Accuracy</th><th>Precision</th><th>Recall</th><th>Avg Latency</th>
+      </tr></thead><tbody>`;
+      for (const b of data.benchmarks) {
+        html += `<tr>
+          <td>${escapeHtml(b.name)}</td>
+          <td><strong>${b.accuracy}%</strong></td>
+          <td>${b.precision}%</td>
+          <td>${b.recall}%</td>
+          <td><strong>${b.avg_ms} ms</strong></td>
+        </tr>`;
+      }
+      html += `</tbody></table>`;
+      benchBody.innerHTML = html;
+    }
+
+    chatForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      sendMessage(userInput.value);
+    });
+
+    clearBtn.addEventListener("click", async () => {
+      clearError();
+      await fetch("/api/clear", { method: "POST" });
+      window.location.reload();
+    });
+
+    document.querySelectorAll(".example-btn").forEach((btn) => {
+      btn.addEventListener("click", () => sendMessage(btn.dataset.prompt));
+    });
+
+    sensitivitySelect.addEventListener("change", async () => {
+      clearError();
+      await fetch("/api/threshold", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ threshold: parseFloat(sensitivitySelect.value) }),
+      });
+    });
+
+    memoryBtn.addEventListener("click", () => {
+      memoryModal.classList.remove("hidden");
+      loadMemory();
+    });
+    closeMemoryBtn.addEventListener("click", () => memoryModal.classList.add("hidden"));
+    modalSeedBtn.addEventListener("click", seedDemo);
+    if (seedDemoBtn) {
+      seedDemoBtn.addEventListener("click", async () => {
+        await seedDemo();
+        seedDemoBtn.textContent = "4 sample topics loaded — try asking one!";
+        seedDemoBtn.disabled = true;
+      });
+    }
+
+    benchBtn.addEventListener("click", () => {
+      benchModal.classList.remove("hidden");
+      loadBenchmarks();
+    });
+    closeBenchBtn.addEventListener("click", () => benchModal.classList.add("hidden"));
+
+    chatBox.scrollTop = chatBox.scrollHeight;
+  </script>
 </body>
 </html>

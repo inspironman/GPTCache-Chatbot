@@ -31,30 +31,21 @@ flowchart LR
     SAVE --> RESP
 ```
 
-### Request Sequence (Hit vs. Miss)
+### Request Flow (Hit vs. Miss)
 
 ```mermaid
 sequenceDiagram
-    actor User
-    participant UI as Web UI
-    participant API as FastAPI (/api/chat/stream)
-    participant Cache as SemanticCacheService
-    participant Groq as Groq Chat API
+    participant U as User
+    participant C as RecallFlow Cache
+    participant G as Groq LLM
 
-    User->>UI: Send question
-    UI->>API: POST /api/chat/stream
-    API->>Cache: lookup(query)
-    alt Cache HIT (score >= threshold)
-        Cache-->>API: Cached answer + similarity
-        API-->>UI: SSE chunk + done (Instant Reply)
-    else Cache MISS
-        API->>Groq: POST /chat/completions (stream=true)
-        loop Token Stream
-            Groq-->>API: delta chunk
-            API-->>UI: SSE chunk
-        end
-        API->>Cache: save(question, full_answer, embedding)
-        API-->>UI: SSE done + updated stats
+    U->>C: Ask question
+    alt Cache HIT (similar question found)
+        C-->>U: Instant cached reply (~60 ms)
+    else Cache MISS (new question)
+        C->>G: Stream completion
+        G-->>U: Streamed reply
+        C->>C: Save Q&A + vector for next time
     end
 ```
 

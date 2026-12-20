@@ -4,10 +4,12 @@ WORKDIR /app
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
-    PORT=7860
+    PORT=7860 \
+    EMBEDDING_BACKEND=fastembed \
+    EMBEDDING_MODEL_NAME=BAAI/bge-small-en-v1.5
 
-COPY requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt
+COPY requirements-docker.txt .
+RUN pip install --no-cache-dir -r requirements-docker.txt
 
 COPY my_dialogue_app/ ./my_dialogue_app/
 COPY Experiments/ ./Experiments/

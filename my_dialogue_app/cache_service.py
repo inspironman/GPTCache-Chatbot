@@ -1,5 +1,6 @@
 from dataclasses import dataclass
 from difflib import SequenceMatcher
+import os
 import re
 import threading
 from typing import Callable, List, Optional
@@ -102,6 +103,22 @@ class SemanticCacheService:
         if embed_fn is not None:
             self._embed_fn = embed_fn
             self.dimension = embedding_dim or int(self._embed_fn(["dim check"]).shape[-1])
+        elif os.getenv("EMBEDDING_BACKEND", "").lower() == "fastembed":
+            from fastembed import TextEmbedding
+
+            fe_model_name = (
+                model_name
+                if model_name != "paraphrase-albert-small-v2"
+                else "BAAI/bge-small-en-v1.5"
+            )
+            model = TextEmbedding(model_name=fe_model_name)
+            self.dimension = len(next(model.embed(["dim check"])))
+
+            def _encode(texts: list[str]) -> np.ndarray:
+                vecs = list(model.embed(texts))
+                return np.asarray(vecs, dtype=np.float32)
+
+            self._embed_fn = _encode
         else:
             from sentence_transformers import SentenceTransformer
 

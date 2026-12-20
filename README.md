@@ -1,5 +1,7 @@
 # RecallFlow — Semantic LLM Cache & Streaming Assistant
 
+[![CI](https://github.com/inspironman/GPTCache-Chatbot/actions/workflows/ci.yml/badge.svg)](https://github.com/inspironman/GPTCache-Chatbot/actions/workflows/ci.yml)
+
 > **Research Origin:** Developed during the **GRIPS Research Programme at Zhejiang University**, investigating low-latency semantic caching architectures for Large Language Models using **GPTCache**.
 
 **RecallFlow** is a semantic caching research & production dialogue system built on **GPTCache**, **FastAPI**, **FAISS**, **SQLite**, and **SentenceTransformers**. It serves paraphrased LLM queries from local vector memory in milliseconds and streams fresh responses from **Groq** (`openai/gpt-oss-20b`) only on cache misses.
@@ -150,3 +152,16 @@ GPTCache-Chatbot/
    python -m pytest tests/test_app.py -v
    ```
    All 6 tests verify `/health`, `/` rendering, cache hit/miss behavior, SSE streaming, live threshold updates, cache seeding/listing/deletion, and missing-key error handling.
+
+---
+
+## Docker & Deployment
+
+Run locally with Docker:
+```bash
+docker build -t recallflow .
+docker run -p 7860:7860 --env-file .env recallflow
+```
+Open **http://127.0.0.1:7860** in your browser.
+
+> **Hugging Face Spaces:** Create a new Space with the **Docker** SDK, push this repository, and add `GROQ_API_KEY` under **Settings → Variables and secrets**. The container listens on port `7860` by default.

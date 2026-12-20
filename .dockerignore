@@ -1,0 +1,11 @@
+.git
+.github
+.env
+my_dialogue_app/.env
+my_dialogue_app/data
+myenv
+__pycache__
+.pytest_cache
+*.db
+*.index
+tests

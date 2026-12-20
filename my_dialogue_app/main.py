@@ -58,7 +58,7 @@ def create_app(
         yield
         app.state.cache_service.flush()
 
-    app = FastAPI(title="GRIPS Semantic Cache Chat", lifespan=lifespan)
+    app = FastAPI(title="RecallFlow — Semantic LLM Cache", lifespan=lifespan)
     app.state.cache_service = cache_service
     app.state.llm_client = llm_client
     app.state.session_store = session_store

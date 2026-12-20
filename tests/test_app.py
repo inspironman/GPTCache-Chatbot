@@ -63,7 +63,7 @@ def test_health_and_home(tmp_path):
 
         home = client.get("/")
         assert home.status_code == 200
-        assert "Smart Chat Assistant" in home.text
+        assert "RecallFlow" in home.text
 
 
 def test_semantic_cache_hit_and_miss(tmp_path):

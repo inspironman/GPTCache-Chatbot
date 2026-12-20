@@ -1,14 +1,14 @@
-# GRIPS — Semantic LLM Cache & Streaming Dialogue Assistant
+# RecallFlow — Semantic LLM Cache & Streaming Assistant
 
-> **Research Origin:** Developed as part of the **GRIPS Research Programme at Zhejiang University**, investigating semantic caching architectures for Large Language Models using **GPTCache**.
+> **Research Origin:** Developed during the **GRIPS Research Programme at Zhejiang University**, investigating low-latency semantic caching architectures for Large Language Models using **GPTCache**.
 
-**GRIPS** is a semantic caching research & production dialogue system built on **GPTCache**, **FastAPI**, **FAISS**, **SQLite**, and **SentenceTransformers**. It serves paraphrased LLM queries from local vector memory in milliseconds and streams fresh responses from **Groq** (`openai/gpt-oss-20b`) only on cache misses.
+**RecallFlow** is a semantic caching research & production dialogue system built on **GPTCache**, **FastAPI**, **FAISS**, **SQLite**, and **SentenceTransformers**. It serves paraphrased LLM queries from local vector memory in milliseconds and streams fresh responses from **Groq** (`openai/gpt-oss-20b`) only on cache misses.
 
 ---
 
-## Why GRIPS?
+## Why RecallFlow?
 
-Calling an LLM API for every user query—even when users ask the same question in slightly different words—adds unnecessary latency and cost. GRIPS solves this by:
+Calling an LLM API for every user query—even when users ask the same question in slightly different words—adds unnecessary latency and cost. RecallFlow solves this by:
 1. Encoding incoming queries locally with **`paraphrase-albert-small-v2`** (zero embedding API cost).
 2. Searching a **FAISS** vector index with **hybrid scoring** (`0.80 × cosine_similarity + 0.20 × fuzzy_token_overlap`) to handle casual phrasing and minor typos.
 3. Returning cached answers from **SQLite** in milliseconds, or streaming a fresh **Groq** reply via **Server-Sent Events (SSE)** and caching it for future queries.
@@ -117,7 +117,7 @@ xychart-beta
 ## Project Structure
 
 ```text
-GRIPS/
+GPTCache-Chatbot/
 ├── my_dialogue_app/
 │   ├── main.py              # FastAPI app, routes, SSE streaming, security middleware
 │   ├── cache_service.py     # SemanticCacheService (ALBERT + FAISS + SQLite + hybrid scoring)

@@ -1,5 +1,5 @@
 # [RecallFlow — Semantic LLM Cache & Streaming Assistant](https://recallflow-0dth.onrender.com/)
-[Try RecallFlow live!](https://recallflow-0dth.onrender.com/)
+[Try RecallFlow live!](https://recallflow-0dth.onrender.com/) It will take sometime to start the Live Demo.
 
 [![CI](https://github.com/inspironman/GPTCache-Chatbot/actions/workflows/ci.yml/badge.svg)](https://github.com/inspironman/GPTCache-Chatbot/actions/workflows/ci.yml)
 
